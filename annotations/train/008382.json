@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "white component local surface, visible vertical stripes and spatter",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper left, vertical striped distribution of the image",
+    "Key Visual Evidence": "Gray longitudinal traces and black spots on the surface, suspected of scratching or falling off the coating",
+    "Probable Cause": "Local failure of coating due to impact, friction or environmental contamination",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection to close trace nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean and locally repaint",
+    "Follow-Up Inspection Focus": "The trace area and surrounding coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

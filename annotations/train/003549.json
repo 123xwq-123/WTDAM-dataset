@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower locally written, upper left corner ring area coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is in the upper left corner of the ring, with a range limit",
+    "Key Visual Evidence": "The coating was stripped of silver gray metal, the edges irregular, and the contrast was sharp with the white coating.",
+    "Probable Cause": "Installation of friction or suspension damage causing the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, clean and repaint next time you check",
+    "Medium- and Long-Term Repair Recommendations": "Strengthened preservation, inspection and batch coating processes",
+    "Follow-Up Inspection Focus": "Whether the damaged area and surrounding areas have erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

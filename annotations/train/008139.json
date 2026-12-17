@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray flat surface, tiny traces at the top, linear intersection at the bottom left corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Image blurred, tiny marks on top that cannot confirm damage; no cracks, corrosion or deformities",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not immediately disposed of, and it is recommended to get clear image replicas.",
+    "Medium- and Long-Term Repair Recommendations": "Maintaining regular inspection plans without targeted repairs",
+    "Follow-Up Inspection Focus": "The area needs a site inspection to confirm the trace nature of the top"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

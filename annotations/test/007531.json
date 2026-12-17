@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top ring coating, stripping and erosion of base material",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's outer wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower has a circular outer wall, a banded distribution, covering a larger area.",
+    "Key Visual Evidence": "The paint is broken off, exposing yellow orange corrosion products, and the edges are not evenly distributed.",
+    "Probable Cause": "coating aging or poor construction quality, causing corrosion of the base material after failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Install tower inspections, clean surfaces and assess depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Sand spray coating after removing the rubber",
+    "Follow-Up Inspection Focus": "Expansion of damage, surrounding coating and cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

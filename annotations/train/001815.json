@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower base flange and base ring connections overlooked, see erosion and coating falling off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange and base ring connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flanges, edges and bolts, connected in a circular pattern",
+    "Key Visual Evidence": "Flange disc surface red orange spots, erosion area coating missing",
+    "Probable Cause": "The use of anti-aging coating causes corrosion of metal base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close-up inspection of the depth of erosion and bolts as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Protective coating for erosion areas to remove corrosion and re-brush",
+    "Follow-Up Inspection Focus": "Flange bolts torque and expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

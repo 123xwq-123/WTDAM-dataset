@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower white surface and climbing stairs with unknown black spots at the bottom of the center",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall and climbing system",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "No obvious damage is visible.",
+    "Key Visual Evidence": "The image is low resolution, only a black dot visible, and cannot distinguish between stains, coating or impact marks.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended ground inspection to verify the nature of black spots",
+    "Medium- and Long-Term Repair Recommendations": "If the stain is clear, local repair if the coating is damaged",
+    "Follow-Up Inspection Focus": "The black spot and surrounding area, the area under the tower, are vulnerable to impact."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

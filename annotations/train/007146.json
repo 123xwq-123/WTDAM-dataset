@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower exterior wall Local, with horizontal rings towards weld and small spots on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Small black dot shapes and blurred vertical lines on the surface, unable to identify coating damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special disposal required and carried out according to the regular inspection plan",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular anti-corruption checks without any additional repairs",
+    "Follow-Up Inspection Focus": "Clean state of the welded area and coating surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

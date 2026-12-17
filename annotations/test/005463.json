@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally, the bottom left corner of the wind turbine nacelle is white with yellow orange corrosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle lining and attachment pipe road brackets",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower left corner of the image is a white metallic surface with a smaller range",
+    "Key Visual Evidence": "The yellow orange patches contrast with the white coating around them, showing the erosion of the base material.",
+    "Probable Cause": "Coating ageing and decaying lead to oxidation corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and check the integrity of the coating for the next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Adding paint and strengthening corrosion resistance",
+    "Follow-Up Inspection Focus": "Whether the erosion area is enlarged and the surrounding pipeline fixed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

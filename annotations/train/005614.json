@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower is connected to the top of the nacelle, surface coating large area of fall, metal parts erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's exterior walls and connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The outer wall rings of the tower are distributed in bands",
+    "Key Visual Evidence": "White paint missing, yellow orange underbelly exposed, metallic parts showing signs of erosion",
+    "Probable Cause": "Coating Ageing and environmental erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resistance inspection to confirm depth of corrosion and tightness",
+    "Medium- and Long-Term Repair Recommendations": "After removal, re-brush the corrosion resistant coating and seal it",
+    "Follow-Up Inspection Focus": "Corrosion expansion and root condition of connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

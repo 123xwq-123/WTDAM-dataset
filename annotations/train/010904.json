@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine nacelle external wind turbine locations with NOR word markings and connections",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Identify the NOR upper and lower intersections",
+    "Key Visual Evidence": "The markings show a grey patch falling off the top and the paint surface of the coating being damaged",
+    "Probable Cause": "UV radiation and windy sand erosion lead to aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint during regular maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect coating adherence, corrosion prevention when necessary",
+    "Follow-Up Inspection Focus": "Whether the damaged area has been enlarged and eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

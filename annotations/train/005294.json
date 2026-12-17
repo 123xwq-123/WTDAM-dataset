@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower shell panel surface, visible arched seams and a few tiny black spots",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Dispersed local, face-to-face positive small, located in the left-hand area of the image",
+    "Key Visual Evidence": "White surface with several micron black dot traces, no cracks or corrosion expansion",
+    "Probable Cause": "Manufacture of air holes, transport of lightly collision or foreign objects attached",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is the first in a series of three, which will be followed by a regular inspection and review.",
+    "Medium- and Long-Term Repair Recommendations": "Local anti-corrosion remedies for increased spots",
+    "Follow-Up Inspection Focus": "Integrity and spotting changes in the area coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

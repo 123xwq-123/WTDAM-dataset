@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine blade is a white surface with dense fine spots",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Blade Surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of visible areas, mainly on the right and center",
+    "Key Visual Evidence": "White coating surface with dense irregular dark dot patterns, no visible base material exposed",
+    "Probable Cause": "The resulting corrosion, insect impact or surface stain is not clearly distinguishable.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The government has also announced that it will continue to operate without immediate intervention.",
+    "Medium- and Long-Term Repair Recommendations": "Clean surfaces and inspect the coating for attachment when next in maintenance",
+    "Follow-Up Inspection Focus": "The problem is whether the spots expand or evolve into coatings."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

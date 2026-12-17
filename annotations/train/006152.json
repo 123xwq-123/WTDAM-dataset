@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area white surface, bottom left corner brick structure",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade surface and back edge lightning protection system",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No visible damage.",
+    "Key Visual Evidence": "Image blurred but visible area flat, without cracks, corrosion or coating falling off",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not clear.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping regular maintenance, regular inspection of coatings and connectors",
+    "Follow-Up Inspection Focus": "Lower left corner metal structure status and moulded area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

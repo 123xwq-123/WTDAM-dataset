@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root is written in the region of the hub connecting to the blade root, and the resulting gaps and misplacement are huge.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Where to connect blade root to hub",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade root flange connects to the hub interface, running through the entire area of the connection.",
+    "Key Visual Evidence": "The blade is a large gap between the subject and the hub, the connection is clearly wrong, the material is torn.",
+    "Probable Cause": "Extreme load or exhaustion cracks that cause connection failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, emergency stop, prevent blade from falling",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade and hub components, investigate the cause of the rupture and scour the batch",
+    "Follow-Up Inspection Focus": "The remaining blade root connects bolts, hub welds and tower top structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

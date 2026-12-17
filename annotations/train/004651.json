@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle cover area, coating stripped, repaired overhead panel visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left upper and right edges, spotted along the edges of the bracket and the cover",
+    "Key Visual Evidence": "White coating irregularly dropped, edges rough, bottom gray white base material exposed",
+    "Probable Cause": "UV rays and winds erosion lead to coating ageing and decay",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint for next maintenance to prevent expansion",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attach force, local renovation when necessary",
+    "Follow-Up Inspection Focus": "coating Whether the damaged edge is enlarged, no cracks or underlying material corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

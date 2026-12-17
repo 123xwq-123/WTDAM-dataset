@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray blue plane crosses the green meadow, blurring the details of the components",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the suspected tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Unable to assess",
+    "Key Visual Evidence": "The image is only of a pattern of spots and grass, with no visible signs of damage.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The wind power component needs to be re-shot with clear focusing images",
+    "Medium- and Long-Term Repair Recommendations": "Optimized drone patrol routes with autofocus settings",
+    "Follow-Up Inspection Focus": "All the critical components require high-quality imaging re-examination"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

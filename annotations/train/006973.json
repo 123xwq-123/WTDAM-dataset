@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The area between the outer walls of the wind power structure and the grasslands",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind power components outside walls (presumably blade or tower)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "White surface flat continuous, without cracks, erosion or coating",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements required, and regular inspections are carried out",
+    "Medium- and Long-Term Repair Recommendations": "Regular appearance checks and cleaning of surface adhesives",
+    "Follow-Up Inspection Focus": "High-resolution screening for fine cracks or coating aging"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

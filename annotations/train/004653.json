@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower top flange connections, black bolts protective caps, and a yellow orange trail",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange, with a ringed section of cloth on the edge and upper tower walls",
+    "Key Visual Evidence": "White paint surface clearly yellow orange traces hanging, coating stripping, metal base material oxidation",
+    "Probable Cause": "Flange seal failure causes water to leak or coating damage causes corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the erosion area, grind and paint, check the flange, seal",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of corrosion progress and replacement of seals or bolts when necessary",
+    "Follow-Up Inspection Focus": "Flange, corrosion expansion, bolts, protective cap condition, coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

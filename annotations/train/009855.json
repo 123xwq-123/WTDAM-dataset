@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows mostly blurred green vegetation, with the local edges of the white structure visible on the right.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the person is not identified.",
+    "Component System": "Suspected towers or infrastructure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image is mostly grassland with a few white edges on the right, with no valid structural details",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clear structural surface images need to be reshot without disposal",
+    "Medium- and Long-Term Repair Recommendations": "The results of the evaluation are valid images.",
+    "Follow-Up Inspection Focus": "The tower's surface and base connections need to be clearly imaged"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

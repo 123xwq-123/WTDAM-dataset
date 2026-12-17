@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade Local surface, left edge with grey-white striped markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge of the image, irregularly arranged in a striped pattern",
+    "Key Visual Evidence": "The left side of the gray-white translucent mark, with a distinct difference in the surrounding smooth paint surface",
+    "Probable Cause": "The potential for local removal of residues or coating for the upcoming period",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Apply close-up visual inspection to determine trace nature and depth",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, grind it to a standard",
+    "Follow-Up Inspection Focus": "The area of the trail and the areas extending along it"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

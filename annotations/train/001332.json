@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade and hub components falling down the grass, and the entire wind turbine cover falls off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade and hub components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire wind turbine assembly, including blade root, hub and full flow cover connections",
+    "Key Visual Evidence": "The blade is flat on the grass, the root flange is off the hub, the entire blade is scattered on the ground",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closure, assessment of the stability of the wreckage and prevention of secondary injuries",
+    "Medium- and Long-Term Repair Recommendations": "Analysis of the root causes of the accident, replacement of damaged parts or assemblies, inspection of batch units",
+    "Follow-Up Inspection Focus": "Blade root, connecting bolts, hub flange, face, tower, top flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

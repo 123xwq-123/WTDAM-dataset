@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange connecting ringed corrosion and coating abnormalities",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower section flange connecting ring band area",
+    "Key Visual Evidence": "The wide brown corrosion ring, contrasting with a gray-white coating, is bright and rough on the surface",
+    "Probable Cause": "Coating aging, metal substrate exposure to humid environment produces electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently arranged close-up inspection to confirm depth of corrosion and bolts status",
+    "Medium- and Long-Term Repair Recommendations": "Other than corrosion-resistant treatment, wall thickness measurement or reinforcement when necessary",
+    "Follow-Up Inspection Focus": "The flange and surrounding tower wall coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

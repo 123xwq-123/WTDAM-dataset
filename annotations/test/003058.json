@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metallic component surface locally inscribed, visible black letter aluminum NOR aluminum and various corrosion and coating displays",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is shown at the top left corner, the lower right corner of the NOR and the right corner of the left vertical.",
+    "Key Visual Evidence": "White paint strips reveal red orange markings, edge and edge corrosion concentrations",
+    "Probable Cause": "Long-term outdoor exposure, coating aging failure to contact base materials with hydropower and chemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Polishing and coating corrosion resistant undercoat and surface paints",
+    "Medium- and Long-Term Repair Recommendations": "Including the area in a regular preservation program, inspection of surrounding coating",
+    "Follow-Up Inspection Focus": "Expanded corrosion range and vertical direct aluminum sealing performance"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Images showing gray areas and green grasslands, with unidentified black objects hanging",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Blade Surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "blade surface No cracks, corrosion or coating Damaged, black object shape isolated blurred",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not clear.",
+    "Medium- and Long-Term Repair Recommendations": "Optimized image collection processes to ensure clarity",
+    "Follow-Up Inspection Focus": "No specific areas need to be addressed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

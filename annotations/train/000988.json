@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally inscribed wind turbine nacelle tail or attachment, surface coating with strips and stains",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles tail hollow or attached components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Connection of spherical surfaces and cylinders",
+    "Key Visual Evidence": "Large area irregular grey-white patches showing coating falling off, the nature of the black lines connecting the site is unknown",
+    "Probable Cause": "Long-term UV and windy sand erosion lead to coating ageing and falling",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No stops, location of damage, near-distancing inspection next time",
+    "Medium- and Long-Term Repair Recommendations": "Washing clean damaged coating, re-spraying corrosion resistant paint",
+    "Follow-Up Inspection Focus": "Whether the black line is expanding, coating, stripping range changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

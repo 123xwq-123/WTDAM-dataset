@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade: edge localised, background for fields and sky",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade edge (suspected rear edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image resolution is extremely low, only recognizing edge contours, with no cracks or damage.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The newly created image is not required for special disposal, and it is recommended to obtain a clearer image replication.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping regular appearance checks",
+    "Follow-Up Inspection Focus": "The edge of the intersection and surface coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

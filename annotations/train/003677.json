@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blue tower Local designation on the surface, two parallel linear traces in the upper left corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area in the upper left corner of the image, two parallel lines",
+    "Key Visual Evidence": "Two dark linear stripes visible on the blue surface, with a marked contrast with the surrounding paint surface",
+    "Probable Cause": "Paint defects or slight friction during transport installation",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to look closely to confirm the trace properties, and to clean locally if the coating is damaged.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local anti-corruption repair is performed",
+    "Follow-Up Inspection Focus": "Whether the area and surrounding coating has expanded or eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

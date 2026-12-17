@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long strip wind power components collapsed with black burning marks on the edges",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade, torso or tower section",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Components along the edges and the whole area",
+    "Key Visual Evidence": "Black scars, fibrous ripping of the edges, and completely fallen components",
+    "Probable Cause": "Lightning or extreme extreme force causing burning and erosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, stop inspection and prevention of natural disasters",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged components and thorough inspection of mine protection systems",
+    "Follow-Up Inspection Focus": "State of the lightning protection system and connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

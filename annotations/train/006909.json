@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower has a local grey area on the surface, with white markings on the right, and green vegetation below",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is scattered locally on the right-hand side of the surface.",
+    "Key Visual Evidence": "There are several irregular white scratches or scratches on the gray paint",
+    "Probable Cause": "Wind damage or minor strikes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection confirmed depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If exposed, clean and polish the paint against corrosion",
+    "Follow-Up Inspection Focus": "The region's coating integrity and erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

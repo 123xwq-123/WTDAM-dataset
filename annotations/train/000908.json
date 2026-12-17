@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area of green grassland and grey structure on the left",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (local)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Image blurred, visible area without cracks, corrosion or coating damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot images that clearly contain the complete structural subject",
+    "Medium- and Long-Term Repair Recommendations": "No need to repair, maintain regular inspections",
+    "Follow-Up Inspection Focus": "The tower surface and base connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

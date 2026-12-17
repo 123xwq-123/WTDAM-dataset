@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind power structure is white, with fine longitudinal traces on the right, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the image on the right, horizontal and long distribution",
+    "Key Visual Evidence": "A white surface with distinctly dark, fine-grained lines, suspected coating or fracture of the substrate",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended depth and nature of linear traces near-site inspection",
+    "Medium- and Long-Term Repair Recommendations": "If cracks need to be repaired, if scratches are treated for corrosion",
+    "Follow-Up Inspection Focus": "Linear trace changes in the area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

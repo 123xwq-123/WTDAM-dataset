@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area of gray background, with a few slender edges in the lower left corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected blade leading edge or attachment",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Unable to identify",
+    "Key Visual Evidence": "Most areas are exposed to blank spaces, with only the bottom left corner blurring the edges.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot images with clarity and complete components",
+    "Medium- and Long-Term Repair Recommendations": "The image is valid and evaluated",
+    "Follow-Up Inspection Focus": "Make sure the footage covers key areas and is focused accurately"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

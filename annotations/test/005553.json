@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local coating falling and vertical black markings on the right",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal area below the image and the vertical vertical vertical angle on the right",
+    "Key Visual Evidence": "White paint missing, exposing yellow orange reflective areas; black, rough strip on the right edge",
+    "Probable Cause": "Coating aging stripping or exfoliation, with traces on the right side likely to be sealed or stained",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Distance inspection to determine the depth of damage and trace properties of the coating on the right side",
+    "Medium- and Long-Term Repair Recommendations": "Clean damaged coating and re-proof coating, strengthen sealing",
+    "Follow-Up Inspection Focus": "Coating Damage expansion and right-hand vertical direct current"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

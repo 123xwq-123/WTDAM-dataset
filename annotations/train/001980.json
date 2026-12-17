@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical wind power components on the grass background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (local)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Surface continuously flattened with fine lines on the right side for making seams or markings",
+    "Probable Cause": "No damage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Follow the routine inspection schedule.",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular appearance checks to ensure the coating is fine",
+    "Follow-Up Inspection Focus": "Attention to surface coating and adhesive region changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

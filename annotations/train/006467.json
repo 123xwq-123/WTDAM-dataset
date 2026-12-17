@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle local outer coil jointing and pin connecting section",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles with a skin coat",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution along the horizontal patch of the nail",
+    "Key Visual Evidence": "Dark spots around the nail, coating, or traces of the nail are visible.",
+    "Probable Cause": "The sealing of the coating is caused by ageing or stress concentration.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint for corrosion during regular maintenance next time",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal and re-seal the seal if necessary",
+    "Follow-Up Inspection Focus": "The coating state of the expansion of the corrosion at the junction and the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

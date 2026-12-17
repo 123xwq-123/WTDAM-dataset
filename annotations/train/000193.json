@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine collapses, tower breaks, nacelle blade falls to the ground",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower, the nacelle, the blade",
+    "Component System": "Tower structure; Nacelle structure; Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is broken up at the top, with the nacelle and blade left over from the ground.",
+    "Key Visual Evidence": "The tower has a ripped opening at the top, metallically curved; ground-breaking nacelle, outer shell, hub and blade with blue core material.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closure, assessment of remaining towers stability, prevention of secondary disasters",
+    "Medium- and Long-Term Repair Recommendations": "Conduct accident investigation (break-out analysis, weather data, etc.), demolish the wreckage and assess the foundation",
+    "Follow-Up Inspection Focus": "Remaining tower welds, base ring connections, and batch assemblies"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

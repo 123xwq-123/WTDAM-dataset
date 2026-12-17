@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local structural features, white surface on the left, gray texture plate on the right, background with vegetation",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Vertical structural parts/shells",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Complete surface coating, no cracks, erosion, deformation or impact marks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Keeping the regular appearance clean without special arrangements",
+    "Medium- and Long-Term Repair Recommendations": "Including regular inspection plans to focus on coating aging",
+    "Follow-Up Inspection Focus": "Structural connections and surface coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

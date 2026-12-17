@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade: Metallic bar connecting edges to white surface locally rising",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge protective bar/clutch",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade edge metal bars and connecting points to the skin, locally distributed single-point",
+    "Key Visual Evidence": "The edges of the metal bars are noticeably detached from the white surface, forming triangular gaps or rising",
+    "Probable Cause": "Long-term air load fatigue or extreme impact that causes failure of adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, check-in at the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If it is extended, the surface needs to be cleaned, sealed or re-glueed to strengthen.",
+    "Follow-Up Inspection Focus": "Blade edge connecting point and lightning protection system connection point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

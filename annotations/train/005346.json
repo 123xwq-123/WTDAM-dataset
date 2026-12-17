@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade surface is black in the center, with a gray-white background.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface single point in the center",
+    "Key Visual Evidence": "The blade is white with a black spot on the gray blade, and the edges are blurred.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent drones are recommended to close up the patch to confirm the nature of the spots",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface waterproofing is performed",
+    "Follow-Up Inspection Focus": "Lightning protection system in the area of the spots and nearby"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

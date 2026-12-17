@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows the intersection of the farmland and the grassland, with the white long striped wind power components in the lower right corner located in the ground vegetation.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Total components (concluded based on ground anomaly)",
+    "Key Visual Evidence": "White long-barred components in direct contact with ground vegetation, abnormal suspended state",
+    "Probable Cause": "Extreme loads cause blade to fall or tower to collapse",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown and lockout of the site, confirming the crash or rupture of the aircraft",
+    "Medium- and Long-Term Repair Recommendations": "Investigate accidents, assess the feasibility of replacement or cancellation",
+    "Follow-Up Inspection Focus": "Blade, breaking surface, tower, vertical and base integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

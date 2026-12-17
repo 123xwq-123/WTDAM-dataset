@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The light is extremely dark gray, with a blurred circular solid head visible on the left side",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal panels with a firmness",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Only left-handed fasteners are recognizable, the rest of the area is invisible",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The video was shot in high-light and high-resolution.",
+    "Medium- and Long-Term Repair Recommendations": "Optimizing the lighting equipment for the circuit and maintaining regular circuit inspections",
+    "Follow-Up Inspection Focus": "The solid and surrounding panel coating is connected to the state of"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

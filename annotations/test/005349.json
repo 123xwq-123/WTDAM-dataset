@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coating surface with red orange spots, blue gray off-screen and horizontal fine-grained markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the image in the center and right-hand spots",
+    "Key Visual Evidence": "Red orange spots, blue gray underbelly, naked and long, horizontal traces",
+    "Probable Cause": "Coating aging failure or slight mechanical friction",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location and inclusion of de-corrosion paints in maintenance plans",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of the coating integrity to prevent corrosion from spreading",
+    "Follow-Up Inspection Focus": "Expansion of erosion and deepening of linear traces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

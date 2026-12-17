@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge Local white surface, with black dot abnormalities on the left bottom",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image below left, a very small area of single points",
+    "Key Visual Evidence": "The visible black dot traces contrast strongly with the white surface.",
+    "Probable Cause": "Could be caused by an alien impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up inspection of depth and recording of black spots",
+    "Medium- and Long-Term Repair Recommendations": "If the surface is damaged, polish the paint to prevent it from entering the water",
+    "Follow-Up Inspection Focus": "Changes in black dot area and back-end adhesive sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

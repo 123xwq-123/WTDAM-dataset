@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Three blade wind turbine components rolling over the grass, the hub connections are markedly eroded",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and hub components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Hub connecting flange and bolts, blade root",
+    "Key Visual Evidence": "The whole component lies in the grass; metallic connections with red orange markings; blade surface, local scratches",
+    "Probable Cause": "The severely eroded connectors caused a drop in strength, causing structural failure and overturn.",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Blocking site, inspection of towers and foundations, evaluation of hanging plans",
+    "Medium- and Long-Term Repair Recommendations": "Replacing severely corrosive connectors, strengthening corrosion prevention, and causation analysis",
+    "Follow-Up Inspection Focus": "The tower base connections, other blade root bolts, hub structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

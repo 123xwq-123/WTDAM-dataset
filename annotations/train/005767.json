@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Nacelles with damaged back covers and connectors, rupture, rise and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover cover and connectors",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle covers the left edge connecting point and the right cylinder surface",
+    "Key Visual Evidence": "The left side of the outer rim is irregularly cracked, and the inner black structure is exposed; the right side of the component has yellow orange markings",
+    "Probable Cause": "Strong wind loading or installation stresses cause fatigue rupture, coating aging causes corrosion",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, set up a safety alert zone, inspect indoor equipment for water and damage, temporary waterproof lockdown",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged nacelle cover, anti-corrosion, reinforce connecting bolts and support structures",
+    "Follow-Up Inspection Focus": "nacelle cover connecting bolts, internal electrical system waterproofing, internal equipment status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blade with metal caps and long stripes and broken edges",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (with covering)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Long bar area above left and edge of left metal cap",
+    "Key Visual Evidence": "A distinct gray-white long strip of white surface scratches, and a painted edge on the left edge",
+    "Probable Cause": "Mechanical friction or impact of foreign objects",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces and assess depth, temporarily sealed off damaged areas",
+    "Medium- and Long-Term Repair Recommendations": "Next time the inspection is done, the paint is repaired, the wound and the structural layer is repaired professionally.",
+    "Follow-Up Inspection Focus": "The damaged area and sealant of the cap"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

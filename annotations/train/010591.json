@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is located on a white surface with a distinct red orange erosion.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (silencer section)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is perpendicular to the intersection, distributed in stripes",
+    "Key Visual Evidence": "The white paint surface is stripped to reveal a red orange layer of wax, which extends along the wax.",
+    "Probable Cause": "The use of a silicon coating is not recommended for use in the manufacture of silicon.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deploy close-up inspection, clean up corrosion and assess depth",
+    "Medium- and Long-Term Repair Recommendations": "After thoroughly grinding the coating, the coating is repaired and the surrounding coating is inserted.",
+    "Follow-Up Inspection Focus": "Coating state of the weld extending area and other welds of the tower"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower locations, two vertical row holes and a fine-grained trail",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is located between two circular holes, with a fine longitudinal outer surface",
+    "Key Visual Evidence": "Deep, fine-grained traces, irregular edges, suspected mechanical friction leading to coating falling",
+    "Probable Cause": "Scratching tools for transport, hanging or maintenance",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The scratch depth was confirmed on the spot, and the paint was only repainted if the coating was damaged.",
+    "Medium- and Long-Term Repair Recommendations": "Incorporate regular inspections to prevent corrosion from spreading",
+    "Follow-Up Inspection Focus": "whether the area of the scratch is eroded or expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

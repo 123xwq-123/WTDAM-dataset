@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower Local surface with two circular hole rules, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Two circular hole shape rules, edges smooth, without tearing, deformation or erosion",
+    "Probable Cause": "Design for reserved process or hanging holes",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Verified design drawings confirming the use of the hole",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the internal sealing waterproofing for unclogged process holes",
+    "Follow-Up Inspection Focus": "whether there are cracks or internal erosion at the edge of the hole"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

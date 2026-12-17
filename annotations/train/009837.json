@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is extremely blurry, with only gray and white areas and unknown edges.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Unable to identify",
+    "Key Visual Evidence": "The image is extremely blurry, with no visible features of cracks, corrosion or deformation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-evaluation of clear, focused images",
+    "Medium- and Long-Term Repair Recommendations": "The following is a list of the most commonly used images.",
+    "Follow-Up Inspection Focus": "Re-confirmation of component parts and comprehensive inspection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

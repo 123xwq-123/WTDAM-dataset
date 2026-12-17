@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metal component edge coating, stripping and corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal edge components",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges and intersections of the components, distributed in bands",
+    "Key Visual Evidence": "White coating rises and falls, red orange corrosion products clearly visible below",
+    "Probable Cause": "The edge seal failed, water vapor invaded and caused electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the surface and add corrosion coating as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting similar edge coatings to optimize sealing corrosion resistance",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

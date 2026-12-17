@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower with a local side with a field background, small dark anomaly on the edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower center on the left edge, isolated pointed, very small in scope",
+    "Key Visual Evidence": "A dark oval spots on a gray-white surface with a significant difference in color",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection confirmation of close-up sightings",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean it locally and repair corrosion",
+    "Follow-Up Inspection Focus": "The exceptional point and its surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

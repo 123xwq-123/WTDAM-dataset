@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind power metal component edge coating scraping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal edge/alloy components",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Concentrated on the intersection of the component edges, distributed in a continuous band",
+    "Key Visual Evidence": "White coating irregularly stripped, red orange corrosion product underneath is obvious, edge contour rough",
+    "Probable Cause": "The edge seal or coating failure of ageing, water vapor intrusion causing corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the corrosion coating and re-coat the damaged areas as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding seals and assess the remaining wall thickness and reinforce when necessary",
+    "Follow-Up Inspection Focus": "Coating condition of the other edges of the same tower, connecting the connecting rods and flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

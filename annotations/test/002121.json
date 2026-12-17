@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower, top, back of nacelle and blade root",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle and the top of the tower",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the nacelle and the intersection of the outer rim, dotted",
+    "Key Visual Evidence": "White curtain edge clear red orange spots and painted surface",
+    "Probable Cause": "Environmental erosion causes coating to fail",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance window period for surface defrosting and corrosion-resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing bar to prevent water from entering the nacelle",
+    "Follow-Up Inspection Focus": "The nacelle, the outer sealing, the tower, the top of the flange, the connecting point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

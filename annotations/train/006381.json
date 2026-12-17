@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine white coating locally characterized, visible with sealing and gray repair marks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle top cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local areas of the intersection and surface, striped or plaque-shaped",
+    "Key Visual Evidence": "Grey sealed ribbon or repair markings visible, coating color inconsistent",
+    "Probable Cause": "Sealing water leakage treatment or coating ageing repair",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance check for seals to confirm no leakage risk",
+    "Medium- and Long-Term Repair Recommendations": "If the coating falls off, local cleaning, grinding and spraying is done.",
+    "Follow-Up Inspection Focus": "Sealing and coating areas damaged"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

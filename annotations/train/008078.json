@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower local edges and connections corrosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower Door edges and connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal connectors and arched edges on the right",
+    "Key Visual Evidence": "Metallic elements are red orange corrosion, surrounding coating with water flowing around the surface",
+    "Probable Cause": "Environmental moisture causes failure of sealing, and water intrusion causes erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, grinding, removing rubber and coating corrosion resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal and re-waterproof if necessary",
+    "Follow-Up Inspection Focus": "The door seals, the chain connections, the weld around the door"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle tail caps fall to the ground, exposing the internal structure",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle tail cover/ whole flow cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Nacelles tail cap connections and off-loading components",
+    "Key Visual Evidence": "The white cover is dropped from the floor, and the nacelle exposes the inner casing of the back opening.",
+    "Probable Cause": "Connector failure or high wind load",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, lockout, recycling of off-loaded parts",
+    "Medium- and Long-Term Repair Recommendations": "Check and strengthen connecting devices, repair or replace the cover",
+    "Follow-Up Inspection Focus": "nacelle internal device status, remaining connector reliability"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind structure surface has a linear distribution of red orange markings on the left side, with the right side visible on the edge",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left-handed, pointed and linear distribution",
+    "Key Visual Evidence": "Red orange point and vertical suspension, from metal parts above, coating damaged",
+    "Probable Cause": "Metal attachment corrosion, water penetration coating along the surface",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close-up inspection to confirm the source of erosion and coating status",
+    "Medium- and Long-Term Repair Recommendations": "Grinding and repainting corrosion resistant coating, checking for damaged replacement connections",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone and surrounding coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

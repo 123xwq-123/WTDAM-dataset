@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine white tube components with flange connecting rings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Connecting the nacelle attachment",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange connecting circular surface, circular distribution",
+    "Key Visual Evidence": "A clear edge yellowish to black ring band, typically high temperature or discharge characteristic",
+    "Probable Cause": "Lightning or scattered electrical corrosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Stop, close-up and damage detection depth",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, repairing or replacing connectors, inspection of mine-field systems",
+    "Follow-Up Inspection Focus": "Connection cracks, coating, expansion and bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

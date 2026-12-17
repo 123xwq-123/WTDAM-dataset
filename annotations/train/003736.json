@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower surface is locally inscribed, with vertical sealing, coating, damage and cracks visible",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the left vertical and the surface area of the right vertical",
+    "Key Visual Evidence": "Black stripes on the left, white stripes on the top, coating, cracking, and fine black lines on the right.",
+    "Probable Cause": "Coating Ageing and wind stress",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to close the cracks and the coating at the next regular inspection.",
+    "Medium- and Long-Term Repair Recommendations": "Polish the damaged area of the coating, if the cracks are deep, and reinforce the coating",
+    "Follow-Up Inspection Focus": "The vertical direct line area cracks extend and seal the connector state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

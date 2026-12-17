@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area grey flat with layered edges or gray structures at the lower left corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Image blurred but with no continuous cracks, corrosion or deformation on the surface",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resolution images are recommended to be reshot to confirm surface status",
+    "Medium- and Long-Term Repair Recommendations": "The system is not repaired and is regularly inspected for corrosion.",
+    "Follow-Up Inspection Focus": "The area's surface coating integrity and intersection of the structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange connecting locally, visible ring attachment and dark floating traces below",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower tower tops, connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange, intersecting the sides and bottom walls, stripped banded",
+    "Key Visual Evidence": "The black/dark accumulation of dark orange at the edges, with vertical orange floating traces of white paint below",
+    "Probable Cause": "Flange Sealing Failure or Coating Damage Causing Base Material Corrosion, or Bypass Navigation System Oil Leakage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent tower inspections are recommended to confirm the traces are corrosion or oil contamination",
+    "Medium- and Long-Term Repair Recommendations": "The flange connections are re-sealed and removed from the corrosion resistant",
+    "Follow-Up Inspection Focus": "Flange, connecting gaps, bolts, status and source of flow"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

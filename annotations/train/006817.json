@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The lower edge of the gray-white wind turbine is bordered by green vegetation, details are blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower is located at the bottom of the tower or the blade is located at the bottom of the tower.",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Low resolution images, no cracks, corrosion or coating visible within the contour",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not a special arrangement, and that the image is clearer.",
+    "Medium- and Long-Term Repair Recommendations": "Regularly scheduled inspections, no repairs needed",
+    "Follow-Up Inspection Focus": "Component surface coating and edge integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

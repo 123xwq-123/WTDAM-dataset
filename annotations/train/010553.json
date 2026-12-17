@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower surface metal ring with yellow orange corrosion and black gap",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower ring connecting area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of metal bands in the ring",
+    "Key Visual Evidence": "White coating exposes yellow orange corrosion stacks, visible black linear gaps",
+    "Probable Cause": "The failure of the seal caused the invasion of water vapor to cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning corrosion, checking depth of gaps, temporary corrosion prevention",
+    "Medium- and Long-Term Repair Recommendations": "After the complete removal of the coating, re-coating it with preservative, restoring the seal",
+    "Follow-Up Inspection Focus": "Expansion of ring-shaped erosion and variation in gaps"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

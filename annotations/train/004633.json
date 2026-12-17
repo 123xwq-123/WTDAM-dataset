@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind power structure is on a gray-white surface with a distinctly slanted boundary on the left side.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown location of the component",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Image blurred, only visible threaded, no cracks/corrosion/deformation characteristics",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not available for disposal, and it is recommended to get clearer image confirmation.",
+    "Medium- and Long-Term Repair Recommendations": "No need to repair, maintain regular inspections",
+    "Follow-Up Inspection Focus": "Integrity of the welding area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

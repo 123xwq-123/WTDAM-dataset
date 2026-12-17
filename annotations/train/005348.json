@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover local breakage of the opening, internal cables and support exposed, surface traces",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the naselle.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle cover/broken area at the edges",
+    "Key Visual Evidence": "The white curtain edge is irregularly cracked, the inner cable metallic support is exposed, yellow orange marks",
+    "Probable Cause": "External impact or material fatigue",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Temporary waterproofing and inspecting of the inner cable support",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged nacelle cover parts and prevent corrosion treatment",
+    "Follow-Up Inspection Focus": "Damage expansion and internal cable corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The background is gray, with a gray edge visible at the bottom",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural edges (presumably towers or foundations)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image is very blurry, with only a small gray-white surface at the bottom edge, and no visible features such as cracks/corrosion.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to re-shot clear, accurate structural surface images",
+    "Medium- and Long-Term Repair Recommendations": "Re-evaluated after the valid image is obtained",
+    "Follow-Up Inspection Focus": "The surface of the area structure needs to be photographed with emphasis"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

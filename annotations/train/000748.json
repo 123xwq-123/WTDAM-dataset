@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle tail cover and top repair platform overlooking the image",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior and top repair platform",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle, the upper right edge of the outer edge of the nacelle, where the local plaques are intertwined",
+    "Key Visual Evidence": "White coating dropped, exposing red orange corrosive metallic base material",
+    "Probable Cause": "Coating ageing, sealing failure causing water vapour to penetrate",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be maintained, grind the corrosion zone and paint it.",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the sealing of the weld, expand the repair scope of the corrosion resistant coating",
+    "Follow-Up Inspection Focus": "nacelle external welding, welding and platform connection points"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

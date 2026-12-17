@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The sloping rough surface covers scant green vegetation, with a blue background",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The base is surrounded by slopes or soil",
+    "Component System": "Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Images showing soil/slope surfaces with no metal or concrete components",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Verification of the location of the shooting confirmed the infrastructure surrounding the facility",
+    "Medium- and Long-Term Repair Recommendations": "Regularly inspect the stability of the slopes to prevent water and soil leakage",
+    "Follow-Up Inspection Focus": "Changes in soil and vegetation coverage around the foundation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

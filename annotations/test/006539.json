@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle top local specification, visible surface coating",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle on the top of the outside of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle surface, attachment connecting around the root",
+    "Key Visual Evidence": "The grey paint surface is irregularly removed, exposing orange markings",
+    "Probable Cause": "Environmental exposure leads to coating aging, water infiltration of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean corrosion areas, remove lead and add corrosion-resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Assess the overall coating status, and re-coat it completely when necessary",
+    "Follow-Up Inspection Focus": "Coating Damage Expansion and Sealing of the Connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

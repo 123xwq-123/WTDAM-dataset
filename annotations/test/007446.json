@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower internal flange connections locally specified, visible bolts and cable protective tubes",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Flanges connecting nodes",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Bolts are continuously complete, the coating is not visible to fall off, orange spots are suspected of staining rather than erosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections.",
+    "Medium- and Long-Term Repair Recommendations": "Clean the surface and check bolts for tightness when maintaining regularly.",
+    "Follow-Up Inspection Focus": "Flange connecting gaps and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

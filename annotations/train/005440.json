@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower exterior wall, local, black markings with red orange corrosion marks around the tower",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall (with signage area)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Black markings around and above, block- and fluid-shaped distribution",
+    "Key Visual Evidence": "Red orange corrosion products with zinc characteristics, covering coating and labeling",
+    "Probable Cause": "Coating Damage to Base Material Erosion, Rain Brushing to Form Rins",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, inspection of coating depth of damage, temporary protection against rust",
+    "Medium- and Long-Term Repair Recommendations": "Polished, re-sprayed corrosion resistant coating, restored mark",
+    "Follow-Up Inspection Focus": "The state of the coating of the source area and surrounding area of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

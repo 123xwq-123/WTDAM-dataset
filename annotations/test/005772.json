@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle outer edge intersection coating stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The boundary of the component is intersected and distributed in a band",
+    "Key Visual Evidence": "White paint rises and falls, and the metallic base material underneath is red orange corrosion.",
+    "Probable Cause": "Coating Ageing or failure of edge sealing causes water vapour to enter",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Grinding and local painting",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of coating life, re-coating as needed",
+    "Follow-Up Inspection Focus": "Focus on the expansion of corrosion and the integrity of surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

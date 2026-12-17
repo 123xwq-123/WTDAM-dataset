@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local grey surface of wind power structure in the background of green farms",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade Local edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface of the area is smooth, without cracks, corrosion or coating.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not required to be disposed of, and it is recommended to get clearer images.",
+    "Medium- and Long-Term Repair Recommendations": "Surface coating is a priority for regularly scheduled inspections",
+    "Follow-Up Inspection Focus": "blade leading edge and overall surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

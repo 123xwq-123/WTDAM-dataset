@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local specification of wind turbine connections with bolts and supporting parts",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural connectivity nodes",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Structural edges are clean, no visible damage on the surface",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "Maintain regular maintenance and regularly observe connections",
+    "Follow-Up Inspection Focus": "Connecting nodes weld and bolts tightness"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

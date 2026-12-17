@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local location of the surface of the wind turbine components, long-barred traces and dark spots at the bottom right corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (back edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Long-barred markings at the top left corner, and erosion at the bottom right corner",
+    "Key Visual Evidence": "Left upper left corner light irregular traces of suspected coating stripping or repairing residues, and right lower right corner dark patches of erosion",
+    "Probable Cause": "Environmental erosion causes coating to fail and base material exposure to oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection close-up examination of the depth of erosion and coating",
+    "Medium- and Long-Term Repair Recommendations": "Remove and re-brush corrosion coating",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and coating Adhesive changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

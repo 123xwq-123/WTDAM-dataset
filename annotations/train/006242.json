@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Silver metal rods are locally inscribed with a rule spiral texture on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal laces or rods",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface has a uniform spiral texture, unbroken threads, erosion, cracking or coating.",
+    "Probable Cause": "Normal textures, cause no damage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "No repair, regular attention to preservation and connectivity status",
+    "Follow-Up Inspection Focus": "Component-wide connectivity nodes and integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

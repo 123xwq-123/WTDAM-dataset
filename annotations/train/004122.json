@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower below is a local inscription, with a linear black mark on the ring to weld below.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower cylinder (below)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area of heat impact below the ring to weld, distributed horizontally",
+    "Key Visual Evidence": "Clear, deep-colored fine lines, coating Continuous damage, no visible metal base material",
+    "Probable Cause": "The residual welding stress or installation stress causes the coating to crack",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up inspection to determine if the base material is involved",
+    "Medium- and Long-Term Repair Recommendations": "If only for the damage to the coating, clean the after-fill coating to prevent corrosion",
+    "Follow-Up Inspection Focus": "The state of the area coating of the ring weld and signs of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

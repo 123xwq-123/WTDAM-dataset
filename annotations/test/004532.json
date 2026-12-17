@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine structure is locally marked with two parallel dark linear traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade surface (or tower)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local distribution of component surfaces along parallel lines",
+    "Key Visual Evidence": "Deep linear traces contrasted with the surrounding smooth surface, with no visible structural breakdowns or cracks",
+    "Probable Cause": "Water spraying or coating defects in manufacturing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection will be a close inspection of the area to determine if the coating is damaged or just stained.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local polishing and repairing of the paint is done.",
+    "Follow-Up Inspection Focus": "direction of the stripe extension and whether the endpoint is extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

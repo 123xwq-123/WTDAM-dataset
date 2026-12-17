@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blurred black spots on a gray-white background that cannot identify components",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Can't locate",
+    "Key Visual Evidence": "Only fragments of black spots, suspected noise or dust, and no damage characteristics",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot clear, focused images",
+    "Medium- and Long-Term Repair Recommendations": "Reassessment of the effective image",
+    "Follow-Up Inspection Focus": "Multi-angle high-resolution shooting of suspected locations"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

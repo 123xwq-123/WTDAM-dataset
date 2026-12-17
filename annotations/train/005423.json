@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower connects to the nacelle at the top, with white surface with red orange spots.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The cylinder on top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top surface of the tower is linearly distributed along the right side of the image",
+    "Key Visual Evidence": "White surface with a series of red orange spots, visible base material naked and orange",
+    "Probable Cause": "Coating ageing, water vapor invading and causing corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, close inspection, confirmation of stain characteristics and erosion clearance",
+    "Medium- and Long-Term Repair Recommendations": "Re-proof coating after grinding, checking for sealant",
+    "Follow-Up Inspection Focus": "The area and surrounding ring weld, connecting flange erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

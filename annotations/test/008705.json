@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The spindle has black spaces showing the structure separated or cracked",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge is attached",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the longitudinal axis, central and lower",
+    "Key Visual Evidence": "The black gaps on the edges of the cylinders show structural separation or failure of the adhesive",
+    "Probable Cause": "Fatigue load or failure of adhesive",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Drones or towers should be inspected as soon as possible to determine the depth and length of the cracks.",
+    "Medium- and Long-Term Repair Recommendations": "Injection repair or structural reinforcement according to the extent of the damage",
+    "Follow-Up Inspection Focus": "The same area of the blade as the side blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

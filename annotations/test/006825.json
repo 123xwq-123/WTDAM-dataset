@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade surface A row of triangular metal protrusions and rectangular areas with partial protrusions that slope",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Lightning receptor array",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-hand and far-right flashing pins in the center of the image",
+    "Key Visual Evidence": "The right side of the flickers are only vertical, the right side is clearly sloping, and the left side has a long, square edge with a stained glass.",
+    "Probable Cause": "Lightning or airborne cargo",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently, towers or drones have been inspected to confirm mine-proofing",
+    "Medium- and Long-Term Repair Recommendations": "Replacing the fractured and inclined flashing, restoring the lightning protection system",
+    "Follow-Up Inspection Focus": "Other flashers and lightning-sharing areas with the same blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

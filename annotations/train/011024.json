@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower Locally inscribed, a horizontal arcline is visible in the center",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower shell wall center, horizontal, arched distribution across the visible area",
+    "Key Visual Evidence": "The clear white fine, longitudinal traces contrast with the surrounding gray coating, corresponding to the characteristics of the cracks.",
+    "Probable Cause": "Residual stress or fatigue loads caused the surface to crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Apply close-sight inspection and magnetic powder or penetration scans to determine the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks require grinding, removal or replenishment and enhanced fatigue monitoring",
+    "Follow-Up Inspection Focus": "The welded area at both ends of the cracks and nearby"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

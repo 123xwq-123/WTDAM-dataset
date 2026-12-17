@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray metallic structure is locally inscribed with a row of rule triangles prominent structures",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Rain-proof wind-blown foliage/panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Metal surface flat, coating without scratching, erosion or cracking, highlighting the structure as complete",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Follow the routine inspection schedule.",
+    "Medium- and Long-Term Repair Recommendations": "Regular cleaning of the foliage gaps and ash to keep the air flowing",
+    "Follow-Up Inspection Focus": "Coating around the foliage structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "No",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface Localized with black dot marks in the center",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (central area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade surface is visible from the center of the region, with a very small single point range.",
+    "Key Visual Evidence": "White spots on the surface of the body, clear black spots, no cracks or other abnormalities around it",
+    "Probable Cause": "The surface coating is damaged by strikes or lightning strikes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently arranged close-up inspection to determine depth and whether the wound and fibrous layer",
+    "Medium- and Long-Term Repair Recommendations": "If only the coating is damaged, repaint; if the damage and structure require structural repair",
+    "Follow-Up Inspection Focus": "whether the black dot and its surroundings are enlarged or sub-layered with cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

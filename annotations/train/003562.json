@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine is white, with a red orange trail hanging over the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall and associated climbing stairs/platform",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution of white surface near adjacent structures",
+    "Key Visual Evidence": "Red orange corrosion traces, corrosion products spread with rain",
+    "Probable Cause": "Coating ageing damage causes corrosion of base materials",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean traces, location of sources, temporary anti-corruption treatment",
+    "Medium- and Long-Term Repair Recommendations": "Grinding and coating",
+    "Follow-Up Inspection Focus": "The starting point of the trail and the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

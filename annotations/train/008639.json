@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Dark traces of gray components in the lower right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade Location",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower right corner of the image is a marginal area",
+    "Key Visual Evidence": "The edges of the deep striped traces are irregular, contrasting with the surroundings",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended to arrange drones to approach high-resolution scan to confirm trace properties",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are confirmed to be repaired, they are not included in regular monitoring",
+    "Follow-Up Inspection Focus": "The area and the direction of extension along the edge of the component"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

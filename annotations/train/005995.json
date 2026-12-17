@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange patches and fine lines on a white background, lacking structural features",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "Red orange particles may be corrosive or contaminant, but no background of components can be identified",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The need to re-shoot clear photos containing macro structure references",
+    "Medium- and Long-Term Repair Recommendations": "Improving image acquisition processes to ensure target components are recognizable",
+    "Follow-Up Inspection Focus": "None"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

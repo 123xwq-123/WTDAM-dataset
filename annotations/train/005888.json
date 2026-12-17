@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle top and weather sensors, left yellow orange abnormality",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top shutter and weather sensor",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top left of the nacelle, wind towards the surface of the shell below the base of the crest",
+    "Key Visual Evidence": "The white coating has a large surface area of yellowish-orange, contrasting with the fine coating.",
+    "Probable Cause": "Long-term UV rays and high salt fog environment cause coating aging, which may cause local corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be checked, the tower is checked, cleaned and confirmed if it is eroded",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged and corrosive, removal of the coating coating should be necessary to restore protection",
+    "Follow-Up Inspection Focus": "nacelle top other sensor base, sealing and coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

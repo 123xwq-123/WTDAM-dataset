@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine is a white curved component with small black spots on the surface.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Small black spots on the left side of the image, with a very small range",
+    "Key Visual Evidence": "White coating surface 2-3 tiny irregular black spots, the shape is blurred",
+    "Probable Cause": "Unknown, possibly dirt, bird droppings or non-structural traces",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No disposal required, maintain normal inspection plans",
+    "Medium- and Long-Term Repair Recommendations": "Next close-up inspection confirms the nature of the black dot",
+    "Follow-Up Inspection Focus": "The region's coating integrity and whether there are any new defects"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower locally inscribed with flange connections and traces in the lower right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower (lower and flange connections)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower right-hand corner of the flange connects the gaps, the range limits",
+    "Key Visual Evidence": "The contrast between the yellowish-orange and grayish-white coating on the intersection is clear and corresponds to the corrosion characteristics",
+    "Probable Cause": "Flange seal failure or coating aging causes metal oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next close-up inspection to check the depth of erosion and bolts",
+    "Medium- and Long-Term Repair Recommendations": "If confirmed to be serious, remove the anti-corruption and strengthen the sealing inspection",
+    "Follow-Up Inspection Focus": "tower flange, connecting bolts and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

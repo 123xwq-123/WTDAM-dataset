@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge Metal fixed bar and black spacing components, background for grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge lightning protection system or surface attached guidance",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Metal bars are straight, fixed, tight, white, without cracks or corrosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements required and included in the regular inspection plan",
+    "Medium- and Long-Term Repair Recommendations": "Clean surfaces regularly and check the rigidity of fixed parts",
+    "Follow-Up Inspection Focus": "Metal bar connections and surrounding composite surfaces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

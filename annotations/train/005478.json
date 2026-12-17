@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge Locally characterized, black rectangular openings and metal bars, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "White body smooth, without cracks, gray smooth, black component edge rules",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements, including regular inspections",
+    "Medium- and Long-Term Repair Recommendations": "Keeping regular clean, checking for sealants",
+    "Follow-Up Inspection Focus": "Focus on the black open edge and the metal bars sealing the seal"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

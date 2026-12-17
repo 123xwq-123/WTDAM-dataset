@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Sealing the wind turbine components and the surface hanging",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root connections",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution of the intersection, extending to the right-hand side of the surface",
+    "Key Visual Evidence": "Sealing cracks, black gaps, surrounding coating, stripped, hanging on the right side",
+    "Probable Cause": "Sealing ageing cracks or construction defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and temporarily waterproof seal, observe cracks expand",
+    "Medium- and Long-Term Repair Recommendations": "Re-polishing, weatherproofing and repairing coating",
+    "Follow-Up Inspection Focus": "Complete and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

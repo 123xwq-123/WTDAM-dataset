@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower locations, NORDT printed, surface coating, stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDT below and at the top of the image, with a presentation and a band",
+    "Key Visual Evidence": "The white paint rises and falls below the letters, exposing red orange corrosion material; the top edge has traces of the paint hanging",
+    "Probable Cause": "coating aging or local water buildup causing failure, water intrusion causing base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, next maintenance window period for surface de-washing and repainting",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating with force, and re-spray the corrosion coating locally when necessary",
+    "Follow-Up Inspection Focus": "Whether the erosion area is expanding and the surrounding coating is bubbling"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

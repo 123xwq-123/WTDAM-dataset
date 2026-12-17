@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows mostly green grassland, with only a small portion of the gray-white wind turbine structure exposed in the upper right corner.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade (suggested)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Severe occlusion",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The surface area of the structure in the image is very small, and no damage characteristics can be distinguished, and the observed tiny dot-like abnormalities cannot be confirmed as to whether the damage is real.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-planning of the route to get the blade or tower full surface high-resolution images",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Clear structural images are needed to make an effective assessment"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

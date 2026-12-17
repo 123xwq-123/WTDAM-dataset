@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows only blue or gray patches with vegetation on the ground, lacking the characteristics of wind power structures",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image lacks structural textures like towers, blades, nacelle, and only the colours and vegetation.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-collected effective images of wind power structures",
+    "Medium- and Long-Term Repair Recommendations": "Optimized drone shooting paths and focus settings",
+    "Follow-Up Inspection Focus": "Ensure that images cover the target components"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

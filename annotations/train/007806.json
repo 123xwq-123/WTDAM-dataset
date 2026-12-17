@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component edge localized, visible coating stripped",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower or edge of attached structure",
+    "Component System": "tower / attached facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Lower left corner of the component edge, localised, smaller range",
+    "Key Visual Evidence": "White coating: stripped, exposed to dark underlying material, border irregularities",
+    "Probable Cause": "Wind erosion or edge stress concentration causes coating to decrease its adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record changes in the size of the damage during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "Maintenance of window period for de-corrosion prevention of base material",
+    "Follow-Up Inspection Focus": "The state of the edge and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

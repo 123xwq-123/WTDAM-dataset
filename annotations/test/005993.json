@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower has a large area of gold ribbon repairs and black traces along the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower shell wall Location, longitudinal stripes and large patches",
+    "Key Visual Evidence": "Large area gold/yellow orange repairing coating, vertical black filling traces on the right side",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate close inspection, removal of remedies confirming the following condition",
+    "Medium- and Long-Term Repair Recommendations": "Welding or corrosion-resistant repair based on the results of the scans",
+    "Follow-Up Inspection Focus": "Vertical black markings and repaired regional edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

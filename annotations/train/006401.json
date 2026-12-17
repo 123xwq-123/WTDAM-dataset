@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine blade and the hub components lie flat on the grass, separating the entire flow cover",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root and hub connectivity components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left side blade root area of surface perpendicular, metal connectors and flange",
+    "Key Visual Evidence": "Blade surface deep, fine, long-linear traces of suspected cracks, metallic pieces of red orange corrosion, coating damage",
+    "Probable Cause": "Impact or manufacturing defects that cause cracks and environmental exposure to corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "No operating and immediate injury-free testing",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace the blade, remove the aluminum and prevent corrosion treatment depending on the result of the scanning",
+    "Follow-Up Inspection Focus": "blade root, crack expansion, hub, connecting bolts and flange surface corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

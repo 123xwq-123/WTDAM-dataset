@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Natural landscape, white wind turbine edges and green markings in the upper right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade edge (suspicious)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No significant damage was seen",
+    "Key Visual Evidence": "The surface is flat, green marked, complete, without cracks, corrosion or coating.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not immediately disposed of, and it is recommended to re-shot the clear, high-speed image.",
+    "Medium- and Long-Term Repair Recommendations": "Includes regular tours and full HD photos to avoid hazards",
+    "Follow-Up Inspection Focus": "The state of the surface coating of the component and the connections between the edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

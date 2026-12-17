@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade is a black dot abnormality on the white coating near the trailing edge.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind blade (near the rear edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface center left, single-pointed isolated distribution",
+    "Key Visual Evidence": "White coating with clear black spots on top, no cracks or splits around",
+    "Probable Cause": "The first is that the \"C\" is not a \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" are not \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" or \"C\" respectively \"",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection confirmed depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If only the coating is damaged, clean the paint",
+    "Follow-Up Inspection Focus": "The area of the black dot and its surroundings are unclogged and expanding."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

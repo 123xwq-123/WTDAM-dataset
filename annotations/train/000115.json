@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle coating and blade root connecting area surface multiple areas stripping",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle coatings and connecting areas",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle, the top of the outer rim, the sides and the rear of the rim",
+    "Key Visual Evidence": "The paint surface is exposed to dark underlying skin and can be seen in many labels.",
+    "Probable Cause": "Long-term UV and windy sand erosion lead to coating ageing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Included in the next maintenance plan, recording the location of the damage",
+    "Medium- and Long-Term Repair Recommendations": "After cleaning, polish and re-coat protective paints",
+    "Follow-Up Inspection Focus": "Coating whether the area of stripping is enlarged or deepened"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

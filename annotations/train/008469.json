@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind farm is located on a white surface with gray-blocked traces and yellow-green patches.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left-hand surface of the image, splattered locally",
+    "Key Visual Evidence": "Gray-blade marks and yellow-green patches on the white base, surface textures not continuous",
+    "Probable Cause": "Environmental erosion or contamination",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of close inspection confirms the nature of the damage",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface cleaning and local repair are performed.",
+    "Follow-Up Inspection Focus": "Are the edges and surroundings of the area coating expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

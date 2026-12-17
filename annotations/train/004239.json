@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The surface of the wind turbine is marked with dark stripes and coating abnormalities",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of images on the left and center, striped and sliced",
+    "Key Visual Evidence": "Deep scratches or streaks of the coating are visible with a slightly different color",
+    "Probable Cause": "Mechanical friction or strikes with foreign objects, which cannot exclude rain spraying",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection recommended close inspection to confirm coating depth",
+    "Medium- and Long-Term Repair Recommendations": "Clean up damaged areas and repaint them for corrosion",
+    "Follow-Up Inspection Focus": "Whether the damaged area has been expanded or exposed to base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

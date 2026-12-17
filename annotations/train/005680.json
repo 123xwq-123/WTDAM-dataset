@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical wind turbine tower with a longitudinal crack in the center of weld",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower cylinder",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution along the centre of the weld",
+    "Key Visual Evidence": "The welded fish wrinkles suddenly ruptured in the middle, creating a deep cracking, edge coating stripping",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate close-up damage-free detection (magnetic powder or ultrasound) to confirm the depth of the crack",
+    "Medium- and Long-Term Repair Recommendations": "The weld quality of the batch is checked for the addition or strengthening of the product according to the results of the test.",
+    "Follow-Up Inspection Focus": "The weld extends to the area and the surrounding thermal impact area of the mother material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

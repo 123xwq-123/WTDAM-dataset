@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade, hub and full flow cover spread out over grass, collapsing or ruptured",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade, hub, whole flow cover",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade overall structure, root connecting area and ground contact points",
+    "Key Visual Evidence": "The blade separates the tower from the flat ground, the hub exposes the center, the entire flow cover separates, showing the collapse of the upper structure of the whole machine.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site lockdown to prevent secondary disasters, accident investigation and removal of debris",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade and hub components, analyze the cause of the rupture in depth and improve design",
+    "Follow-Up Inspection Focus": "Connecting bolts and blade roots to new replacement parts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

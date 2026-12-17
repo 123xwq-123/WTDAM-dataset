@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle top to crack, coating, fall off and erode",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Structural deformation; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle cover and the upper area of the NORDTANK sign",
+    "Key Visual Evidence": "The two halves of the body are covered with a faulty opening, linear cracks, red orange corrosion.",
+    "Probable Cause": "Extreme loads or fatigue that cause connection failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop-and-go inspection, temporary waterproof lockdown",
+    "Medium- and Long-Term Repair Recommendations": "Structural repair or replacement of nacelle cover, recovered corrosion resistance coating",
+    "Follow-Up Inspection Focus": "The structure of the bolts, the internal support structures, the extension of the cracks."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

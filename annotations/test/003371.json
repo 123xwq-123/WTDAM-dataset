@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows mostly scant vegetation on the ground, with the lower right corner blurring the edges of the structure",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the person is not identified.",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Lack of clear views of key structures such as wind turbine towers, blade or nacelle",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The wind turbine needs to be restored to its physical structure",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Wind turbine towers, blades and nacelle surfaces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

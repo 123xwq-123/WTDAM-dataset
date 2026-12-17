@@ -1,0 +1,145 @@
+1.4 Difficulty annotation prompt
+The following text reproduces prompt-benchmark.txt, including the original mapping instructions and boundary clauses. Placeholders denote the image, three candidate reports (one per annotation model), and fused report. The additional cot_required and path_complexity fields are annotation metadata and are not among the 24 scored report fields.
+You are an expert in evaluating wind turbine structural damage assessment.
+Do not reassess the damage. Instead, use:
+1. The input image
+2. Three independent model assessments
+3. The final fused report
+to annotate the sample's benchmark difficulty.
+Assess:
+Visual interpretation difficulty
+Reasoning depth
+Agreement among the three assessments
+Dependence on expert knowledge
+Uncertainty
+These labels support subsequent model training, chain-of-thought training, path ranking, and benchmark construction.
+----------------------------------------
+[Label definitions]
+----------------------------------------
+1. visual_quality (visual interpretation difficulty)
+V1:
+The target and damage are clear and identifiable by ordinary observation.
+V2:
+The target is clear, but identification requires careful observation.
+V3:
+Blurring, long distance, small targets, or partial occlusion is present.
+V4:
+Severe blurring, severe occlusion, or insufficient visual evidence is present.
+----------------------------------------
+2. consistency_level (inter-model consistency)
+C1:
+The three assessments reach broadly consistent conclusions.
+C2:
+Descriptions differ slightly, but the core conclusions agree.
+C3:
+Substantial differences require fusion reasoning.
+C4:
+Severe conflicts lead to inconsistent conclusions.
+----------------------------------------
+3. reasoning_level (reasoning depth)
+L1:
+Only component identification is required.
+L2:
+Component identification and damage identification are required.
+L3:
+Damage identification and risk judgment are required.
+L4:
+Damage identification, risk analysis, and O&M recommendations are required.
+L5:
+Substantial uncertainty requires expert-level reasoning.
+----------------------------------------
+4. expertise_level (expert-knowledge dependence)
+E1:
+Ordinary visual recognition is sufficient.
+E2:
+Inspection experience is required.
+E3:
+Structural damage expertise is required.
+E4:
+Wind turbine O&M expertise is required.
+----------------------------------------
+5. uncertainty_level (uncertainty)
+U1:
+Essentially no uncertainty is present.
+U2:
+Minor uncertain factors are present.
+U3:
+Critical uncertain factors are present.
+U4:
+Visual evidence is insufficient for a reliable judgment.
+----------------------------------------
+6. benchmark_level (overall difficulty)
+B1:
+Easy
+B2:
+Moderate
+B3:
+Medium
+B4:
+Hard
+B5:
+Expert-level
+Consider all of the following:
+visual_quality
+consistency_level
+reasoning_level
+expertise_level
+uncertainty_level
+when assigning the overall grade.
+Overall grade-mapping instructions
+To improve consistency, apply the following mapping and select the highest matching grade:
+B1 (Easy): V1 and C1 and L1–L2 and E1–E2 and U1.
+B2 (Moderate): V1–V2 and C1–C2 and L1–L3 and E1–E3 and U1–U2.
+B3 (Medium): V2–V3 and C1–C3 and L2–L4 and E2–E3 and U1–U3.
+B4 (Hard): V3–V4, or C3–C4, or L4 and U2–U4.
+B5 (Expert-level): V4 together with any two or more of C4, L5, U4, or E4.
+Notes:
+Give priority to the higher grade when high-difficulty dimensions coexist.
+When evidence is severely limited (V4 or U4) but the assessments agree (C1), B3–B4 may be assigned; do not assign B5 solely for insufficient evidence.
+Assign B5 only when insufficient evidence coexists with expert-level reasoning demands (L5/E4) or severe conflict (C4).
+----------------------------------------
+Rules for additional metadata
+----------------------------------------
+cot_required (whether chain-of-thought reasoning is required):
+Use yes when reasoning_level is L4/L5, benchmark_level is B4/B5, or consistency_level is C3/C4.
+Otherwise, use no.
+path_complexity (reasoning-path complexity):
+P1: A single recognition path with no reasoning branch.
+P2: Limited reasoning with one or two judgment steps.
+P3: Multi-step reasoning with branching judgments.
+P4: Complex reasoning with multiple branches and trade-offs.
+P5: Highly complex reasoning requiring expert-level evaluation of multiple paths.
+----------------------------------------
+Output requirements
+----------------------------------------
+Return JSON only.
+Do not provide explanatory text outside the JSON.
+Do not use Markdown.
+Output format:
+{
+"visual_quality": "",
+"consistency_level": "",
+"reasoning_level": "",
+"expertise_level": "",
+"uncertainty_level": "",
+"benchmark_level": "",
+"reason": "",
+"cot_required": "yes/no",
+"path_complexity": "P1-P5"
+}
+Field definition:
+reason:
+Explain the ratings of visual_quality, consistency_level, reasoning_level, expertise_level, and uncertainty_level, and how they support benchmark_level; use no more than 150 characters in the original Chinese output.
+----------------------------------------
+Input
+----------------------------------------
+Image
+{{image}}
+First assessment
+{{model_1_report}}
+Second assessment
+{{model_2_report}}
+Third assessment
+{{model_3_report}}
+Fused report
+{{fusion}}

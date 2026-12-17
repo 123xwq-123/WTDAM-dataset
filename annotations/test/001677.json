@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tubular components with vertical supporting panels, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Leverage or brace connecting nodes",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "White coating continuous uniform, edge of hole neat, no trace or painting",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The government has also made a number of changes to the rules for the use of the airport.",
+    "Medium- and Long-Term Repair Recommendations": "No repair required, recommended regular cleaning and preservation checks",
+    "Follow-Up Inspection Focus": "Connecting welds and bolts area around the holes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "No",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

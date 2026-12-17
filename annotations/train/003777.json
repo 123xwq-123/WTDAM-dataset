@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower's lower rectangular cap edge is locally damaged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel and attached cover panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower has a rectangular roof on the lower right corner, about a few centimetres wide.",
+    "Key Visual Evidence": "White coating on the edge of the cover, stripping, material tearing, dark bottom and black spots visible",
+    "Probable Cause": "Strike concentration caused by impact or installation of external objects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance is done, the removal of lead, coating and corrosion prevention",
+    "Medium- and Long-Term Repair Recommendations": "Check the tightness of the cover and replace the damaged cover if necessary",
+    "Follow-Up Inspection Focus": "Whether the edge coating and surrounding area of the cap can be further extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

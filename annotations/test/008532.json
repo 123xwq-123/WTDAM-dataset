@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is mostly in a gray-white sky background with a small white structure edge in the lower left corner.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image is extremely low in clarity, the white structure edge surface is flat, with no signs of cracking or corrosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The idea is to re-shot clear, complete structural images without any disposal.",
+    "Medium- and Long-Term Repair Recommendations": "No specific recommendations, but a valid image is to be obtained and evaluated",
+    "Follow-Up Inspection Focus": "The edge of the structure needs to be reconstructed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

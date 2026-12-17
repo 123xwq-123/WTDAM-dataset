@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle is located outside the scattered heat grid, with dark traces of the intersection.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior/thermal separator components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the heat exchanger is connected to the top and the edges are located",
+    "Key Visual Evidence": "Black stains, painting, exposing the dark bottom, suspected corrosion",
+    "Probable Cause": "Sealing aging causes water vapor to enter, coating outdoor aging to peel",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "After cleaning, grind the powder and spray the corrosion resistant paint again",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal and re-waterproof if necessary",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and coating in the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

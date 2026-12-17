@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine nacelle exterior edges, red markings and black letters below the edges",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The black letter NO below and adjacent corners, small-scale dots",
+    "Key Visual Evidence": "Red orange spots, white coating around the skin",
+    "Probable Cause": "Sealing failure or coating aging causes water to invade the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time you maintain the surface, remove the coating and prevent corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting the seal and optimizing the labeling of construction processes",
+    "Follow-Up Inspection Focus": "Rust propagation trend and sealing status of the erosion zone"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

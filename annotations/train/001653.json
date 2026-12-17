@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle cover side is lined with a rubber coating, stripped and red orange corrosion.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDTANK is distributed along the upper vertical band of the NORDTANK.",
+    "Key Visual Evidence": "White paint is removed, exposing red orange corrosion products",
+    "Probable Cause": "Sealing of the aluminum from ageing or wind-sand wear",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time you check, remove the brush and paint",
+    "Medium- and Long-Term Repair Recommendations": "Repair of the sealing and complete corrosion resistance renovation when necessary",
+    "Follow-Up Inspection Focus": "The state of the erosion area and the sealing of the seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

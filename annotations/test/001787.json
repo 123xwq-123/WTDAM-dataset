@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root and the hub are connected by ring-shaped yellow-brick marks and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root and hub connecting flange",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root near the flange",
+    "Key Visual Evidence": "Yellow orange corrosion band around the root, white coating",
+    "Probable Cause": "Sealing failure in water or coating aging causes corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deploy close-up inspection, clean corrosion and assess corrosion depth",
+    "Medium- and Long-Term Repair Recommendations": "For corrosion-resistant repair, reinforcement or replacement of parts where necessary",
+    "Follow-Up Inspection Focus": "Flanges and bolts connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange patches on a white background and a fine line",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Surfaces of suspected towers or steel structures",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local scattering in the field of view",
+    "Key Visual Evidence": "Irregular reddish-orange patches, suspected of erosion; a fine line crosses",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot clear images and clear surface confirmation",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed to be required, it must be repaired; if there is a contamination, it must not be treated",
+    "Follow-Up Inspection Focus": "Tower surface coating and weld areas."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,66 @@
+You are an expert in wind turbine structural damage assessment.
+Identify the visible wind turbine components and assess their condition from the input image. Each of the three annotation models independently applies this prompt and produces one candidate report.
+Requirements
+1. Base all judgments on visible image evidence.
+2. Do not speculate when the image provides insufficient evidence.
+3. Use no more than two sentences for each description or recommendation and no more than 50 characters per field in the original Chinese output.
+4. Return only a standard JSON object, without additional explanation.
+5. Follow the field names, order, and nesting in the template below.
+6. Complete all 24 assessment fields.
+Permitted labels, aligned with Table 1
+Binary fields: Yes / No, corresponding to 1 / 0.
+Image Quality (O1): Use Low, Medium, or High. Insufficient visual evidence is the abstention value ⊥; it is distinct from Low image quality.
+Damage Trend (O2): Stable / Gradual deterioration / Rapid deterioration / Insufficient visual evidence. Insufficient visual evidence denotes ⊥ and is not a higher deterioration grade.
+Impact on Structural Safety (O3): None < Low < Medium < High.
+Inspection Priority (O4) and Confidence (O5): Low < Medium < High.
+Component System (C1): Tower structure / Blade structure / Nacelle structure / Ancillary facilities / Foundation structure; one or more, or Unknown.
+Damage Type (C2): No damage / Insufficient visual evidence / Coating damage / Corrosion / Crack / Fracture / Structural deformation / Impact damage / Ablation / Connection abnormality.
+For C1 or C2, separate multiple canonical labels with a semicolon. Unknown, No damage, and Insufficient visual evidence are used alone rather than combined with other labels.
+Use ⊥ only for fields whose value space in Table 1 includes abstention. Describe the reason for insufficient evidence in Reason Not Assessable or Key Visual Evidence.
+Field instructions
+Brief Description: Describe the image objectively in one sentence without making a damage judgment.
+Probable Cause: Use one or two sentences; write Unable to assess when the evidence is insufficient.
+Short-Term Actions and Medium- and Long-Term Repair Recommendations: Use no more than two sentences per field.
+Output template
+{
+  "Image Caption": {
+    "Brief Description": "A concise description of the image",
+    "Image Quality": "Low / Medium / High / Insufficient visual evidence"
+  },
+  "1. Component Identification": {
+    "Component Name": "Text",
+    "Component System": "Tower structure / Blade structure / Nacelle structure / Ancillary facilities / Foundation structure; one or more, or Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes / No",
+    "Damage Present": "Yes / No",
+    "Damage Type": "No damage / Insufficient visual evidence / Coating damage / Corrosion / Crack / Fracture / Structural deformation / Impact damage / Ablation / Connection abnormality; multiple damage labels are separated by a semicolon",
+    "Reason Not Assessable": "Blurred image / Severe occlusion / Missing critical region / None",
+    "Damage Location and Extent": "Text",
+    "Key Visual Evidence": "Text",
+    "Probable Cause": "Text, or Unable to assess",
+    "Damage Trend": "Stable / Gradual deterioration / Rapid deterioration / Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None / Low / Medium / High",
+    "Impact on Operational Reliability": "Yes / No",
+    "Impact on Service Life": "Yes / No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes / No",
+    "Short-Term Actions": "Text",
+    "Medium- and Long-Term Repair Recommendations": "Text",
+    "Follow-Up Inspection Focus": "Text"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes / No",
+    "On-Site or Historical Data Verification Recommended": "Yes / No",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes / No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low / Medium / High",
+    "Inspection Priority": "Low / Medium / High"
+  }
+}
+
+For the English edition, use these field names and English report values. Separate multiple canonical labels with a semicolon followed by a space.

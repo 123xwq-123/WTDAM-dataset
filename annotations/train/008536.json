@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray-white structure is marked with light-colored stripes in the upper right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower wall or foundation surface",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area in the upper right corner of the image",
+    "Key Visual Evidence": "Cross- or striped, faintly visible traces, suspected coating falling off or repairing remains",
+    "Probable Cause": "Unable to assess; It could be construction leakage, dirt or slight coating damage.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface confirms trace properties and no treatment for stains",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, repair locally the next time it is maintained",
+    "Follow-Up Inspection Focus": "The area coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

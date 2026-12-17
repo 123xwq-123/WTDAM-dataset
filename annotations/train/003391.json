@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is of grassland on the ground, with a slight gray edge visible in the upper left corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the person is not identified.",
+    "Component System": "Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges are visible only in the upper left corner, with no damage distribution",
+    "Key Visual Evidence": "The visible gray edges are flat, without cracks, corrosion, and the rest are covered by grass.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution",
+    "Medium- and Long-Term Repair Recommendations": "Check the camera angles of the patrol equipment to ensure full coverage of the target area",
+    "Follow-Up Inspection Focus": "Tower base and base ring surface status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

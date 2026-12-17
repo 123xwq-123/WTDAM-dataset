@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's top ringed coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The cylinder on top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's upper ring area, wider",
+    "Key Visual Evidence": "White surface with orange banded area, edges smooth, surface rough and glossy",
+    "Probable Cause": "Long-term wind or mechanical wear leading to coating falling",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent tower inspections to confirm corrosion of the foundation material",
+    "Medium- and Long-Term Repair Recommendations": "Clean the surface and re-coat the corrosion coating",
+    "Follow-Up Inspection Focus": "The ring area and surrounding coating edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

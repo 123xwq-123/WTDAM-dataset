@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Vertical white traces on the surface of gray-white components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the image is left-handed, vertical, about 1/3 of the way down.",
+    "Key Visual Evidence": "White fine-tuning, irregular edges, and a marked contrast with the surrounding base",
+    "Probable Cause": "External friction or coating Local aging displacement",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection nearby to confirm the nature of the damage",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, maintain the window period repainting",
+    "Follow-Up Inspection Focus": "Coating condition in and around this area."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

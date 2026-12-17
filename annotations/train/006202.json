@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area white component surface, small dark spots in the center, upper right corner grassland",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Center of the image dot area",
+    "Key Visual Evidence": "The dark, tiny spots on the gray background are isolated and cannot distinguish between damage, stain or lens interference.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The resolution of the images is higher than the resolution of the images.",
+    "Medium- and Long-Term Repair Recommendations": "Rehabilitation plan to be confirmed and developed",
+    "Follow-Up Inspection Focus": "Near-sighted examination of central spot area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

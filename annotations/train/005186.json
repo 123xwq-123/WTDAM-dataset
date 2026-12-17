@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower surface locally marked, visible horizontal with ring-shaped seams and small seams",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel (weld area)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "A horizontal welded ring/ring near weld, dotted distribution, very small range",
+    "Key Visual Evidence": "The edges of the coating are visible black gaps or minor paint gaps, without corrosion",
+    "Probable Cause": "Transport installation collision or micro-strike",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the next time regular maintenance occurs",
+    "Medium- and Long-Term Repair Recommendations": "Included in regular preservation programs",
+    "Follow-Up Inspection Focus": "Whether the damage is erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

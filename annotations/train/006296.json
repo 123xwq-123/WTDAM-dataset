@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area of gray-white background, low left corner of grassland, lack of structural details",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Severe occlusion; Missing critical region",
+    "Damage Location and Extent": "Unable to identify",
+    "Key Visual Evidence": "No visible structural features, textures or signs of damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot images with the components clearly",
+    "Medium- and Long-Term Repair Recommendations": "Assess after obtaining a usable image.",
+    "Follow-Up Inspection Focus": "The type and location of the components must be clearly defined."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

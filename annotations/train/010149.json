@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local metallic components with circular vents, dim light",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle air intake/heat exchanger area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area of the right-hand edge of the round hole",
+    "Key Visual Evidence": "Red orange markings on the inside and edges of the right-hand round hole, contrasting with the surrounding gray-white surface",
+    "Probable Cause": "Environmental humidity causes local protective coating failure, metal base materials oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close inspection of the area to confirm the true extent of erosion",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, surface cleaning and corrosion-proof coating is performed",
+    "Follow-Up Inspection Focus": "The state of the air vents and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

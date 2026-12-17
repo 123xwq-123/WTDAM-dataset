@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows the surface of the gray-white smooth structure, which is mostly on the ground, with the edges on the right visible to the surface.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural parts (not clearly identified)",
+    "Component System": "Unidentified system"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The right side of the structure is smoothly smooth, the image is blurred but no damage is seen",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements are required to maintain normal operation",
+    "Medium- and Long-Term Repair Recommendations": "Regularly scheduled inspections",
+    "Follow-Up Inspection Focus": "Re-shoot clear and complete structural component images"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

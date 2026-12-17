@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green vegetation background, top visible dim grey white edge structure",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The edge of the blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Severe occlusion",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface of the structure is not clear and no damage can be detected",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The wind turbine is a major source of energy for the wind turbine industry.",
+    "Medium- and Long-Term Repair Recommendations": "The following is a list of the most commonly used images.",
+    "Follow-Up Inspection Focus": "Blade surface and edge integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

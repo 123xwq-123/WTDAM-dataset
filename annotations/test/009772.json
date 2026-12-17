@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge The edge of the blade is locally marked with a dark grey surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or structural connecting",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the length of the connecting rod along the edges of the component",
+    "Key Visual Evidence": "Irregular dark traces near the borderline, suspected coating wear or sealing aging",
+    "Probable Cause": "Wind ash wear, wet corrosion or aging of sealing materials",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection nearby inspection confirmed",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, regular maintenance on the surface of the coating",
+    "Follow-Up Inspection Focus": "Completeness of the edge of the intersection and whether there are cracks in the expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

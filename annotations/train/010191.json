@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine is locally inscribed with metallic panels with spikes at the bottom and small red orange spots at the top right corner.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "In the upper right corner of the image, the range is very small",
+    "Key Visual Evidence": "Red orange irregular spots, suspected of causing early corrosion of the coating to fall off",
+    "Probable Cause": "Coating Local aging or slightly erosion of the environment",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate treatment and included in the regular inspection plan",
+    "Medium- and Long-Term Repair Recommendations": "Local anti-corrosion treatment of corrosion expansion with decomposition coatings",
+    "Follow-Up Inspection Focus": "The trend of change in the corrosion spots in the upper right corner and the connection of the nail to the nail"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

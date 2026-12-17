@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge Locally written, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Located at the intersection of the component edges, with a linear distribution locally",
+    "Key Visual Evidence": "The presence of fine, dark lines near the edge adhesive pads, possibly cracks or surface stains, needs further confirmation.",
+    "Probable Cause": "Fatigue load or manufacturing defects",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, a close inspection of the site was carried out to determine if the site was a true crack.",
+    "Medium- and Long-Term Repair Recommendations": "If a crack is identified, in a timely manner spray or grind the patch to prevent it from spreading",
+    "Follow-Up Inspection Focus": "The blade trailing edge is the length of the adhesive blade."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

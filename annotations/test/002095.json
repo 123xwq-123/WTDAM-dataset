@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long-barred structures lying on the edge of the field, with a suspected wind-powered blade falling off",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (or blade section)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible component is on the ground and is completely defective.",
+    "Key Visual Evidence": "The white long-barred object lying on the grass, clearly inconsistent with normal vertical installation posture, has completely detached from the tower",
+    "Probable Cause": "The first is that the wind is not too strong, and the second is that the wind is too strong.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Emergency stop, lockout, confirmation of tower and infrastructure security",
+    "Medium- and Long-Term Repair Recommendations": "Remove damaged blade and structure health testing of the same aircraft",
+    "Follow-Up Inspection Focus": "Blade root, connecting bolts, tower, vertical and base ring"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

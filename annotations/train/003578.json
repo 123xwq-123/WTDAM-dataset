@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower locally specified, visible coating drop zone and flange connecting bolts",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (flanged connection)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower middle of the tower on the left, circular/belted",
+    "Key Visual Evidence": "White corrosion resistant coating Large area missing, exposed gray/silver white base material",
+    "Probable Cause": "Install friction, environmental ventilation or coating aging and falling",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the surface for next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attaching force, and overlaying locally when necessary",
+    "Follow-Up Inspection Focus": "If the damaged area is eroded, flange bolts state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

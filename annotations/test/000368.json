@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structural parts connections break apart, background grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root, full cover",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The component connecting edges",
+    "Key Visual Evidence": "Black gaps appear at the connections of the white cylinder and the bottom plate structure, separating the structure",
+    "Probable Cause": "Fatigue load or impact causing connection rupture",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown to prevent parts from falling off",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged whole flow cover or repair connecting structure",
+    "Follow-Up Inspection Focus": "Blade root, whole flow cover connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

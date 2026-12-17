@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower Local printing on the surface, visible black dot or linear traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local distribution of small parts",
+    "Key Visual Evidence": "White coating on top of several small black spots or short stripes",
+    "Probable Cause": "The surface is damaged by impact or slight friction caused by flying insects",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The report also highlights the importance of the EU's efforts to ensure that the EU's financial situation is maintained.",
+    "Medium- and Long-Term Repair Recommendations": "Next time, the coating is damaged, local repainting is confirmed.",
+    "Follow-Up Inspection Focus": "Signs of expansion or erosion of traces in the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

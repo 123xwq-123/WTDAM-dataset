@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine tower on the local surface, visible with a thin arched trail",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's central surface, arched, spans most of the visible area",
+    "Key Visual Evidence": "Continuous fine, long arc lines, slightly deeper in color than the surrounding coating, and a suspicious crack",
+    "Probable Cause": "Sewing defects, mechanical damage or running fatigue",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close-up inspection and penetration detection confirming nature as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are confirmed to be in need of grinding, the surface is scratched and the surface is repaired",
+    "Follow-Up Inspection Focus": "The extent of the trace area and surrounding weld, coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

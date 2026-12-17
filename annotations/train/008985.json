@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's internal tubular structure and connecting support are locally characterized, with dark stains on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tube-like components and connecting brackets",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-side connecting the base of the support and the underlying arched surface",
+    "Key Visual Evidence": "Black traces of the connector's roots and bottom appear to have eroded products",
+    "Probable Cause": "Environmental humidity causes local corrosion or oil leakage",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended on-site cleaning of the filters and inspection of the tightly sealed state of the connectors",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, de-corrosion is carried out; if leakage is detected, source is cleared",
+    "Follow-Up Inspection Focus": "Root corrosion and contamination of connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

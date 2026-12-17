@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The terrain slopes intersect with calm waters, without wind power",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the \"Natural Landscape\".",
+    "Component System": "The first is the \"Shock of the Wind\"."
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image shows no wind power components, such as towers, blades, foundations, and more.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Confirm the target and recover the images of the wind turbine components",
+    "Medium- and Long-Term Repair Recommendations": "The image is not needed to be corrected.",
+    "Follow-Up Inspection Focus": "The main structures of the wind turbine tower, blade, base, etc."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

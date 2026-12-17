@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally inscribed wind turbine nacelle housing with connecting bolts, metal attachments and repair panels",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle top connections, cable exits, metal attachment roots and bolts connections",
+    "Key Visual Evidence": "The bolts on the left have red orange markings, and the right side of the panel coating reveals a large area of stripped bottom.",
+    "Probable Cause": "Long-term outdoor environment causes coating ageing, rainfall infiltration causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage, clean and repaint it during the next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "After removal, re-spray the preservative coating to check sealing",
+    "Follow-Up Inspection Focus": "Coating Damage expansion and bolts corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

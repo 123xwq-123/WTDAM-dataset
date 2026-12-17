@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical wind power attachments locally highlighted, see TANK type, graphite lines, corrosion and coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle storage tank",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of bands near the lower edge and connecting flange, local surface",
+    "Key Visual Evidence": "Clear red orange spots and white paint strips",
+    "Probable Cause": "Coating ageing failure, environmental humidity causing base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove traces, grind damaged surfaces, and spray reset corrosion paints",
+    "Medium- and Long-Term Repair Recommendations": "Strengthen corrosion control, assess thickness of the body walls and replace them when necessary",
+    "Follow-Up Inspection Focus": "Expansion corrosion, connecting flange bolts, welding and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

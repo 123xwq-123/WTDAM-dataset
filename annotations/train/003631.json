@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine nacelle top light blue surface, rectangular repair covering and connecting points",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior repair of the cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Lower/left lower region of the rectangular cover plate, irregularly patched",
+    "Key Visual Evidence": "The cover is interesting color coating, stripped, exposed yellow orange corrosion material",
+    "Probable Cause": "Long-term UV and rain erosion lead to coating ageing and wear",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating and add corrosion paints for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal of the cover and surrounding coating",
+    "Follow-Up Inspection Focus": "The corrosion of the cap board and the bolts connecting it"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

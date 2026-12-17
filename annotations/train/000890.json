@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows the grassland background and local white structure, with black-letter markings",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Local white painted structures",
+    "Component System": "Tower structure or Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The wheels were not damaged by any signs of cracks, corrosion, coating, damage or other damage.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not a disposal, and it is recommended to get a clearer and more complete image.",
+    "Medium- and Long-Term Repair Recommendations": "No recommendations, based on a full inspection",
+    "Follow-Up Inspection Focus": "The next inspection is recommended to confirm the integrity of the coating in the area."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

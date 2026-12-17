@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade surface vertical black gap in the middle of the flow generators array",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The current generator",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Central of the flow generator array",
+    "Key Visual Evidence": "The black vertical stripe gap between two white triangles",
+    "Probable Cause": "Failure to attach or impact causing a fall",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up of the landing",
+    "Medium- and Long-Term Repair Recommendations": "Re-attach or replace the flow generators",
+    "Follow-Up Inspection Focus": "The state of the site and its surroundings"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

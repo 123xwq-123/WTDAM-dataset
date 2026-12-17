@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coating surface locally eroded patches and spotted traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image's upper left corner erodes the patches, stretching downward, pointed, striped traces",
+    "Key Visual Evidence": "Red orange erosion patches, vertical chain-shaped spots, and connecting edge marks",
+    "Probable Cause": "coating aging or local damage, water vapor invasion causing corrosion of base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface cleaning, defrosting and corrosion prevention coating repairs",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating with force, expand the repair range when necessary",
+    "Follow-Up Inspection Focus": "Whether the erosion area has been enlarged, connectors and weld coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

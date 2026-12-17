@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange connecting yellow orange ageing coating and black vertical lines",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower flange connections and adjacent longitudinal weld areas",
+    "Key Visual Evidence": "Yellow orange ageing coating, black lines running through two rectangular blocks (suspected cracking monitoring device)",
+    "Probable Cause": "Anti-corrosion sealing; shifting load causing weld or mother material fatigue cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate close-up and lossless detection to confirm the depth of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "The results of the tests showed that the anti-corrosion coating was repaired and re-created.",
+    "Follow-Up Inspection Focus": "The extent of the cracks, the connection of the flange bolts and the yellow orange region changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "High-rise view, blade trailing edge White structure and grassland, edges with black fixed parts",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade trailing edge is a local area of the edge",
+    "Key Visual Evidence": "Red orange spots on the edges of the white component in the lower right corner, accompanied by a black fixed structure",
+    "Probable Cause": "Environmental exposure to metallic corrosion or coating aging and decay",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular close inspection confirms the red-orange material",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, removal and re-brushing of corrosion resistant coating",
+    "Follow-Up Inspection Focus": "blade trailing edge, attachment point for the blade and attachment facilities"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

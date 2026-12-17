@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover top and connecting structure specification, surface corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover and top connecting structure",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle cover side text above and above the cylindrical structure connecting the ends",
+    "Key Visual Evidence": "White coating exposes red orange markings, connecting flange with black gaps and misspotting marks",
+    "Probable Cause": "Coating ageing leads to corrosion of base materials, failure of sealing connections",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended recent tower inspections, erosion clearance and assessment of the integrity of the connections",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistant treatment, re-spray coating and replace aging seals",
+    "Follow-Up Inspection Focus": "Connecting gaps expanding, erosion spreading areas, signs of internal water runoff"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

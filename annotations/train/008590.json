@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade tip area has dark anomalies, suspected impact marks",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade tip tip, pointed area",
+    "Key Visual Evidence": "The surface of the blade is white with distinctly irregular dark patches, which contrast strongly with the coating.",
+    "Probable Cause": "Remains of high-speed impact of birds or aliens",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close inspection and clearance of foreign objects",
+    "Medium- and Long-Term Repair Recommendations": "If surface damage is confirmed, local remedies to prevent rainfall erosion",
+    "Follow-Up Inspection Focus": "Whether or not there are cracks around the deep spots"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

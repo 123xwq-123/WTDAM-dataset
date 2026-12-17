@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windblade Local edge, green grassland background, a dark doted mark on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (local edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade visible at the edge, spotted area",
+    "Key Visual Evidence": "A dark white surface, irregular spots on the edges, and the coating seems to have fallen off.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of close-up photos confirm the nature of the damage",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs to prevent expansion",
+    "Follow-Up Inspection Focus": "The damage site and surrounding area has not been expanded or altered"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white structure has two rounded, shallow patches on the surface.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is circular in two areas on the left, with a range limit",
+    "Key Visual Evidence": "The white background is a clear, light-colored circular plaque on both edges, with a distinct contrast with the surrounding colour.",
+    "Probable Cause": "Local repair or coating",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to see the site to confirm if there are any repair marks and to check the edges for skin.",
+    "Medium- and Long-Term Repair Recommendations": "If the repairs are done correctly, no treatment is required or the anti-corrosion coating is re-painted",
+    "Follow-Up Inspection Focus": "The state of the circular area and its edge coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

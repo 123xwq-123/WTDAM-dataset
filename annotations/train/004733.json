@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windblade tip, with a deep, thin, long mark on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade tip area, thinly stripped, smaller in range",
+    "Key Visual Evidence": "The white fur surface has a clear, dark fine line, which is suspected of being a basal fracture.",
+    "Probable Cause": "Surface fractures caused by strokes or stress concentrations",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended that the next inspection focus on the spot and ensure the depth of the damage.",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are found, grinding, filling, and repairing are required",
+    "Follow-Up Inspection Focus": "The extent of the damage and the surrounding area cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

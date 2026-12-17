@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey-white surface, yellow lines and irregular grey patches, with a visceral band",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge and central intersection of the image",
+    "Key Visual Evidence": "The surface is uneven in color, yellow and gray patches, irregular patterns, and spots.",
+    "Probable Cause": "Environmental exposure or pre-existing repair",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up inspection to confirm coating status and base material status",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be fallen off or eroded, clean and re-coat",
+    "Follow-Up Inspection Focus": "The region's coating integrity and interconnection changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

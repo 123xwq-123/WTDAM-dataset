@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's outer vertical supporting components underneath the tower are fractured and separated",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower external vertical supporting components (presumably a climbing ladder bracket or support)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Connections or bodies underneath the component",
+    "Key Visual Evidence": "There are no signs of any connection, no obvious gaps and upside downs.",
+    "Probable Cause": "The first is that the body is not able to detect fatigue, corrosion or external impact.",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, discharge of the cause of rupture and removal of loosening parts",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged components, check for hazards of similar components",
+    "Follow-Up Inspection Focus": "tower external all accessories and supporting structures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

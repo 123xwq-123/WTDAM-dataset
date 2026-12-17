@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The cylindrical white component rings to the junction of the spindle have corrective traces and corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle tail exhaust pipe or connecting cylinder",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of cylinder component rings to the intersection of the cylinders",
+    "Key Visual Evidence": "Yellow orange corrosion bands pass through black irregular gaps with sealed edges",
+    "Probable Cause": "Temporary repair after vibration causes the seal to fail or break",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the tower, clean the corrosion, check the damage and confirm the cracks",
+    "Medium- and Long-Term Repair Recommendations": "Removal of patches, re-sealed anti-corrosion or reinforcement treatment",
+    "Follow-Up Inspection Focus": "The ring to the seal and the surrounding coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

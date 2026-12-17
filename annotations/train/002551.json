@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle is open and the edges are not fit",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle is visible locally, where the exterior of the nacelle is intersected with the adjacent structure",
+    "Key Visual Evidence": "The white curtain edge is irregularly black between the subject and the edge is not suitable for opening",
+    "Probable Cause": "Long-term wind load vibrations that cause loosening of connectors or structural fatigue deformation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install on-board checks to confirm the connectivity tightness and gap size",
+    "Medium- and Long-Term Repair Recommendations": "The waterproofing of the tight connectors or corrected deformities",
+    "Follow-Up Inspection Focus": "Changes in gaps and expansion of surrounding erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

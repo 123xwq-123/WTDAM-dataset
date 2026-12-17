@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is extremely dark with blurry spots on the surface and white edges on the right.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's exterior wall (suggested)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the image",
+    "Key Visual Evidence": "Irregular dark spots, suspected dirt or coating falling off, insufficient lighting to identify the base material",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Improve light re-shooting or near-site inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repair is done",
+    "Follow-Up Inspection Focus": "The area of the spots above the image"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

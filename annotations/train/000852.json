@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Deep green vegetation background, slight white arched edge at the bottom right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown components (presumably blade or tower edge)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Severe occlusion",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The surface is smooth, with no cracks, corrosion, and other abnormalities, but the surface is small.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The idea is to re-photograph clear structural surfaces without disposal.",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Full-component high-resolution images are needed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

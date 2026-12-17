@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower tops link to the nacelle, with ribbon repair marks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and adjacent tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower top flange connects below, distributed vertically along the axis",
+    "Key Visual Evidence": "The white body surface has vertical, non-consecutive gaps and is covered by a golden band",
+    "Probable Cause": "Fatigue load or manufacturing defects that cause the hull to crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clearing the ribbon, checking the actual length and depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "Welding or reinforcement repair based on the results of the damage-free testing",
+    "Follow-Up Inspection Focus": "The state of the cracks expansion, flange, connecting bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

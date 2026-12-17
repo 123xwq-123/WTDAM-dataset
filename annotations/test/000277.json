@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover left surface coating damage and corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the nacelle cover to the left and near the attachment",
+    "Key Visual Evidence": "White paint stripped to reveal red orange markings, and the edges were obvious.",
+    "Probable Cause": "Coating ageing failure causes electrochemical corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating to prevent expansion during the next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Examination of deep corrosion, replacement of plates or complete corrosion resistance renovation if necessary",
+    "Follow-Up Inspection Focus": "Expansion and leakage of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

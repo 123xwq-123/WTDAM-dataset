@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade is white, with a white surface, with a grassed area on the left edge, scattered with small black spots.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Center and lower right, scattered, smaller scope",
+    "Key Visual Evidence": "Small black spots or craters, some of them short-spaced, appear on the white surface",
+    "Probable Cause": "The coating is slightly damaged by erosion, insect impact or small strikes",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, close-up inspection to confirm the nature of the spots",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, regular maintenance and local repair to prevent corrosion",
+    "Follow-Up Inspection Focus": "Coating status and expansion trends in the region"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

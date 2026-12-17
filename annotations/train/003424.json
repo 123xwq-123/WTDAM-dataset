@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-electric blade surface is locally inscribed, with long-barred traces visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade surface, longitudinally distributed along the axis",
+    "Key Visual Evidence": "Several parallel dark-length stripes with distinct texture differences from the surrounding smooth paint surface",
+    "Probable Cause": "Coating Aging layering or manufacturing defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deploy close-up visual inspection or drone approaching confirmation of shooting",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be layered, it is necessary to grind and re-coat the coating.",
+    "Follow-Up Inspection Focus": "Whether the area of the long-barred trail has been enlarged or stripped"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

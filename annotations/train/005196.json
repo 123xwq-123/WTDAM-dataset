@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower door chain connections locally inscribed, visible corrosion and coating falling off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower door chain and connecting panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper side panel edges, brake chains and surrounding bolts",
+    "Key Visual Evidence": "The white coating on the edge of the panel, which is peeling off, exposes red orange corrosion products, and leaves near the chain.",
+    "Probable Cause": "Long-term exposure to outdoor, failure of the seal to seal lead to water vapor intrusion causing electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The surface is removed and repainted as soon as possible with corrosion resistant paint and paint",
+    "Medium- and Long-Term Repair Recommendations": "Replacing the ageing seal to prevent water vapor from entering again",
+    "Follow-Up Inspection Focus": "The state of the bolts, the extent of the corrosion to the parent material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower completely collapsed lying on the ground, scattered debris around it",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower (with nacelle and blade remains)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire tower, the base connections at the bottom, the nacelle and the blade area",
+    "Key Visual Evidence": "tower lying on the ground, bottom separated from base, blade broken, nacelle shattered touch",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, power cut, search of surrounding power grids and road safety",
+    "Medium- and Long-Term Repair Recommendations": "Investigation of accidents, demolition of wreckage, evaluation of infrastructure safety and reconstruction",
+    "Follow-Up Inspection Focus": "Tower welds and bolts connecting to the wind farm"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

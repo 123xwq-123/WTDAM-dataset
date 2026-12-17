@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle cover is marked with a local corrosion and coating.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top cover and cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Close to the edge of the right-hand cover and the attachment, near the cable tow chain",
+    "Key Visual Evidence": "Red orange rusting patches on white paint, coating damaged",
+    "Probable Cause": "Coating Aging or extreme friction causes water vapor to enter the base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time you take care of the paint, stop it immediately.",
+    "Medium- and Long-Term Repair Recommendations": "Regular coating inspection, local spraying when necessary",
+    "Follow-Up Inspection Focus": "Extended and solid state corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

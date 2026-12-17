@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle outer shell with the hub connecting area is locally inscribed, visible coating damage and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top and connecting parts of the outer shell",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom right corner of the image nacelle Local splashy distribution of the surface",
+    "Key Visual Evidence": "White coating at the bottom right, stripped, base material red orange, black sealing tape visible on the surface",
+    "Probable Cause": "Outdoor environment long-term erosion leading to coating aging failure, base material oxidation corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating from the erosion zone during the next maintenance, recording the location",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the overall coating condition, local or overall corrosion resistance renovation when necessary",
+    "Follow-Up Inspection Focus": "Extended corrosion, sealing and fixed band status of the connection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle has a crater impact surface, with the attached trifoliate component falling over the ground",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior and associated facilities (backward blade components)",
+    "Component System": "Nacelle structure; Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle surface, with the attached components completely off the ground",
+    "Key Visual Evidence": "The white trifoliate component lies at the junction of the grass; the nacelle surface has irregular craters",
+    "Probable Cause": "Strong wind or external force causes the connection to fail and damage the surface of the impact",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, cleaning off parts, checking connections",
+    "Medium- and Long-Term Repair Recommendations": "Replace or repair damaged components and connecting structures, repair nacelle coating",
+    "Follow-Up Inspection Focus": "Connectors, welds and impact areas for similar accessories"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

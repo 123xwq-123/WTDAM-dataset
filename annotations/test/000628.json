@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical wind power components local surface and grassland background",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image center is left-handed, very small dot-like distribution",
+    "Key Visual Evidence": "Several tiny dark spots on the white surface, suspected coating, local stripping",
+    "Probable Cause": "The resulting material is a solid, but not a solid, and the resulting material is a very fine, but not a very good, material.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next round of inspection will confirm the nature of the spots.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local corrosion repair",
+    "Follow-Up Inspection Focus": "Changes in surface coating in the region"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

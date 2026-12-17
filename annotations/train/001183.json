@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade with a view of the viewpoint at the base of the hub flange, with a background of grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root and hub connecting flange",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "blade root White coating with no cracks, flange plates and bolts with no obvious corrosion or loosening",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular cleaning and inspection, and monitor the ageing of sealed containers",
+    "Follow-Up Inspection Focus": "The connecting point of the bolts, the torque, the sealing of the flange, the ageing of the bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

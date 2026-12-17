@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The structure of the tower is on the top of a structure (presumably a wind tower) with a large bird population in the background.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The building is a Grade II listed building.",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The low-resolution device has no cracks or deformations, but cannot detect details such as corrosion, cracks or other things.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resolution images or on-site crawling are recommended",
+    "Medium- and Long-Term Repair Recommendations": "Regular periodic on-site eye inspection, focusing on connecting nodes and corrosion resistance",
+    "Follow-Up Inspection Focus": "The tower's body nodes, the lines connecting the tower, the structure of the overhang"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

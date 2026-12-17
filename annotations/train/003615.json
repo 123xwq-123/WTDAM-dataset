@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Long tube structures lying on the grass, with rust on the left and grey wrappings on the right",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Ground-tube components (suspected as cable protective tubes or ground-drawn downline pipes)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire length of the component is affected, with severe erosion on the left side and packaging on the right side.",
+    "Key Visual Evidence": "Tubular laying in the grass, red orange corrosion on the left and metal mesh exposed, gray cover on the right, fastened by bandages",
+    "Probable Cause": "Strong winds or failure of foundations lead to collapse, long-term corrosion accelerates structural damage",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site verification of component functionality and causes of downturns, electrical safety checks",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged pipe sections and strengthen the foundation, repair corrosion protection",
+    "Follow-Up Inspection Focus": "Fixed state and cable protection of the wind turbine infrastructure and associated facilities"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

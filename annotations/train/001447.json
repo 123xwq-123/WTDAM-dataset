@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blades tip, with a green grassland background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The edge of the leaf surface is continuously smooth, coating is uniform, and the normal molding line is visible",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular eye inspections and watch out for the leaf tips lightning protection system",
+    "Follow-Up Inspection Focus": "Flexible blade and front edge protection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

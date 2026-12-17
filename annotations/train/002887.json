@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metal surface localization, coating, stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left side near the junction, fragmented",
+    "Key Visual Evidence": "Grey naked area on the left and red orange spots on the bottom left",
+    "Probable Cause": "Long-term exposure to coating causes aging and oxidation corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, a field survey was conducted to confirm the depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Remove the corrosion resistant coating and spray it again",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and sealing of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

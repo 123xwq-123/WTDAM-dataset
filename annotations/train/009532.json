@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade edge localized, surface coating, damage and scratching",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is concentrated at the edge, distributed sparse-pointed",
+    "Key Visual Evidence": "Many dark irregular coating falling out, exposing the underlying material",
+    "Probable Cause": "The impact of rain, erosion or small strikes",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time we maintain the coating, we clean and repair it.",
+    "Medium- and Long-Term Repair Recommendations": "Regularly inspected edge coating, upgraded anti-erosion materials",
+    "Follow-Up Inspection Focus": "Blade leading edge and leaf edge coating changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

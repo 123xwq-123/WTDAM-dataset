@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower has vertical cracks on the surface of the letter D.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower surface mark coating",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The letter D is centered, with vertical cracks about 2/3 of the height of the letter",
+    "Key Visual Evidence": "The letter D is visible in the center of the clear vertical black gap, the coating is cracked",
+    "Probable Cause": "Hot swelling, cooling or slight impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up to depth of crack",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is cracked, the paint, wound and base material will be tested without damage.",
+    "Follow-Up Inspection Focus": "Extending cracks in the letter D and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

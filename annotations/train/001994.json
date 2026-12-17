@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windscrew blade placed locally on grass with vertical linear markings on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or trailing area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Combined line/connection area extending along the component axis",
+    "Key Visual Evidence": "Continuous deep fine lines, slightly rough edges, and a clear contrast with the surrounding smooth surface",
+    "Probable Cause": "Concentrate or transport the voltage of the welding joint",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Use magnifying glass or damaged-free detection to confirm the depth of cracks after cleaning the surface",
+    "Medium- and Long-Term Repair Recommendations": "If the surface cracks are shallow, they can be repaired by grinding; if the base material is deep, they can be repaired by spraying.",
+    "Follow-Up Inspection Focus": "The coating on the linear trace area and its two-sided extension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

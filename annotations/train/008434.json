@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade white surface localized, black damage to the edge of the right side of the cylindrical attachment structure",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade surface is attached to the blade surface.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges and spaces of the right-hand side of the image",
+    "Key Visual Evidence": "White surface material is curved or missing, exposing a black bottom",
+    "Probable Cause": "Strike or failure of adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close inspection to determine the depth of damage and whether the lightning protection system is involved",
+    "Medium- and Long-Term Repair Recommendations": "If only the coating is removed and repairs are needed, if the attachment is not working properly, the attachment must be reattached.",
+    "Follow-Up Inspection Focus": "The state of the expansion of the region and its surrounding annexes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

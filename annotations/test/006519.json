@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metal component edge coating, stripping and corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower flange or outer edge connector",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Irregular banding along the edges of the components",
+    "Key Visual Evidence": "The white paint surface is broken down, and the metallic base material below is deep orange oxide corrosion.",
+    "Probable Cause": "Long-term humidity causes coating failure, causing electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Grinding and repainting of corrosion areas",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of coating, repair with heavy corrosion resistance system",
+    "Follow-Up Inspection Focus": "The height of the flange, the connecting point, the edge of the door frame and the weld"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

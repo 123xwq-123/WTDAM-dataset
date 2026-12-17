@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine hubs full flow cover and connecting area specification, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub full cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right and lower surfaces of the whole flow cover, irregular patches",
+    "Key Visual Evidence": "White paint is exposed to gray underneath, and the surface is rough.",
+    "Probable Cause": "Wind erosion, strikes or maintenance of collisions",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean, grind and repaint the next time it is maintained",
+    "Medium- and Long-Term Repair Recommendations": "Strengthen surface protection after the check of the base material without cracks",
+    "Follow-Up Inspection Focus": "Coating Damage area and connecting area of surrounding bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

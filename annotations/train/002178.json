@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind turbine has a red orange corrosion on the surface, and is marked 'NORDTANK'.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Identify the upper and lower regions, distributed in bands",
+    "Key Visual Evidence": "White coating stripped, exposed red orange markings",
+    "Probable Cause": "Coating Ageing or mechanical damage resulting in corrosion failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning and repairing corrosion-resistant underpaints and face paints",
+    "Medium- and Long-Term Repair Recommendations": "Establish a regular anti-corruption inspection program",
+    "Follow-Up Inspection Focus": "The state of the area edges and seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

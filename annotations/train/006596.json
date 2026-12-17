@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower edge metallic components locally characterized, visible red orange corrosion and coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel edge or flange connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linearly continuous distribution along the edges of the components",
+    "Key Visual Evidence": "Red orange iron oxide traces at the edges, surrounding coating rising and falling",
+    "Probable Cause": "Coating Ageing or marginal sealing failure causes water vapor to enter and cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Local de-icing and corrosion-resistant coating to be done as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Inspection of coating on the same edge, overall corrosion protection when necessary",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and damage to surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

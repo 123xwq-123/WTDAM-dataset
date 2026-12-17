@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind farm surface and green grassland intersection",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Local extrastructural surfaces",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The surface is continuously complete, without cracks, corrosion, coating, damage or impact marks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The government has not taken any special measures to maintain normal inspection plans.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping a regular maintenance cycle without targeted repairs",
+    "Follow-Up Inspection Focus": "It is recommended to take clear images of structural features such as welds, bolts, etc."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

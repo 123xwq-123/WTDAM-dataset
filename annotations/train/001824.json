@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root is marked with a grey ring area at the top of the tower",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root near the hub flange, circled",
+    "Key Visual Evidence": "White coating is replaced by gray irregular material, which is rough in texture and contrasts sharply with the surrounding smooth surface.",
+    "Probable Cause": "Suspected repair treatment or sealing aging caused the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "It is recommended to check the historical transport records and arrange close inspection to confirm the gray regional nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating needs to be re-proofed, and if the cracks are repaired, the expansion is monitored regularly.",
+    "Follow-Up Inspection Focus": "blade root bolts connecting zones and edges of gray areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

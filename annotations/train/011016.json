@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally inscribed on top of the wind turbine tower, the top connects to the nacelle, with a gap visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top full flow cover/connection cover",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's top is connected to the cylinder wall by a full curved undercurrent, and is surrounded locally by a wall of glass.",
+    "Key Visual Evidence": "The white cover separates from the cylinder wall along the underside, creating a visible black gap, covering the outer drum.",
+    "Probable Cause": "bolts are loose or unstable, and strong wind loads cause deformation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Set up tower inspection as soon as possible for connection bolts and sealing",
+    "Medium- and Long-Term Repair Recommendations": "If loose, it is tight and sealed, and if deformed, it is necessary to evaluate the replacement.",
+    "Follow-Up Inspection Focus": "tower top of the tower and internal watermarks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge Locally close to grassland, the edges are red and black with damaged",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade trailing edge is a local area of the edge",
+    "Key Visual Evidence": "Red oddities attached with black irregular breakage marks on the edges",
+    "Probable Cause": "The impact of the alien caused local damage and the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended stop-and-go or drone inspection, clearance of red specimens and confirmation of depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "Repair and restoration of the edges and coating of the damaged areas to prevent water vapour from entering",
+    "Follow-Up Inspection Focus": "blade trailing edge and nearby areas of the state of attachment and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

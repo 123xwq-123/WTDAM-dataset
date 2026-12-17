@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blurred image shows the blade with a triangular structure on the edge, with a flying bird in the background sky.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge attachment structure",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No visible damage area",
+    "Key Visual Evidence": "Image blurred, only recognizing the edges of the blade, a sequence of triangular structures arranged in succession, without breaking or falling off",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not a special arrangement, and that the image is clearer.",
+    "Medium- and Long-Term Repair Recommendations": "Unrepaired, enhanced image quality",
+    "Follow-Up Inspection Focus": "The complete attachment of the blade edge attachment structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

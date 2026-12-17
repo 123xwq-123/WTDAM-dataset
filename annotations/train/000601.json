@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower locally inscribed, ring-shaped irregular areas, scattered parts of the background",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower is a landmark of the city.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is connected in a circular circular pattern around the cylinder",
+    "Key Visual Evidence": "The tower is tilted with a slight angle to the ground, with a golden orange ring on the surface, a white blade and black nacelle remains on the background.",
+    "Probable Cause": "Structural failure caused by lightning strikes or extreme winds",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closures, organizing professional surveys and preventing secondary disasters",
+    "Medium- and Long-Term Repair Recommendations": "Analysis of the underlying causes, evaluation of reconstruction or replacement, and inspection of the same model",
+    "Follow-Up Inspection Focus": "The tower foundation, flange bolts, lightning protection system"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

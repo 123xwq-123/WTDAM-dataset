@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's exterior walls are surrounded by dark spots and craters, and the background grasslands.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is scattered around the center right of the image.",
+    "Key Visual Evidence": "The white paint surface shows a dark crater, coating, cracking, and red orange erosion in the upper left corner.",
+    "Probable Cause": "External hardness impacts (steels, tools colliding) lead to coating, damage and corrosion of the foundation material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of depth of pit, clean paint and corrosion prevention treatment",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspections of the area to prevent further corrosion",
+    "Follow-Up Inspection Focus": "Expansion of the damage point erosion and extension of the cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

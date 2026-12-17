@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge A silk-shaped noise reducing structure and white composite material surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge is a type of blade.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "White surface without cracks, stripping, and the aluminium structure completely without corrosion or deformation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections.",
+    "Medium- and Long-Term Repair Recommendations": "Regular cleaning is recommended without repair and maintains air performance",
+    "Follow-Up Inspection Focus": "The state of the coating and surrounding coating connecting the coating to the subject"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The natural landscape is blurred, and wind power structures are not visible",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The images contain only green vegetation and water, no towers, no blades, etc.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot clear images of wind power components",
+    "Medium- and Long-Term Repair Recommendations": "Check the image collection equipment alignment and focusing system",
+    "Follow-Up Inspection Focus": "Make sure the target contains the wind turbine structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

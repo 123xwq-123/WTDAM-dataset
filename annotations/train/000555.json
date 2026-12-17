@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind turbine nacelle of the NORDTANK is coated with corrosion.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle side of the exterior NORDTANK upper and lower edges",
+    "Key Visual Evidence": "White paint slices fall off, red orange marks are evident",
+    "Probable Cause": "Coating ageing failure, water intrusion causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended tower inspection and removal of coatings to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspection of the overall coating condition, renovation and strengthening of corrosion resistance when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the corrosion area and corrosion at the connecting bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade White surface and metallic stripes with red orange spots",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface and edge metal bars",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Below-right and below-left areas of the white surface near the metal bars",
+    "Key Visual Evidence": "Red orange spotted markings, similar to coating, peeling or traces, but whether the base material is eroded is uncertain",
+    "Probable Cause": "The impact of external foreign objects or coating aging causes local damage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and confirm the stain quality at the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local paint repainting will prevent corrosion",
+    "Follow-Up Inspection Focus": "Are there any red orange areas that have been expanded or coated?"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine tower locally inscribed, with rounded openings and arched connections below",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The edges of the round hole are smooth, without cracks, with uniform arc curvature, and without paint damage.",
+    "Probable Cause": "None",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Maintaining regular patrols, without special disposal",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular corrosion controls to ensure the integrity of the coating",
+    "Follow-Up Inspection Focus": "whether or not there is corrosion around the round hole and the arched intersection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

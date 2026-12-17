@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Road vegetation vehicles, top edge like blade, local extremely blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "No wind power component included",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Image blurred and critical area missing",
+    "Damage Location and Extent": "No visible damage area",
+    "Key Visual Evidence": "The images show a predominantly ground background, with the top only blurring white edges, and no wind power structure can be identified.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot clear images of the entire wind power component",
+    "Medium- and Long-Term Repair Recommendations": "Establish a standardized image collection process to ensure components are visible",
+    "Follow-Up Inspection Focus": "Confirmation of the shooting objectives and angles"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

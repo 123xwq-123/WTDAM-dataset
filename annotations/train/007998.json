@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray-white structure is localized, with a dark linear trace in the middle, and green vegetation on the right.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower wall or concrete base surface",
+    "Component System": "Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear regions with a diagonal distribution in the center of the image",
+    "Key Visual Evidence": "A linear trace of dark shadows that cannot be distinguished from structural cracks or construction seams",
+    "Probable Cause": "Unable to assess. Possible explanations include a shrinkage crack, settlement, or a joint between precast components.",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up inspection of the site to confirm trace nature",
+    "Medium- and Long-Term Repair Recommendations": "If a damaging crack is identified as needing to be closed or reinforced",
+    "Follow-Up Inspection Focus": "Linear trace extension changes in endpoints and surrounding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

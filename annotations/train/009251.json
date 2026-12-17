@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is extremely blurry, with gray-white surfaces intersecting with a bright background, and details are seriously missing.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the person is not identified.",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image signal is extremely low, over-exposed and lacks detail, and no damage can be identified.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The video was shot in high resolution, with a clear multi-angle image.",
+    "Medium- and Long-Term Repair Recommendations": "Regulating the standard of inspection to ensure image clarity",
+    "Follow-Up Inspection Focus": "The obscured area needs to be re-examined"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

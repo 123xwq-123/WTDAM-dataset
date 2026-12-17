@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle external turbine local inscription, visible to the turbine and the attached structure",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area below the left edge of the connector and connector",
+    "Key Visual Evidence": "Orange traces and suspected leakage of water, coating locally stripped",
+    "Probable Cause": "Long-term erosion of the outdoor environment leads to sealed ageing and rainfall leakage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection will focus on the area, cleaning and confirming the extent of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, it is necessary to remove the aluminum, prevent corrosion and re-seal it.",
+    "Follow-Up Inspection Focus": "Sealing and corrosion of accessories"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

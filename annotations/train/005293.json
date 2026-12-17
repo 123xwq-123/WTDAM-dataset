@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade trailing edge Local specification, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade trailing edge along the edge",
+    "Key Visual Evidence": "The back-end of the cork is a white, viscous gap, the adhesive layer separates",
+    "Probable Cause": "Long-term shift loads that cause sticking fatigue failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The length of the cracks measured by close inspection is arranged as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "The use of the use of the brush to repair the damage and restore integrity",
+    "Follow-Up Inspection Focus": "Focus on other areas of the stretch and back of the cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

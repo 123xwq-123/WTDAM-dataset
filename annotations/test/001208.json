@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical tower with local features, background grassland shards",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's lower cylinder",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Continuous, without scratching, spotting or impact marks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "Regularly clean the surface of the dirt and keep the coating in good condition",
+    "Follow-Up Inspection Focus": "tower base flange, weld and base connecting area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

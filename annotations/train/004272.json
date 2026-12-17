@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade surface Local characteristics, visible as long gray stripes",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is left to center, with stripes distributed along the vertical",
+    "Key Visual Evidence": "Surface color is uneven, grey banded areas show missing or corrected surface material",
+    "Probable Cause": "Wind and sand erosion, rain brushing or UV ageing lead to coating falling off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance cleans the surface and repairs the coating",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of coating resistance, upgrading protection systems when necessary",
+    "Follow-Up Inspection Focus": "Concerns about whether the damaged area has expanded or cracked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange locally connected, bolts aligned, right edge with repair marks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is smaller in scope, with the right side of the cylinder edge intersecting.",
+    "Key Visual Evidence": "Yellow stains and silver gray patch repair on the right edge",
+    "Probable Cause": "Installation of a clamp or sealing material aging causes coating to fail",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the area during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, removal of the coating is performed",
+    "Follow-Up Inspection Focus": "Flange connecting bolts power torque and waterproofing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

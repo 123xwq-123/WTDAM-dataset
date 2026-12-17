@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Outdoor scenery in a dark environment, with gray-white structures visible in the lower right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The structure is unknown (presumably a blade or tower location)",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image is dimmed with low resolution, no clear wind power structural characteristics, and no damage can be identified.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is a close-up of the structure with high resolution images of the building.",
+    "Medium- and Long-Term Repair Recommendations": "The data is valid for images or on-site inspection and is then developed",
+    "Follow-Up Inspection Focus": "Overall surface and edge areas of the component"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

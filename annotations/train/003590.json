@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface Localized, white coating, broken, cracked and eroded",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or towing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Slip and linear distribution near the intersection, range limits",
+    "Key Visual Evidence": "Left upper corner coating with a red orange markings and linear cracks on the right side of the rim of the cork",
+    "Probable Cause": "The UV radiation ageing, wind and sand erosion and fatigue load cause cracks",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close-up inspection of the depth of the cracks, temporary waterproofing blockage",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, repairing and repairing damaged areas, structural silks and repainting",
+    "Follow-Up Inspection Focus": "Crack expansion and coating changes in the range of the fall"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

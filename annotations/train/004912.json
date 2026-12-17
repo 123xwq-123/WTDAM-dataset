@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is mostly green vegetation with a small white structural surface on the right edge",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade surface (suggested)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The surface of the gray-white area is continuously complete, with no signs of rupture, corrosion or damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot without disposal is recommended to get clear images of the subject of the component",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Complete structural surface images are needed for a comprehensive assessment"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle at the top edge of the cork with red orange corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle covers the top edge",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the nacelle is intersected, distributed horizontally along the band",
+    "Key Visual Evidence": "White coating falls off, exposes red orange corrosion, spreads along the coating",
+    "Probable Cause": "coating aging or failure of sealing causes water vapor to enter, metal base material electrochemical corrosion",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent tower inspection, corrosion cleaning and corrosion prevention paint",
+    "Medium- and Long-Term Repair Recommendations": "Except for the St3 grade coated corrosion protection system, the sealing of the adhesive is checked",
+    "Follow-Up Inspection Focus": "Nacellar top-grain coating condition and expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

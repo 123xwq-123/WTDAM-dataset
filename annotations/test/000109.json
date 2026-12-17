@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally inscribed wind turbine nacelle side with brand name and marking box",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Nacellar side ribbon NORDTA ribbon-shaped upper region, dotted distribution",
+    "Key Visual Evidence": "Green marking box shows various orange spots, suspected coating",
+    "Probable Cause": "Long-term outdoor exposure causes coating aging and rainwater erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance window cleaning and repaint repairs damage",
+    "Medium- and Long-Term Repair Recommendations": "Monitoring the trend of corrosion expansion, evaluating the state of nacelle exterior corrosion resistant coating",
+    "Follow-Up Inspection Focus": "Marking of changes in regional erosion and sealing of connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

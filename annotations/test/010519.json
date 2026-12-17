@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind power structure is white vertical black fine lines on the surface, with a background of green fields",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical distribution on the right side of the image, through the visible area",
+    "Key Visual Evidence": "The black line is straight, straight, and the edge is smooth.",
+    "Probable Cause": "Material fatigue or failure of the seal",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "It is recommended to arrange for close-sighted or harmless detection as soon as possible to confirm the nature of the test.",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are identified as needing to be grinding or welded",
+    "Follow-Up Inspection Focus": "The linear trace extends to the direction and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

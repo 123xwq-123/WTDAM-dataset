@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower has a circular opening on the white surface below.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (below)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The edges of the open hole are smooth, the surrounding paint surface continuous, without cracks, erosion or deformation",
+    "Probable Cause": "The design of the reservoir holes (such as ventilation or repair holes) may be",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No emergency disposal is required, and it is recommended to verify that the holes are design features",
+    "Medium- and Long-Term Repair Recommendations": "The design hole is regularly inspected for sealing and the corrosion-proofing hole is inspected for scrap.",
+    "Follow-Up Inspection Focus": "The state of the coating near the edge of the hole, tower welds and connections to the flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

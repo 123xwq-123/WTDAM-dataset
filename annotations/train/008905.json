@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local grid-shaped wind turbine surface covered with yellow orange stains and edge damage",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Lightning-proofed downline safety net",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linking the grid-shaped surface to the left-hand border",
+    "Key Visual Evidence": "Yellow orange patches on the surface, slightly damaged on the left edge of the black border",
+    "Probable Cause": "Long-term outdoor exposure leads to coating aging and contamination of the soil",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and inspect the seals during the next visit",
+    "Medium- and Long-Term Repair Recommendations": "If the damage is extensive, the coating can be repaired locally",
+    "Follow-Up Inspection Focus": "Sealing and contamination of the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

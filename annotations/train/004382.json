@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade Local surface, white composite with vertical stripes, green vegetation in the background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade surface or rear edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Long-barred areas along the component length",
+    "Key Visual Evidence": "The white smooth surface is visible with grey white semipermeable irregular striped traces, which contrast markedly with the surrounding coating",
+    "Probable Cause": "The clothing layer is aged, eroded or scarred",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces to remove contamination and close trace nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repair at the next checkpoint",
+    "Follow-Up Inspection Focus": "The vertical trace area and its extension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

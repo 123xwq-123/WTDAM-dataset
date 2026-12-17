@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray white component edge lower right corner yellow orange patches",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is in the lower right corner, with a dot-like distribution",
+    "Key Visual Evidence": "The yellow orange irregular patches in the lower right corner contrast with the surrounding gray white coating.",
+    "Probable Cause": "Coating ageing damage causes exposure to base material, and early oxidation corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection close to the site confirms depth of erosion and coating",
+    "Medium- and Long-Term Repair Recommendations": "Polishing and coating of corrosion resistant coatings",
+    "Follow-Up Inspection Focus": "The integrity of the corrosion point and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

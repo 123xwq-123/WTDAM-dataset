@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local navigation system, white casing and zipper, with traces and coating stripped",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The navigation system shell/connection section",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left upper and middle margin surface, banded distribution",
+    "Key Visual Evidence": "The top left corner of the paint is exposed to the base material, and the middle yellow orange water is floating.",
+    "Probable Cause": "Coating aging or lubricating leakage of dust absorption causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, checking lubricant leakage, repainting corrosion resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the seals of the diversion system to prevent oil leakage corrosion",
+    "Follow-Up Inspection Focus": "coating Expansion of damage, bolts and corrosion of the cylinder"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

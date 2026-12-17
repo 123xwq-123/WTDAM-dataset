@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top heat exchanger, piping and lasso support system",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles top metal support and connectors",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Fixed lattice points and connecting rods with the top of the lace/chain nacelle",
+    "Key Visual Evidence": "Red orange corrosion on the chain and distribution axis, chain strain uncompromised",
+    "Probable Cause": "Long-term exposure to corrosion and failure to protect causes oxidation and loosening",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection to check the tension density and connector for tightening and detachment",
+    "Medium- and Long-Term Repair Recommendations": "Except for corrosion resistant, replace severely corrosive connectors when necessary",
+    "Follow-Up Inspection Focus": "Top metal connectors and corrosion and loosening of lasso systems"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

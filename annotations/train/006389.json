@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local surface coating abnormalities and corrective traces",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Ring welded area and vertical repair belt",
+    "Key Visual Evidence": "Large area of yellowish-orange/gray repair material covered, vertical filling or abrasion traces",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deployment of near-spot inspection and non-damaged detection confirming correction status",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of the remedial effect, re-proofing or structural repair if necessary",
+    "Follow-Up Inspection Focus": "Repair of the edges and surrounding welds"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

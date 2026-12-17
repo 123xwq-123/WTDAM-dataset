@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top with nacelle connecting area local characterization, white curved and black column components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange connecting point/ nacelle bottom structure",
+    "Component System": "The tower - nacelle connectivity system"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White coating: central surface and floating area underneath the intersection",
+    "Key Visual Evidence": "The yellow orange streams extend downward along the white curve, with dark traces near the right-hand connector.",
+    "Probable Cause": "Coating Aging or sealing failure causes water vapor to invade the base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface of the filler, check the integrity of the coating and seal the filler",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistant treatment and repainting, strengthened flange seal maintenance",
+    "Follow-Up Inspection Focus": "Source of traces, coating, stripping and sealing connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

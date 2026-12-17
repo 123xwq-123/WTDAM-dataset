@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The lower flange of the tower is connected by a local specification, with a white coating that crosses the gray area at the bottom.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower underneath the flange connecting",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "In the lower left corner of the image, the tower is intersected by the gray flange at the bottom",
+    "Key Visual Evidence": "White coating: uneven edges, and uneven grey areas below",
+    "Probable Cause": "Long-term outdoor aging or mechanical damage causes the coating to fall out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and re-coat the rubber when it is maintained",
+    "Medium- and Long-Term Repair Recommendations": "Check the effectiveness of the anti-corruption system and upgrade when necessary",
+    "Follow-Up Inspection Focus": "Flange connections and coating damage around"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

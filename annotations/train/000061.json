@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle severely burned from the top and tower connecting points of view",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle and the tower connecting area",
+    "Component System": "Nacelle structure and Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle and the top of the tower are connected, almost covering the entire visible surface",
+    "Key Visual Evidence": "The nacelle surface is black carbonated, the shell is cracked, and the interior is bare; the tower flange has white aluminum melting residue",
+    "Probable Cause": "The nacelle's interior fire or lightning strike caused a high-temperature burning causing the structure to collapse",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate emergency shutdown, power cut, blockade of the Tadi area to prevent pets",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged nacelle lids, tower flange and internal parts to investigate the cause of the fire",
+    "Follow-Up Inspection Focus": "The nacelle, the internal electrical system, the tower, the top weld, the ground system"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

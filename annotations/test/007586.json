@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine tower locally marked, visible horizontal rings to the spire and orange markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower connects to the section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal ring is distributed linearly to the edge of the ring.",
+    "Key Visual Evidence": "The edges of the cork are pale, the coating is broken, the gaps are deep",
+    "Probable Cause": "The ageing of the seal caused water vapor to enter and caused local electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently conducted field inspections, clearing gaps and inspection of deep erosion",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistant treatment, replace sealed rubber and repaint",
+    "Follow-Up Inspection Focus": "Sealing status and extent of corrosion of the weld"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local surface, left rectangular cover edge with distinct black smoke-like traces and coating repairs",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel (with overhaul board)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The rectangular edge of the left side cover and the surrounding area, with the central intersection of the bridge having a repair block",
+    "Key Visual Evidence": "Black spreading chimney or burning markings on the edge of the cap, typically characterized by trans-heat",
+    "Probable Cause": "Internal electrical components overheating, short circuits or lightning strikes cause surface corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close inspection to determine depth of burning and internal electrical hazards",
+    "Medium- and Long-Term Repair Recommendations": "Clean up the burning areas, prevent corrosion repair, and strengthen electrical insulation testing",
+    "Follow-Up Inspection Focus": "Sealing of the coating, expansion of the burning area and repair of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

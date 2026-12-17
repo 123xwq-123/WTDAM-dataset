@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower lies on the ground, the left edge is torn apart",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The overall structure is unstable, the left end is broken",
+    "Key Visual Evidence": "The tower lies in the grass, with the left edge of the tower ripped into metallic form",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockdown to prevent people from approaching the site and assess the risk of collapse",
+    "Medium- and Long-Term Repair Recommendations": "Accident investigation, replacement of damaged tower",
+    "Follow-Up Inspection Focus": "The tower is a major part of the construction of the tower."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

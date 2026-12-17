@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images are mostly of grassland and slope backgrounds with a small white structure at the bottom edge.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower base (suggested)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The bottom edge is visible on a white flat surface, with no damage.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shooting clear images containing the subject structure without maintenance is recommended",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Tower, whole section and base area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

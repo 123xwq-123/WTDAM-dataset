@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower surface ringed yellow orange rough area with black bands on both sides",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower walls, the flange connections, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the tower walls, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, and the towers, the towers, the towers, the towers, and the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the towers, the walls, and the towers, the towers, the walls, the towers, the walls, the towers, and the towers, the towers, the walls, and the walls, the walls, the walls, and the walls, the walls, the walls, and the walls, the walls, and the walls, the walls, and the walls, the walls, and the walls, and the walls, and the walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central ring area of the image, across the visible width",
+    "Key Visual Evidence": "The surface is rough, the area yellow orange, the texture is grid-like, the border is defined by a black strip.",
+    "Probable Cause": "Coating Aging or repair materials aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Place on-site close-up inspections to confirm material and whether the base material is corrosive",
+    "Medium- and Long-Term Repair Recommendations": "If the coating fails, remove the ageing layer and re-proof coating",
+    "Follow-Up Inspection Focus": "The edges of the ring area are joined by the white coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

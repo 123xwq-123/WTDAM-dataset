@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blade trailing edge Local, right-sided, center-pointed black defect on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade The central surface of the blade, single-pointed, very small in scope",
+    "Key Visual Evidence": "White coating surface clear black dot crater, edge clear, no cracks extending",
+    "Probable Cause": "Suspected strikes or ice-cold collisions resulting in local seizures",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will be to check the depth of the damage from nearby, using knock-on or ultrasound techniques.",
+    "Medium- and Long-Term Repair Recommendations": "If the surface is damaged, polish the paint; if the layer is damaged and the structure is filled, the resin is repaired",
+    "Follow-Up Inspection Focus": "The damage is caused by a cracked area or a coating that has been expanded or removed."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

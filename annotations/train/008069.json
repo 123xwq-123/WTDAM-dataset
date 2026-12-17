@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade, two dark circular spots on the local edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade edge upper right, two-point distribution, range boundary",
+    "Key Visual Evidence": "Two blurred black circular spots, suspected of lightning-burning traces",
+    "Probable Cause": "Suspected lightning or alien impact",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resolution drone or tower to confirm stain characteristics",
+    "Medium- and Long-Term Repair Recommendations": "If the burning is confirmed, the coating needs to be cleaned and repaired",
+    "Follow-Up Inspection Focus": "Whether the spotted area and surrounding coating is expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

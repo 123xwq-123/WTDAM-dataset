@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Connecting the blade root to the hub for metal pipework and corrosion of the fasteners",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root connecting components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root metal connecting tube and red card attachment",
+    "Key Visual Evidence": "The surface and fasteners of the connecting pipes are visible with red orange traces hanging",
+    "Probable Cause": "Long-term outdoor exposure or sealing failure of connections to water",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning corrosion and corrosion-resistant treatment",
+    "Medium- and Long-Term Repair Recommendations": "Replacing the severely corrosive connectors and strengthening waterproofing",
+    "Follow-Up Inspection Focus": "Blade root bolts and flange corrosion resistant coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

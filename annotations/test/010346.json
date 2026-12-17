@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower top with nacelle connecting locally marked, visible with a detached wind turbine circle and white curtain coating stripped",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The bottom of the nacelle and the diversion connecting area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom of the nacelle is near the top of the circumference of the nacelle, and is distributed in a pointed manner",
+    "Key Visual Evidence": "The white paint surface shows irregular grey exposures, one of which shows a distinct orange mark",
+    "Probable Cause": "Coating aging or extraneous impact, causing the base material to erode",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface de-washing and repainting for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating condition, and maintain overall preservation if necessary",
+    "Follow-Up Inspection Focus": "coating Damaged points and connecting bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

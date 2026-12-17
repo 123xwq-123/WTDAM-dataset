@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of wind turbine nacelle exterior turbine specification with NOORD turbine markings and white hull",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Identification of the letter edges and near the junction, range limits",
+    "Key Visual Evidence": "The yellow orange markings on the edges of the mark are distinct in contrast to the white coating.",
+    "Probable Cause": "Long-term outdoor exposure to sealed aging or coating damage causing local corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close inspection of the area confirms the extent of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, local de-polishing and sealing is enhanced",
+    "Follow-Up Inspection Focus": "nacelle cover and mark edge coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The trailing edge of the blade is a white surface with a row of black rectangular markings running through it.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge is a shortcut.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is visible along the component along the image area",
+    "Key Visual Evidence": "Deep/red orange linear gaps with vertical black monitoring markings on both sides",
+    "Probable Cause": "Structural fatigue or failure of adhesive causing cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate near-spot checks for cracking depth and penetration",
+    "Medium- and Long-Term Repair Recommendations": "Structural rubber repair or reinforcement of the board according to assessment",
+    "Follow-Up Inspection Focus": "The spike of the cracks and the new cracks around them"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

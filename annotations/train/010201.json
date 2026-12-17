@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The circular metallic structure is locally inscribed with yellow orange corrosion marks on the right edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange on the right side edge, spotted locally",
+    "Key Visual Evidence": "The right edge is irregular yellowish-orange in contrast to the surrounding gray-white coating.",
+    "Probable Cause": "Sealing failure or coating aging causes water to leak and lead to erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating and add corrosion paints for the next routine maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Check flange sealing bars, replace them when necessary and complete corrosion prevention treatment",
+    "Follow-Up Inspection Focus": "Extended corrosion and connecting bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

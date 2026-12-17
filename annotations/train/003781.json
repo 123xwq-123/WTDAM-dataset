@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connecting locally specified, white coating with black bolts on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower flange connections and tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the image at the bottom right and edges to the left, dotted and stripped",
+    "Key Visual Evidence": "White paint stripped off, exposing yellow orange markings",
+    "Probable Cause": "Long-term outdoor exposure causes coating failure aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Polishing and polishing of corrosion-resistant paints and coatings",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of coating status, local repainting when necessary",
+    "Follow-Up Inspection Focus": "Coating Damage expansion and bolts Loosening"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

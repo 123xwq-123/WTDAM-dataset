@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower top flange connecting area with black and orange traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and connecting bolts",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange face, bolts, roots and ring connections",
+    "Key Visual Evidence": "White coating surface black floating and orange markings, bolts abnormal head",
+    "Probable Cause": "Coating corrosion or oxidation of the sealing fat after damage",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install tower inspection, clean up of contaminants to confirm corrosion or oil leakage",
+    "Medium- and Long-Term Repair Recommendations": "If the corrosion is to be removed, the bolts are to be tested for corrosion resistance.",
+    "Follow-Up Inspection Focus": "Flange connecting bolts and sealed state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

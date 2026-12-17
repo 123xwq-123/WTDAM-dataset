@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind power structure blue surface, upper left corner with ground vegetation, parallel dark striped surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the wind power component (blade or tower)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper left of the image, parallel striped distribution",
+    "Key Visual Evidence": "A few dark stripes with blurred edges, without stripping or cracking",
+    "Probable Cause": "Rain brushing or coating Construction traces",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements, attention on the next routine inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the trace identifies a fault in the coating, it can be cleaned or inspected locally.",
+    "Follow-Up Inspection Focus": "Whether the traces of the area have changed or expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

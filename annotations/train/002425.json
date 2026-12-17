@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray-white wind turbine has a black-bottled crater scattered all over the surface, with a grassed background.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Four locations scattered across the central area of the image.",
+    "Key Visual Evidence": "The crater is irregularly dark, with red orange markings on the upper left corner and the remainder of the painted surface.",
+    "Probable Cause": "Local erosion after damage to coating due to impact with rock, ice or mechanical impact",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of depth and extent of damage and erosion, cleaning of damaged areas",
+    "Medium- and Long-Term Repair Recommendations": "Polishing and corrosion prevention of corrosion",
+    "Follow-Up Inspection Focus": "whether there are cracks or erosion areas around the damage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

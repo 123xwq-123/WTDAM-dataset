@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade surface Metal support and surrounding coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface Metal support and connectors",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left and upper blade of the support, leather surface, scattered in a pointed or short-line shape",
+    "Key Visual Evidence": "White curved surfaces with irregular black markings, metallic components with no corrosion or deformation",
+    "Probable Cause": "The surface coating is damaged by a collision or slight lightning strike.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface confirms the nature of the damage and if the wound and fibrous layer needs to be repaired",
+    "Medium- and Long-Term Repair Recommendations": "Waterproofing of confirmed coating damage",
+    "Follow-Up Inspection Focus": "The base of the support is sealed and surrounding mould coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

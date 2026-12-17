@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade is located above the fields and vegetation",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade (back edge/leaf tip area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The blade trailing edge",
+    "Key Visual Evidence": "The black linear gap between the two layers of the body",
+    "Probable Cause": "Long-term fatigue load or manufacturing defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Drones are recommended to close up and check for depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "Injection or structural reinforcement based on results",
+    "Follow-Up Inspection Focus": "Back-end adhesive line and adjacent areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

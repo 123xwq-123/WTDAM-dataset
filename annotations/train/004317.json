@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-powered blade is marked with a dark, long striped mark on the edge.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface and edges",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges are intersected and distributed along the edges in a longitudinal pattern",
+    "Key Visual Evidence": "The edge of the dark band area is clearly inconsistent with the surrounding light base colour",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the area during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, it is necessary to clean and locally repaint it.",
+    "Follow-Up Inspection Focus": "Expanded or exposed to base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

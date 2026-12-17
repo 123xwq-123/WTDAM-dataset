@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two workers working in the wind turbine hub and blade root in the open air, red hanging band visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Connecting the hub to the blade root",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Continuous smoothness of the hub and flange area, without erosion, tearing or cracking",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Implementation of regular maintenance plans without any emergency measures",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of bolts and corrosion resistant coating",
+    "Follow-Up Inspection Focus": "Blade root bolts, hubs, surface, thunder-proofed routing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

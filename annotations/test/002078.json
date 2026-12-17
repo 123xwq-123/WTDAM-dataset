@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine nacelle top and tail specification, surface corrosion and tail components abnormally sloping",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior and tail cover components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top right edge of the nacelle and the tail cover area",
+    "Key Visual Evidence": "Red orange striped corrosion, white paint stripping; abnormal tail plate component angles, connection point suspected failure",
+    "Probable Cause": "Long-term environmental erosion causes coating to wear out, wind shear or vibration causes the connecting parts to loosen",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site check the position of the tail caps, eliminating the danger of high-air pets",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, corrosion-resistant coating, tightening or replacement of defective connectors",
+    "Follow-Up Inspection Focus": "Extended corrosion, chain and bolts connecting the cap board"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower surface is black TANK type localized, with fine coating on the letter edge damaged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower surface mark coating",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "A, N, K, small area of the border",
+    "Key Visual Evidence": "The edges of the letters show a slight irregular gap and white dot painting surface falls off",
+    "Probable Cause": "Wind-sand erosion or installation of minor mechanical damage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No emergency treatment, and regular inspection records",
+    "Medium- and Long-Term Repair Recommendations": "Local cleaning and repainting of damage if enlarged",
+    "Follow-Up Inspection Focus": "tower surface coating and corrosion resistance integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

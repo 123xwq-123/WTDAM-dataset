@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A linear intersection of the surface of the gray-white structure with a noticeable gap in the center",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural connecting rods (same as blade trailing edge, attachment rods or tower connecting rods)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local areas in the centre of the valley",
+    "Key Visual Evidence": "The sequence of triangular structures arranged by the rules shows distinct disconnections and black holes",
+    "Probable Cause": "Fatigue load causing failure of adhesive or material cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "It is recommended that close-up inspections be carried out to determine the depth of the cracks and whether they are penetrating.",
+    "Medium- and Long-Term Repair Recommendations": "Re-reinforcing, re-attaching or replacing damaged parts based on the results of the inspection",
+    "Follow-Up Inspection Focus": "The extension of the connecting rod and the surrounding area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metal surface coating, stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Plate distribution near the left and middle junctions of the image",
+    "Key Visual Evidence": "White paint skin rises and falls, exposing gray underlying material and red orange iron, weld corrosion is evident.",
+    "Probable Cause": "Long-term outdoor exposure causes coating aging, humid air intrusion causing electrochemical corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating and re-brush the corrosion-resistant paint and paint as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the coating status to assess whether the surrounding area is ageing",
+    "Follow-Up Inspection Focus": "Other height tower surfaces and weld connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

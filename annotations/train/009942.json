@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structural surface locally characterized, with a straight line connecting rod, overall blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural interconnected areas",
+    "Component System": "It's not clear whether the tower or blade was a"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Unable to assess",
+    "Key Visual Evidence": "Low resolution, only blurred adhesive, no signs of damage visible",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The video was shot in a clear, multi-angle image.",
+    "Medium- and Long-Term Repair Recommendations": "The results of the survey were published in the Official Journal of the European Union.",
+    "Follow-Up Inspection Focus": "The area of the cork and the surrounding surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower base flange overlooking the tower, visible red orange erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange surface and bolts area, ring distribution",
+    "Key Visual Evidence": "Flange surface area of red orange, painted film removed",
+    "Probable Cause": "Outdoor environmental coating aging lead to metal oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning of footprints, brushing and preserving paint",
+    "Medium- and Long-Term Repair Recommendations": "Remove and inspect bolts, re-coat high-performance corrosion resistance",
+    "Follow-Up Inspection Focus": "Flange erosion area and bolts state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

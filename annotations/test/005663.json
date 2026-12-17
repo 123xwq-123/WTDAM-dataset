@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower exterior wall large area of yellow orange floating traces, suspected of erosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower left outer wall, oriented to floating suspension distribution, larger range",
+    "Key Visual Evidence": "Yellow orange trail hanging vertically along the tower, typical rain-brushing erosion characteristics",
+    "Probable Cause": "Anti-corrosion coating ageing, damage, exposure to metal base materials oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deploy close-sighted or drone inspection to confirm depth of erosion",
+    "Medium- and Long-Term Repair Recommendations": "Cleaning the rubber and re-spraying the corrosion coating",
+    "Follow-Up Inspection Focus": "Other coating conditions of the tower and the flowing suspension source"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

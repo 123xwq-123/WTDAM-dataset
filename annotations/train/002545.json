@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The main area is grassland, with a metallic plate with waves visible at the bottom right corner, and white objects at the top edge.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The main components of wind turbines are not identified (see only the associated facilities)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image shows the non-wind-electric subject components, only visible in the grass and local metal plates, without damage characteristics",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The new wind turbine tower, blade or nacelle is recommended for re-shooting without disposal.",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Wind turbine structural features and damage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

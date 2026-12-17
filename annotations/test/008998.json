@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved components with few orange spots on the edge surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White coating near the edge of black, dotted with spots",
+    "Key Visual Evidence": "White coating several orange spots on the surface of the black edge",
+    "Probable Cause": "Environmental erosion or slight impact causes the coating to fall out locally",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up inspection and clean confirmation on next visit",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repainting is done",
+    "Follow-Up Inspection Focus": "The edge area and coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

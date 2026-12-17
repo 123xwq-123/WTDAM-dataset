@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower exterior minister's striped attachment surface corrosion, coating, stripping",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower external attachment (mining ground steel or fixed pressure bars)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Complete components, edges and intersections heavier",
+    "Key Visual Evidence": "Red orange markings, peeling, and tearing edges",
+    "Probable Cause": "Coating Post-aging metallic base material exposed to humid environments",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Install tower inspection, clean up corrosion, and confirm depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Removal of corrosion-resistant materials or replacement of damaged components",
+    "Follow-Up Inspection Focus": "The strength of the connecting points and the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

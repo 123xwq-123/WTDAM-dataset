@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top edge of the nacelle exterior, with black letters RDTANK, red orange rusting patches",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the component is intersected, longitudinally distributed horizontally",
+    "Key Visual Evidence": "The white paint is off, red orange marks are visible, and the focus is on the intersection.",
+    "Probable Cause": "The coating is sealed by ageing or prolonged rain erosion.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Repair of brushes and paint removal",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing of the weld and re-process it if necessary",
+    "Follow-Up Inspection Focus": "Expansion of erosion zone and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

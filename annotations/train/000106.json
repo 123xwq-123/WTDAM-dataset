@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The grass is scattered, breaking wind blades, debris and structural beams",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade, the shards",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible blade and surrounding area is scattered",
+    "Key Visual Evidence": "White blade The body of the blade is broken into fragments, fragments are scattered, and structural integrity is lost",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, cleaning up of debris and preventing further disasters",
+    "Medium- and Long-Term Repair Recommendations": "The main reason for the failure of the investigation is to replace the damaged blade.",
+    "Follow-Up Inspection Focus": "Structure and condition of connecting parts of the same blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

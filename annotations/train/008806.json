@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle interior connecting flange with the scattering component is marked with visible corrosion marks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle connecting flange and heat dissipation components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-hand flange connecting gaps and surrounding bolts",
+    "Key Visual Evidence": "Yellow orange traces hanging, bolts, head discoloration, painted face stains",
+    "Probable Cause": "Environmental humidity coating failure or sealed aging into water",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces, removal of coatings, inspection of seals and bolts",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion-resistant treatment and replace seals when necessary",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and bolts tightness"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

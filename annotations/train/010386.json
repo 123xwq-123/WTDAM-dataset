@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower has a ringed gray irregular area at the bottom",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is a circular structure, with a circular section.",
+    "Key Visual Evidence": "The gray coarse area, irregular edges, and substantially different material from the white coating",
+    "Probable Cause": "The coating is removed due to mechanical damage or environmental erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deploying drones or climbing to confirm exposure and corrosion of base materials",
+    "Medium- and Long-Term Repair Recommendations": "If the base material is fine, the matching paint is re-brushed",
+    "Follow-Up Inspection Focus": "Expansion of the edges of the gray area and state of the base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

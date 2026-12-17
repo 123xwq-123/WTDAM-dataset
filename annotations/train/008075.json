@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is locally inscribed, with a white coating that crosses the yellow orange area below.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White coating on the edge and below the border of the yellowish-orange area below",
+    "Key Visual Evidence": "White coating The edges are not smooth, with dark gaps, and the yellow orange surface texture below is rough",
+    "Probable Cause": "Coating Failure of sealing causes water vapor to enter and cause corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface, check the depth of the gaps, and temporarily seal the surface.",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, repairing damaged coating, restoring corrosion protection systems",
+    "Follow-Up Inspection Focus": "Cross-border coating integrity and corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

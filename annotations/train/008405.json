@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray tower shell panel is a long, dark scratch on the lower left corner edge.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower left corner edge, thin, long striped, very small in scope",
+    "Key Visual Evidence": "Deep fine line scratches, damaging coating continuity, unseen base material exposed",
+    "Probable Cause": "Installing friction or slightly odd impact",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will be nearby, without immediate treatment.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, clean the coating locally and prevent corrosion",
+    "Follow-Up Inspection Focus": "The state of the scratch area coating and whether there is any erosion development"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

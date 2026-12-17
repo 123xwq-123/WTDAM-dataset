@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle is locally inscribed, with hot-dip, bracket and yellow-orange stains on the right side of the body.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle liner and support",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the posterior margin of the nacelle, distributed perpendicularly to the flow",
+    "Key Visual Evidence": "The white coat hangs in a yellow orange vertical, contrasting with the surrounding coating.",
+    "Probable Cause": "The failure of the sealing causes the internal filth to leak or coating to age.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent close-up inspection, confirmation of sources of contamination and clean up of surfaces",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is not working, re-paint and if the coating is not working, local repair",
+    "Follow-Up Inspection Focus": "Sealing of the back of the nacelle and potential internal leakage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White local surface of wind turbine tower or attached facility, background of grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower cylinder or edge of attached structure",
+    "Component System": "Tower structure or Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Surface smooth, white, without corrosion, cracking or deformation",
+    "Probable Cause": "None",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping the surface clean, regularly checking the integrity of the coating",
+    "Follow-Up Inspection Focus": "Attention to the state of the coating at the connecting rod and edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

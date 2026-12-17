@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface Local area, visible along vertical stripes, background green vegetation",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface Local area, with a banded distribution along the vertical band",
+    "Key Visual Evidence": "Multiple parallel dark stripes on the surface, with a slightly different color with the surrounding coating, no visible base material exposed",
+    "Probable Cause": "Rain washing away dirt or long-term coating aging/wear",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, close inspection of the area to confirm coating status",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, apply a local grinding to prevent water from entering the coating",
+    "Follow-Up Inspection Focus": "Striped area coating Changes in the strength and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

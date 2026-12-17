@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine collapsed, the nacelle and blade broke and fell to the ground, the top of the tower ripped apart.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine is a wind turbine with a tower, a top, a nacelle, a blade.",
+    "Component System": "Tower structure; Nacelle structure; Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower, the top, the nacelle, and the whole blade.",
+    "Key Visual Evidence": "The tower's top was cut off, and the nacelle and blade fragments shattered and scattered to the ground, leaving traces of impact evident.",
+    "Probable Cause": "Extreme wind loads (such as typhoons) cause structural overload failure",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site lockdown, assess the stability of the remaining towers, develop demolition plans",
+    "Medium- and Long-Term Repair Recommendations": "Total dismantling, rebuilding, and re-evaluation of regional wind turbines",
+    "Follow-Up Inspection Focus": "Wind farm tower weld, bolts, connections and blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower is a small, dark, irregular spot on the top edge.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower at the top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top edge, dotted distribution, very small range",
+    "Key Visual Evidence": "The edges are marked by dark spots or gaps, contrasting with the surrounding gray-white surfaces.",
+    "Probable Cause": "The image is blurred, difficult to distinguish.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate disposal required, near-confirmation at next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs to extend the corrosion resistance",
+    "Follow-Up Inspection Focus": "Top edge anomalies and adjacent coating surfaces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

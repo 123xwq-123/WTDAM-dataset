@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tail of the nacelle overlooks, spreads heat and has an abnormally sloping flat structure",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle and the thermal conduction panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle tail left-sided panel components and connecting supporting lever",
+    "Key Visual Evidence": "The flat structure slopes downwards at an abnormal angle, and the status of the levers is suspected",
+    "Probable Cause": "Heavy wind loads lead to chain or lever fatigue",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Suspended operation, check for chain and support levers tightness",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged connectors and strengthening looseness design",
+    "Follow-Up Inspection Focus": "The locking mechanism of the cap board, the supporting lever and the connection of the sales axis"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

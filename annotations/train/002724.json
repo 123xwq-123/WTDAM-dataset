@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two white cylindrical metallic components on the grass with red orange spots on the right side",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The white pillar (backrest)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Center-point distribution of the right-hand side component surface",
+    "Key Visual Evidence": "Red orange spots, coating, corrosion of base material after damage",
+    "Probable Cause": "Environmental exposure or slight exposure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and paint the corrosion points to prevent expansion",
+    "Medium- and Long-Term Repair Recommendations": "Strengthen transportation suspension protection and include in the anti-corruption maintenance program",
+    "Follow-Up Inspection Focus": "The component coating integrity and corrosion development"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical metallic components with red orange corrosion bands on the surface, marked with the words ORDTANK",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper horizontal banded area and right-handed localization of the text on the side of the component",
+    "Key Visual Evidence": "White paint is peeled, exposing red orange iron, and corrosion extends in a horizontal direction",
+    "Probable Cause": "Coating ageing failure, environmental humidity causing base material electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion areas, brushing and painting the floor against corrosion after grinding",
+    "Medium- and Long-Term Repair Recommendations": "Check the overall corrosion resistance and re-coating or replacement of components if necessary",
+    "Follow-Up Inspection Focus": "Expansion of the edges, welding and bottom water storage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

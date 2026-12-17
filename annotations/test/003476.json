@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The subject of the image is a green field with a slight gray edge in the lower right corner",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected blade localised",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The lower right corner gray smooth surface, with no cracks or coating dropped, but very small coverage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-acquiring effective images of the subject of the wind turbine",
+    "Medium- and Long-Term Repair Recommendations": "The film is not repaired, but is regulated by the filming angle of the patrol.",
+    "Follow-Up Inspection Focus": "Get a full blade, tower or nacelle image"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

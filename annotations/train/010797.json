@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The area covered by the white nacelle, with the NORDTANK, is a backdrop for agricultural fields.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the naselle.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDTANK is a point-like distribution of the right and upper end of the word",
+    "Key Visual Evidence": "White paint surface red orange patches, coating strip exposed base material, concentrated around the adhesive and fasteners",
+    "Probable Cause": "Coating Aging or strikes causing protection failure, corrosion of metal base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean, polish and repaint the next time regular maintenance occurs.",
+    "Medium- and Long-Term Repair Recommendations": "Inspection of overall coating life, full coating when necessary",
+    "Follow-Up Inspection Focus": "whether the erosion has widened and cracks have occurred in the joint"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

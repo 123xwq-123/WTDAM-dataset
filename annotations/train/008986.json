@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower interior wall Localized curves, with rounded components and fasteners in the upper left corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower interior wall or interior annex",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of edges and surface fragments of the upper left-angled circular component",
+    "Key Visual Evidence": "The upper left corner has yellow orange markings and black spots on the surface.",
+    "Probable Cause": "Environmental moisture causes coating aging and slight corrosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up of erosion areas",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, the anti-corrosion and coating required",
+    "Follow-Up Inspection Focus": "Whether the connector and the spotting area in the upper left corner have been extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

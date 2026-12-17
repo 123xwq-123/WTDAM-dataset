@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metal component edges and connecting bolts locally inscribed",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover edge or support connector",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No obvious damage is visible.",
+    "Key Visual Evidence": "The bolts are well connected, the edges of the board are intact, and the surface is free of corrosion or cracking.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The government has also made a number of changes to the rules of the game.",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the condition of the connector and the coating.",
+    "Follow-Up Inspection Focus": "Connecting bolts and surrounding coating areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

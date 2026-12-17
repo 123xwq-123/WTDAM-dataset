@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white fine-length cable is transverse, with dark spots on the right side of the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "External mine detection off the line",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local dot distribution on the right side of the cable",
+    "Key Visual Evidence": "Irregular red orange patches on the white surface corresponding to metal corrosion characteristics",
+    "Probable Cause": "Long-term outdoor exposure leads to coating aging, base material oxidation corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection of the site to close up the depth of erosion and the connection",
+    "Medium- and Long-Term Repair Recommendations": "If severe corrosion is confirmed, the cable must be removed or replaced.",
+    "Follow-Up Inspection Focus": "Cable connections and erosion extension areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

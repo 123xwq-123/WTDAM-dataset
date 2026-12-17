@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade rear edge shaped structure left rectangular gap",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge on the left, about a few blocks wide",
+    "Key Visual Evidence": "The sequence of cylinders shows a flat rectangular gap, the edges are smooth, and the cylinder is completely missing.",
+    "Probable Cause": "Local fracture caused by strikes or material fatigue",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will see no expansion around the gaps in close-up inspection.",
+    "Medium- and Long-Term Repair Recommendations": "Confirmed repair of missing aluminum to restore the gas shape",
+    "Follow-Up Inspection Focus": "whether the rear end of the blade is fully extended and whether there are cracks near the gap"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

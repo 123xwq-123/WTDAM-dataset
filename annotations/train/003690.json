@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange area, visible flange gaps, coating, abnormalities and falling objects",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower top flange connecting area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange below and sideways, sloping objects within the flange gap",
+    "Key Visual Evidence": "The lower right side of the coating shows a large area missing from the silver-gray bottom; the flange gap falls on the black cable or sealing strip",
+    "Probable Cause": "coating aging or friction; failure of the fixed card knot causing the seal to loosen",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the properties of the deposits and fix, clean coating area of damage, evaluate the requirements for preservation",
+    "Medium- and Long-Term Repair Recommendations": "Repair coating, replace or strengthen seals, strengthen connectivity protection",
+    "Follow-Up Inspection Focus": "Flange, sealing state, coating, repair effect, cable fixed point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

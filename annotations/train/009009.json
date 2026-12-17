@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower connects the towers with dark spots or traces of spatter.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "flange connector or tower connector",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution of the gaps along the horizontal connections",
+    "Key Visual Evidence": "Black/dark material is found stacking or hanging beneath the gap",
+    "Probable Cause": "The failure of the gap seal caused the invasion of water vapor to cause corrosion",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the area to confirm the black matter composition and sealing",
+    "Medium- and Long-Term Repair Recommendations": "If it is confirmed that corrosion requires anti-corrosion and seal failure, re-seal",
+    "Follow-Up Inspection Focus": "The condition of the connecting gaps and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

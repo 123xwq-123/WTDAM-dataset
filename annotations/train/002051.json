@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is marked with a NORDTANK-like local area with red orange erosion on the edge.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower upper section/top section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDTANK marks the upper and outer edges, either striped or patched",
+    "Key Visual Evidence": "White coating surface red orange spots, coating skin falling off, base material erosion",
+    "Probable Cause": "Coating Ageing or failure of sealing causes water infiltration to cause erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning of traces and coating of anti-corrosion paints to prevent expansion",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of the coating integrity, overall preservation when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone and sealing of the flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The area is locally marked with road and vehicle background.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (back edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "irregular striped areas along the distribution along the longitudinal axis",
+    "Key Visual Evidence": "The surface is visible with gray white patches and stripes, and the contrasting colour of the surrounding white coating is evident.",
+    "Probable Cause": "Long-term environmental erosion leads to coating ageing and decay",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection of the coating is carried out at close range",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be defective, re-coat the surface after grinding",
+    "Follow-Up Inspection Focus": "whether the edges of the discolored area are cracked or material stripped"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

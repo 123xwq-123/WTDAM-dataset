@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local inscription on the surface of the wind turbine structure, with a row of connectors and a horizontal, light-colored mark",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles with a skin coat",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central plane of the image is intersected, distributed linearly",
+    "Key Visual Evidence": "The white filler is rough, uneven, and is suspected of sealing aging or slightly peeling.",
+    "Probable Cause": "Long-term UV radiation or poor temperature causes the sealing material to age",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection is recommended to close the sealing status of the seal.",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is confirmed to have cracked and re-sealed after cleaning",
+    "Follow-Up Inspection Focus": "Flat-linked and adjacent pin connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

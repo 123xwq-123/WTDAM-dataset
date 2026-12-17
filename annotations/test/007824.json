@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local surface features of the wind power structure, with irregularly light-colored patches and yellow lines on the gray surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge and center of the image, distributed along the yellow line",
+    "Key Visual Evidence": "The gray surface is characterized by shallower irregular patches, which are marked by a contrast with the surrounding colours.",
+    "Probable Cause": "Environmental ageing or past repair",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage, include regular patrol, and close-up confirmation of the nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be defective, surface cleaning and corrosion prevention repairs are performed.",
+    "Follow-Up Inspection Focus": "coating damaged areas and surroundings, inspection of expansion or exposures of base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

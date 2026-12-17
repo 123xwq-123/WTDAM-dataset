@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine tower Locally, with circular observation windows and rectangular repair doors",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower cylinder (with repair door/view window)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The range of visible coating is continuous, bolts are corrosive, structure is unchanged",
+    "Probable Cause": "None",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections.",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the seal and coating status of the doors",
+    "Follow-Up Inspection Focus": "Repaired edges and bolts connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

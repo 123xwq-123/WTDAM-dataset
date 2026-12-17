@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is heavily obscured by a huge gray-white surface, exposing only distant horizontal vegetation.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Severe occlusion",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "The surface is smooth, without cracks, corrosion or coating damage, but most areas are covered.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shots of key parts of the components in clear, unshrouded images",
+    "Medium- and Long-Term Repair Recommendations": "The video is not based on the image, and the video is not based on the image.",
+    "Follow-Up Inspection Focus": "Blade surface, front and rear edge mould lines all covered"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

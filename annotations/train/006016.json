@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower with a rough brown yellow band with a crack",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower wall rings to the belt area, wider",
+    "Key Visual Evidence": "The rings are brownish yellow, rough ribbon, central linear fissure, edges separated by coating",
+    "Probable Cause": "Repair of ageing or coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Apply close-up inspections to determine the depth of cracks and the condition of the base material",
+    "Medium- and Long-Term Repair Recommendations": "Remove old layers and re-proof; reinforce structural damage",
+    "Follow-Up Inspection Focus": "Combination of ring damage area and surrounding paint"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

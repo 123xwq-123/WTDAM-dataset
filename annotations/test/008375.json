@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-structure surface square coating dropped, exposing dark base material",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface or tower surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Single irregular pieces, located on the surface or edge",
+    "Key Visual Evidence": "White coating missing, boundary clear, exposed to dark, rough underground",
+    "Probable Cause": "Strike or coating aging out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up examination of the depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "Repair of paint after cleaning and preventing water infiltration",
+    "Follow-Up Inspection Focus": "Signs of expansion or fragmentation around the damage point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

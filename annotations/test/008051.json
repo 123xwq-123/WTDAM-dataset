@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower horizontal seamless coating stripping and red orange corrosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell wall / connection weld",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The distribution of the plaques along the horizontal line, with more severe right-sided patches",
+    "Key Visual Evidence": "White paint, red orange corrosion, and traces of rust spread along the coast",
+    "Probable Cause": "Coating aging or construction defects, water vapor invasion and electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove coatings when regularly maintained to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Tight inspection, strengthening of corrosion resistance or local repair when necessary",
+    "Follow-Up Inspection Focus": "Other weld coating, extending corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

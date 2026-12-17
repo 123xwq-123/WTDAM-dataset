@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade tip lightning receptor regionally specific, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip (with lightning receptor)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Installing the flares at the base and the surrounding small area",
+    "Key Visual Evidence": "The blade is connected to the metallic part of the flash, black scars, and the coating falls off.",
+    "Probable Cause": "The earthquake caused local high-temperature burning or sealed coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to close-up depth of burning",
+    "Medium- and Long-Term Repair Recommendations": "If only surface corrosion cleans and repairs the coating, deep damage needs to be repaired",
+    "Follow-Up Inspection Focus": "The state of the protective bar around and in front of the flash"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

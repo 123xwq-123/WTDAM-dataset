@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade root and hub connecting area with ring-shaped grey band anomaly",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root outside surface, surrounding the cylinder for a week near the flange",
+    "Key Visual Evidence": "White coating missing, exposed gray underlying or repair material, edges neat",
+    "Probable Cause": "Coating Large area of fallen or temporary repair",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The gray area is being examined as soon as possible and the maintenance records are being reviewed.",
+    "Medium- and Long-Term Repair Recommendations": "Re-proof coating for coating issues; ageing assessment for repairs",
+    "Follow-Up Inspection Focus": "Fixed band edges and flange connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

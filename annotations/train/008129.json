@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray white sky, dark edge of structure in the upper right corner, overall blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade edge (suspicious)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The right side of the structure is a blurred area near the edge",
+    "Key Visual Evidence": "The three rounds showed no clear signs of damage, but minor flaws were not excluded.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to re-photograph clear, accurate, focused structural surfaces.",
+    "Medium- and Long-Term Repair Recommendations": "The process of inspection and photography should be regulated without repairs",
+    "Follow-Up Inspection Focus": "The edge of the structure needs to be checked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

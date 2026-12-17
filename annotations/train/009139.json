@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The large area of gray white blocks intersects with the background, blurring without detail",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower or blade surface",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image resolution is extremely low, with no recognizable damage characteristics.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to re-shot clear, accurate structural surface images",
+    "Medium- and Long-Term Repair Recommendations": "Improve the quality of the images collected by the patrol to ensure that the lighting and focus are appropriate",
+    "Follow-Up Inspection Focus": "High-definition image scanning of the same area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

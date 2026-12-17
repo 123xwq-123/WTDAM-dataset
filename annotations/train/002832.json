@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle top local specification, surface coating stripping and staining",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right and right-below-right, irregularly sliced distribution of images",
+    "Key Visual Evidence": "The white paint is large, exposing a deep bottom, and the edges of the skin are up.",
+    "Probable Cause": "UV ageing and wind erosion lead to a decrease in coating adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and locally repaint for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "If the area is enlarged, spray the corrosion resistant paint after grinding the coating",
+    "Follow-Up Inspection Focus": "coating whether the area of the fall has expanded and erosion has occurred"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

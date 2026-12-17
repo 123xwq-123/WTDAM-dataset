@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top white cover connects the nacelle to the metal repair platform, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover connects to the top of the repair platform",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface and edges of the metal platform",
+    "Key Visual Evidence": "Red orange spots and sealed spots crack open",
+    "Probable Cause": "Coating aging leads to metal oxidation, sealing of the UV-rays",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the corrosion and sealing of the coating, remove the coating and re-coat it during the next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspection platforms for overall corrosion resistance, welding with weatherproof sealing materials",
+    "Follow-Up Inspection Focus": "Metal platform corrosion spread and sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

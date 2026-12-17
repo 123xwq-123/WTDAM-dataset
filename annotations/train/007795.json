@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component top edge local coating damage and waterlogging traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top edge of the tower or the nacelle, the leather edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge corner, smaller in scope",
+    "Key Visual Evidence": "White coating irregularly dropped, exposed yellowish or grayish underlying, with a slanted water-like surface",
+    "Probable Cause": "Long-term rain brushing or edge stresses cause the coating to age and fall out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, close-up inspection of coating depth and base material status",
+    "Medium- and Long-Term Repair Recommendations": "Local polishing, cleaning of the water",
+    "Follow-Up Inspection Focus": "Whether the damaged area has expanded, whether the water table has been extended, whether the base material has eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

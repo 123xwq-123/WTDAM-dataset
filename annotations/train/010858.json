@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle bottom is connected to the tower by a diversionary bearing flange",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The F-Base Connecting Flange and the F-Circle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange connects the edges and the left side of the body surface, with local banding",
+    "Key Visual Evidence": "The flange gaps are continuously orange, with white coating around the rim.",
+    "Probable Cause": "Protective coating ageing, water vapor intrusion causing corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and re-coat corrosion-resistant coatings",
+    "Medium- and Long-Term Repair Recommendations": "Inspect and replace aging flange sealing material",
+    "Follow-Up Inspection Focus": "Flange connecting surface corrosion expansion and sealing performance"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

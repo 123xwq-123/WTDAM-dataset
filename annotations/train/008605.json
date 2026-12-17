@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white blade surface of the wind turbine is a dark spotted abnormality in the local area.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface, left-to-bottom, pointed, very small in range",
+    "Key Visual Evidence": "White smooth surface with dark spots, irregular edges, no cracks or traps",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the site during the next regular patrol",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs are made to prevent water infiltration",
+    "Follow-Up Inspection Focus": "Whether the black spot area and surrounding area has expanded or cracked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

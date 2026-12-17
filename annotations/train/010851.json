@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine nacelle tail/top attached metal frame structure, background green field",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tail/top metal attachment frame of the nacelle",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The frame is flat, lace tight, surface coating complete, with no visible cracks or deformities",
+    "Probable Cause": "No damage is visible, so there is no cause to infer.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Follow the routine inspection schedule.",
+    "Medium- and Long-Term Repair Recommendations": "Maintain regular maintenance, regular cleaning and inspection of corrosion-resistant coatings",
+    "Follow-Up Inspection Focus": "Frame connection weld, lasso solidification point and coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "No",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

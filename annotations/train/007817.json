@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade edge (back edge) Locally special, background dark",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade edge (back edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade edges are intersected, the stripes are distributed",
+    "Key Visual Evidence": "Irregular gray-white plaques and repair materials, dark lines intersecting the corners but unable to confirm whether or not there is a crack",
+    "Probable Cause": "Long-term environmental erosion or old ageing correction",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection will be close-up inspection to determine whether the damage to the base material is confirmed.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, repaint it and if cracks are found, fix the needle.",
+    "Follow-Up Inspection Focus": "Whether the area of the welding and the surrounding repair material is extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

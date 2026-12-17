@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey metallic surface with a black hole",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the dam, about 3-4 gaps",
+    "Key Visual Evidence": "An abnormal black gap between the cylindrical structures shows separation",
+    "Probable Cause": "Fatigue load or failure of adhesive layer",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Proposed to arrange a recent field inspection to confirm the depth of the crack",
+    "Medium- and Long-Term Repair Recommendations": "Injection or sealing of cracks",
+    "Follow-Up Inspection Focus": "The area of the blade and the same position as the batch of blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

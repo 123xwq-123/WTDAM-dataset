@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is white with a black circular feature.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is a small, single-pointed, central tower",
+    "Key Visual Evidence": "White coating Clear black circle points on the surface edges with a distinct sense of depth",
+    "Probable Cause": "Foreigners hit or unclogged installation holes, need to be confirmed on the spot",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time we look closely, we'll check the spot.",
+    "Medium- and Long-Term Repair Recommendations": "If the damages, cleaning and corrosion prevention are confirmed",
+    "Follow-Up Inspection Focus": "The point and surrounding coating are expansive with no corrosion."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

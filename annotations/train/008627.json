@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray-white component is localized, with a dark linear gap",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base or base connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the component, extending parallel to the angle",
+    "Key Visual Evidence": "Black gaps are uneven in width and rough on the edges",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Measure the width and depth of the cracks as soon as possible on the ground",
+    "Medium- and Long-Term Repair Recommendations": "Irrigation repairs or reinforcements based on the results of the testing",
+    "Follow-Up Inspection Focus": "The direction and surrounding area of the cracks extending"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

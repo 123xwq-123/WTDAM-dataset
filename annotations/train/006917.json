@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved components have multiple scratches and coatings on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left and center of the image, scattered and striped",
+    "Key Visual Evidence": "Black scars, coating, peeling, edges not neat, exposing dark underlying material",
+    "Probable Cause": "Transport of suspension brake or strikes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean damaged areas, depth assessment, temporary waterproof treatment",
+    "Medium- and Long-Term Repair Recommendations": "Grinding the damaged areas, repairing the foundation and restoring the coating",
+    "Follow-Up Inspection Focus": "Whether the edges of the damage are cracked or expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

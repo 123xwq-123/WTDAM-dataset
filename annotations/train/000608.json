@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle has broken down and the bottom of the box is pressurized.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle tail cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tail of the nacelle connects to the cover, the bottom of the box",
+    "Key Visual Evidence": "The metal plate and nacelle were cut off and lowered, and the top of the lower casing was crushed.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown and lockout to prevent parts from falling",
+    "Medium- and Long-Term Repair Recommendations": "Replacement of damaged components, evaluation of nacelle's internal and underlying equipment",
+    "Follow-Up Inspection Focus": "The nacelle connecting flange, the internal equipment, the bottom box changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

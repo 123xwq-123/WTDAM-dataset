@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is located on the top of the flange, connecting to the outside of the tower and repairing the roof panel.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall and flange connecting components",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the surface of the rectangular cap and the upper flange connecting the gaps",
+    "Key Visual Evidence": "The surface of the cap is white painted, the flange bolts are suspended below the yellow orange edges",
+    "Probable Cause": "UV and wind dust coating aging; flange seal failure to corrode hydrogen",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the damaged areas of the cover and repaint the corrosion resistant paint, clean the flange",
+    "Medium- and Long-Term Repair Recommendations": "Flange seals are checked, replaced and strengthened if necessary",
+    "Follow-Up Inspection Focus": "Coating Repair area and flange bolts Expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

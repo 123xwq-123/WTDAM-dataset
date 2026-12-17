@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Drone close-up of the wind turbine hub and the blade root connection",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "External surface of the hub and intersection of the repaired cover plate",
+    "Key Visual Evidence": "The gray, rectangular patches, dark hanging marks, and blurred edges are visible.",
+    "Probable Cause": "Long-term outdoor dust or oil leakage, or pre-existing remedy residues",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Check the transportation records to confirm whether the rectangular area is known to be repaired",
+    "Medium- and Long-Term Repair Recommendations": "Surface cleaning and coating repairs at the next inspection",
+    "Follow-Up Inspection Focus": "Hub cover sealing and blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

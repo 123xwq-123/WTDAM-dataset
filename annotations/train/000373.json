@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower segmented flange connecting point, tower clearly curved wrong position, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange interface and adjacent cylinder wall area",
+    "Key Visual Evidence": "tower axle lines are not aligned to present bending angles, flange faces are separated or misplaced, surface thunderbeds and card buttons are visible",
+    "Probable Cause": "Extreme wind shear or fatigue causes the tower to bend, or the foundation to sink",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown and lockout, emergency structural safety assessment",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged tower sections, check the base and flange bolts",
+    "Follow-Up Inspection Focus": "The tower welds, flange bolts, pre-strength, base level"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

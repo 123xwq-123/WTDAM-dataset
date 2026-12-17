@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white tower has orange traces of the crawling device hanging beneath it.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior walls, anti-climbing devices and surrounding areas",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges are irregularly sliced below the curved edge",
+    "Key Visual Evidence": "Orange-colored flowing, oblique traces, dark in the rectangular opening of the cavity",
+    "Probable Cause": "The upper metal component is eroded by rainwater spraying",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Near-Range Inspection Confirms Trace Components and Cleans",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is true, it is necessary to de-corrode",
+    "Follow-Up Inspection Focus": "Connections of silicon components and sources of scratches"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

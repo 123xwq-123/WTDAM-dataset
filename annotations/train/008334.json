@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The trailing edge of the blade is a triangle in a cylindrical structure that is missing and reveals a black hole.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge In the middle of the column, a single point is missing",
+    "Key Visual Evidence": "There is a distinct gap in the protrusion of the rule triangle, and the dark interior void is visible.",
+    "Probable Cause": "Strike or fatigue rupture that causes parts to fall out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The doctor will also be able to confirm the extent of the damage.",
+    "Medium- and Long-Term Repair Recommendations": "If structural damage is confirmed, fill in the gas form to repair and restore it",
+    "Follow-Up Inspection Focus": "Whether the damaged site and surrounding adhesive layer has cracked and expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

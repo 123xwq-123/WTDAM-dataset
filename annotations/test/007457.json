@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area of grey white surface, irregular dark patches on the upper left corner edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The image is from the upper left corner.",
+    "Key Visual Evidence": "Dark patches in the upper left corner, which can't tell the difference between the stains or coating due to image blur.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up inspection of the upper left corner",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repair; otherwise no treatment is required",
+    "Follow-Up Inspection Focus": "Changes in the dark spots in the upper left corner and state of the edge coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

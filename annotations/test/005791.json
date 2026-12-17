@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower at the top of the area connecting to the nacelle, the nacelle's back outside faults rupture rising",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle covers the back edge area",
+    "Key Visual Evidence": "White outer brackets rupture and rise upward, inner black cables or brackets naked",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop checks to prevent rain from entering and debris from falling",
+    "Medium- and Long-Term Repair Recommendations": "Replace or repair damaged nacelle cover, inspect the internal equipment",
+    "Follow-Up Inspection Focus": "The nacelle cover connects bolts, internal electrical waterproofing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower below white surface with round holes on the left",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (below)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The edges of the hole are smooth, without coating around them, and are stripped or deformed.",
+    "Probable Cause": "Cable in- and out-of-port or process reservoir holes, non-damaged",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Repaired and executed according to regular inspection plans",
+    "Medium- and Long-Term Repair Recommendations": "Regularly inspecting perforation and corrosion-proofing coating",
+    "Follow-Up Inspection Focus": "tower ring weld, inspection, sealing and coating around the hole"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

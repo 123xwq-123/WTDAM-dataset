@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle is heat-dispersed at the back end of the shell and the outer shell, the surface coating is stripped of corrosion, the connection is sealed and the shell is aged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the \"Crossroads\" section.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom left panel, the windpipe edge and the connecting flange",
+    "Key Visual Evidence": "In the lower left corner, white paint leaves the markings, red orange corrosion on the edges of the graphite, and the sealing gaps between the connecting gaps.",
+    "Probable Cause": "Outdoor aging, wind and sand wear, UV rays and airborne erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove corrosion and ageing seals, repaint and re-seal seals",
+    "Medium- and Long-Term Repair Recommendations": "Establish a regular appearance inspection mechanism to correct seals and coatings in a timely manner",
+    "Follow-Up Inspection Focus": "Coating Damage expansion, sealing and connection water leakage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

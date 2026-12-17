@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle tail caps unusually open and connections fail",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle tail cap and connectors",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area of the nacelle's tail underneath the cover",
+    "Key Visual Evidence": "The cap is rolled downward, with the nacelle walls forming a distinct angle of incision, without closing locks",
+    "Probable Cause": "Strong wind or lock fatigue failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately check and fix the lids to prevent falling",
+    "Medium- and Long-Term Repair Recommendations": "Repair of the board locking mechanism and replace the chain if necessary",
+    "Follow-Up Inspection Focus": "nacelle All external caps and connecting lock locks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "High"
+  }
+}

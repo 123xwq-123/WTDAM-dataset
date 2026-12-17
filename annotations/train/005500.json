@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge from a viewing angle, with visible traces of lightning-resistant downline cable attachments and suspected burning",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge and lightning protection system fixed points",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Connection abnormality; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge near the intersection, upper area of the white fixed card button",
+    "Key Visual Evidence": "Black linear loose material and black markings on the surface of the card knot",
+    "Probable Cause": "Suspected lightning strikes or prolonged vibrations that cause fixed failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Lightning protection system inspection tower, conductivity and fixed condition, cleaning of foreign objects",
+    "Medium- and Long-Term Repair Recommendations": "If the damage is confirmed, repair the coating and replace the cable to strengthen the fixed",
+    "Follow-Up Inspection Focus": "blade, flash, thunderproof down and back connector"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

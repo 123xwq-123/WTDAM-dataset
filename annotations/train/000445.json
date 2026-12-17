@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge local specification of the blade trailing edge",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The rear edge is perpendicular to the spine, with two rectangular grey spots and a black dot",
+    "Key Visual Evidence": "The two sides of the connecting line are rectangular gray spots and isolated black spots, suspected of coating stripping or repairing traces",
+    "Probable Cause": "coating aging or local damage from airborne impact",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface and close-up check for cracks on the edges of the plaque",
+    "Medium- and Long-Term Repair Recommendations": "If the damage is only for coating, the standard process is to grind the paint",
+    "Follow-Up Inspection Focus": "whether the whole and repair area extends along the length of the pipe"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

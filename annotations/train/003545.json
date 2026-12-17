@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the nacelle base repair panel and connecting flange area",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle underpass repair panel and connecting flange area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Rectangular center area, irregularly sliced",
+    "Key Visual Evidence": "White coating exposes yellowish-orange underneath, edges are not smooth",
+    "Probable Cause": "UV aging or mechanical friction",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, clean the paint when you check it next",
+    "Medium- and Long-Term Repair Recommendations": "Re-painting of corrosion resistant paint and sealing inspection",
+    "Follow-Up Inspection Focus": "Expansion of damages and surrounding bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

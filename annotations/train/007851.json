@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local edge of wind power structure, surface with yellow lines and gray-white patches, background dark",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Local area of the component edge",
+    "Key Visual Evidence": "Surface irregular grey-white patches, suspected coating, dropping or repairing traces",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine patrol will be a close inspection of the plaque nature of the area.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface cleaning and corrosion prevention coating are performed",
+    "Follow-Up Inspection Focus": "The condition of the area and surrounding coating, edge adhesive"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

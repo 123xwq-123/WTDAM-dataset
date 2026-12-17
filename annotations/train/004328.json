@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade surface Localized, with three green bands or markings covering the white surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade surface is distributed in three separate areas, left and center.",
+    "Key Visual Evidence": "White surfaces adhere to green industrial ribbons to cover specific details",
+    "Probable Cause": "Temporary blockage or mark defects for which the cause cannot be ascertained",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Check the bonding status of the ribbon, plan the removal and check below",
+    "Medium- and Long-Term Repair Recommendations": "Remove the ribbon, grind, repair and overcoat the damage to the underlying coating",
+    "Follow-Up Inspection Focus": "Are there signs of expansion or watering of the green mark area?"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

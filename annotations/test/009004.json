@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is extremely blurry, the view is seriously dimmed, only green background is visible.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the \"Blade\" (the \"Blade\") which is not recognizable.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "No effective visual information can support any injury judgments",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended to re-shot high-resolution images without any shading",
+    "Medium- and Long-Term Repair Recommendations": "The results of the survey were published in the Official Journal of the European Union.",
+    "Follow-Up Inspection Focus": "After the location of the components, look at the surface state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

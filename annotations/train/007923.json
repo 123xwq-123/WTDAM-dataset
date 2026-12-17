@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray-white structure is localized, with edges and yellow markings in the upper left corner, and a medial rectangular blurred area.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The central rectangular area of the image, the range limits",
+    "Key Visual Evidence": "Typical damage characteristics such as rectangular blurred traces, no coating, tearing, or erosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection is recommended to check the rectangular regional characteristics at close range",
+    "Medium- and Long-Term Repair Recommendations": "If the stain is clear, and if the coating is damaged, it is repaired according to standard",
+    "Follow-Up Inspection Focus": "Coating and base material status below the rectangular area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

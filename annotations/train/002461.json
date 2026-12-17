@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is mostly green grass, with a few white structures visible at the bottom edge",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the person is not identified.",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Only white structural edges, smooth surfaces without cracks or damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The tower or blade is recommended to be re-shot in full without disposal.",
+    "Medium- and Long-Term Repair Recommendations": "The filming of the film is not necessary to repair, it is necessary to optimize the route of the patrol.",
+    "Follow-Up Inspection Focus": "Towers, Blades and Connections Full Image"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

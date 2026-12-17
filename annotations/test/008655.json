@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-electric structure is white on the local surface, with visible welding and staining",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower wall or nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area near and to the right of the surface of the sewer",
+    "Key Visual Evidence": "Yellow orange spots, rectangular repair marks, gray filler material",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to check the impurities and coating state at close range",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, surface cleaning and corrosion prevention are performed",
+    "Follow-Up Inspection Focus": "Whether the catchment area and the contaminated areas have been extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long-barred components (suspected to be blade debris) left in the grass at the intersection of the earth and the grass",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade remains",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible component is on the ground, away from the original location.",
+    "Key Visual Evidence": "White winged components lying flat on the grass, in an abnormal installation state, and structural continuity has been lost",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, emergency stop, check tower and nacelle stability",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade, investigate the root cause of rupture, and check the batch of blade",
+    "Follow-Up Inspection Focus": "The tower, vertical, nacelle, connecting point, remaining blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

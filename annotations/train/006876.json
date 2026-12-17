@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind structure surface and grassland background",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "White surface structure (presumably a blade or tower)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Unseen area of damage",
+    "Key Visual Evidence": "The surface is uniform in color, and the resolution is too low to identify details.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended re-shooting of high-resolution images for effective evaluation",
+    "Medium- and Long-Term Repair Recommendations": "After clear image confirmation, repair plans are made",
+    "Follow-Up Inspection Focus": "The region needs close-up HD footage and inspection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

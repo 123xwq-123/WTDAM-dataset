@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle overlooks the NORDTANK sign, sensor support and heat dissipation valve",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top surface of the nacelle, the NORDTANK on the right side and near the sensor support",
+    "Key Visual Evidence": "Red orange spots and paint surface strips visible, concentrated in the identification and support areas",
+    "Probable Cause": "Long-term outdoor exposure to coating aging, or impacts to the protective layer",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance window for surface defrosting and local repainting",
+    "Medium- and Long-Term Repair Recommendations": "If the corrosion is to be expanded, complete removal and re-coating is required",
+    "Follow-Up Inspection Focus": "The top of the nacelle erosion area and sensor support connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

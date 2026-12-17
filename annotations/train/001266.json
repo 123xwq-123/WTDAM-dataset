@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The viewpoint shows the hub with three connecting areas of the blade root, with the middle blade root having distinct linear cracks on the surface and red orange hanging traces.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root and hub connectivity areas",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the middle blade root, extending about 30 cm along the axis, is larger in range",
+    "Key Visual Evidence": "Black linear cracks, near vertical short monitoring markings, and red orange erosion hanging",
+    "Probable Cause": "Long-term fatigue load causes surface cracking, coating failure and corrosion of base material",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "It is recommended to stop immediately and arrange for near-damaged detection to confirm the depth of the cracks.",
+    "Medium- and Long-Term Repair Recommendations": "Structural repair or replacement components evaluated according to the results of the scans",
+    "Follow-Up Inspection Focus": "The state of the connecting zone"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

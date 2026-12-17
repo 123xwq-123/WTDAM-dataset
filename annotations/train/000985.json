@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white cylindrical structure is surrounded by a central ring of yellow orange markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle external tube attachment facility",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central cylinder component, around 10-20 cm per cylinder",
+    "Key Visual Evidence": "White coating disruption, apparent yellow orange ring area, inconsistent gloss",
+    "Probable Cause": "Sealing failure or aging of the ribbon leads to coating damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection clears the yellow-orange area to confirm material properties",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion requires de-corrosion, if the rubber band needs to be cleaned and re-sealed",
+    "Follow-Up Inspection Focus": "The ring area and the sealing state of the flange connecting the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

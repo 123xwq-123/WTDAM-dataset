@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The attachment of the back of the nacelle is inscribed with ring-shaped corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle is attached to the pipe or support connecting flange",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The ring-shaped connecting area of the pipe and the edge of the flange",
+    "Key Visual Evidence": "The central part of the tube is clearly ringed yellow orange corrosion band, and the surrounding paint surface is stripped",
+    "Probable Cause": "Long-term sunshine blasts lead to coating ageing, which causes the base material to erode",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and re-brush corrosion-resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Replace parts with regular corrosion maintenance if they exceed the depth of corrosion",
+    "Follow-Up Inspection Focus": "Expansion corrosion, flange bolts and weld connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

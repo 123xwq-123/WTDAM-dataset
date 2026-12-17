@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green fields and woodlands, with a slightly more suspicious blade or nacelle edge visible in the lower right corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The location of the blade or nacelle is not clearly identified.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image has almost no effective wind-electric structural area, with only a few blurred edges.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot of images containing clear wind turbine subject (Blade, Tower)",
+    "Medium- and Long-Term Repair Recommendations": "No, the camera angle of the patrol equipment needs to be specified",
+    "Follow-Up Inspection Focus": "Full-frame structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

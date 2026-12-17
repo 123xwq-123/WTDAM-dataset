@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower upper area connecting to nacelle, background to farmland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top of the curtain and top of the tower",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "surface of the top and back of the nacelle, with a slit-like distribution",
+    "Key Visual Evidence": "White coatings appear grey irregularly on the surface, and the surface paint falls off",
+    "Probable Cause": "Environmental factors such as UV rays, wind and sand cause coating to age and wear out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time for maintenance, check the depth of damage and repair paint treatment",
+    "Medium- and Long-Term Repair Recommendations": "Cleaned and re-coated corrosion resistant waterproofing after grinding",
+    "Follow-Up Inspection Focus": "Whether the damaged area has been expanded, the top connecting nacelle coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

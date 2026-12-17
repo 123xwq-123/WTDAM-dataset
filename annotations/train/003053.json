@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind power structure white metal surface localized, visible coating stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacellar metal coating",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left-hand area of the image, distributed vertically in a block, extends to the lower left corner",
+    "Key Visual Evidence": "The left side of the gray bottom material exposed area, the left bottom corner red orange patches, coating the curved edges falling off",
+    "Probable Cause": "Long-term environmental erosion leads to coating failure aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Removal of corrosion-resistant paint and paint after brushing",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, complete corrosion resistance repair when necessary",
+    "Follow-Up Inspection Focus": "coating Damage to edge expansion and underlying connector corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

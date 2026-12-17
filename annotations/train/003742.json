@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connections locally inscribed, visible coating, damage, corrosion and suspected cracks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower flange connecting edges locally distributed",
+    "Key Visual Evidence": "Yellow orange erosion near the connecting rod, black crack or hole in the center of the white patch",
+    "Probable Cause": "The stress concentration of the connecting material causes the coating to crack into the water causing corrosion, or to repair failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "As soon as possible, arrange for a high-resistance or drone inspection to determine if the depth of the cracks can be penetrated.",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion and restore corrosion resistance, and strengthen the wound if cracks are detected",
+    "Follow-Up Inspection Focus": "The damage point and surrounding weld, connection area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

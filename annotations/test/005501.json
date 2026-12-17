@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower flange connects to the yellow orange corrosion-resistant seal, which breaks up, rises, cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects the tower to the corrosion-proof sealing layer",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower ring to flange connecting the yellow orange wrapper belt area at the edge of the tower",
+    "Key Visual Evidence": "The edges of the sealed layer rise, the surface is uneven, the linear fissure reveals the gaps below.",
+    "Probable Cause": "Long-term UV wear or poorly installed adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Denture inspection of the erosion of the bare areas, temporary waterproofing",
+    "Medium- and Long-Term Repair Recommendations": "Removal of the ageing seal layer, re-proofing after the substrate is removed",
+    "Follow-Up Inspection Focus": "The connection is sealing the integrity and the spread of surrounding corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

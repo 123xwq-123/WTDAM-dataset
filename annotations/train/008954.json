@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower surface localization, upper left corner connecting edge corrosion and coating damage, lower right corner coating damage",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top left corner connecting edges and bottom right corner local area",
+    "Key Visual Evidence": "Yellow orange markings in the upper left corner, coating skin; black patch coating missing in the lower right corner",
+    "Probable Cause": "Environmental corrosion causes protective coating to fail, base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean corrosion areas, remove corrosion and add corrosion prevention paint, incorporate downward maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating for attachment, local or total corrosion repair when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the upper left corner of the connection and changes in the area of the damaged lower right corner"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

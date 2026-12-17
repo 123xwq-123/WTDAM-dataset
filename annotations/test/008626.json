@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structural surface locally marked with sloping and dark stained glass",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area along the corners and bottom of the image",
+    "Key Visual Evidence": "The two sides of the ribbon are yellowish orange and dark striated, with dark black patches at the bottom.",
+    "Probable Cause": "The sealing of the aluminum leads to ageing of the rain or surface contamination",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface foam, close inspection of foam sealing condition",
+    "Medium- and Long-Term Repair Recommendations": "If the seal fails, re-seal it to prevent further damage to the coating.",
+    "Follow-Up Inspection Focus": "Sealing and underlying black spots changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

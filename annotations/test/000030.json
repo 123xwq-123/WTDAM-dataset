@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white nacelle has red orange markings and a coating on the surface of the lining.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Naselle cover side and top identifier near the text, dotted",
+    "Key Visual Evidence": "Red orange spots on the paint surface, irregular edges",
+    "Probable Cause": "Long-term outdoor exposure leads to coating ageing, base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage and remove the coating when it is maintained",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of coating condition, complete renovation of coating if necessary",
+    "Follow-Up Inspection Focus": "If the expansion of the corrosion and the cracking of the joint are present"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle and the blade root are connected, the nacelle cover is raised, the blade root is covered with a golden ring",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover and blade root",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle covers the top of the back of the lid.",
+    "Key Visual Evidence": "The white outer welding pads are clearly open, revealing a black shadow inside, the lids not closed or rising",
+    "Probable Cause": "Not strengthened after heavy loading or maintenance",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the inside and fixed state of the nacelle cap to prevent rain from entering",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace damaged cover plates to check whether the internal electrical components are wet",
+    "Follow-Up Inspection Focus": "nacelle cover, blade root, thunderproof tape and sliding markings"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

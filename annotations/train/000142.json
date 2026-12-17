@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine collapsed to the ground, the nacelle broke, the blade broke.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle, the hub and the blade components",
+    "Component System": "Nacelle structure; Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire upper structure: nacelle, hub, blade and connecting point",
+    "Key Visual Evidence": "The nacelle cover is torn exposed inside, the blade root or the middle fracture, and the components are scattered on the ground",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site lockdown, scattered parts clean up, tower and foundation assessment",
+    "Medium- and Long-Term Repair Recommendations": "Carry out a root cause investigation and develop reconstruction or repair plans based on the damage",
+    "Follow-Up Inspection Focus": "The same model of blade root, hub, connecting bolts and tower top flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

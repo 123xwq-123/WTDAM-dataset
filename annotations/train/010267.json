@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower base flange and repair gate locally",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange and tower bottom section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower base flange, disc surface, edges and connecting bolts",
+    "Key Visual Evidence": "Flange disc large area red orange markings, bolts clear head corrosion, exposed base material",
+    "Probable Cause": "Anti-aging coating fails, rainfall accumulation leads to electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Removal of corrosion and re-brushing of corrosion resistant coatings",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the flange for corrosion resistance and replace the bolts with severe corrosion if necessary",
+    "Follow-Up Inspection Focus": "Flange connections, expansion bolts, tightness torque and sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

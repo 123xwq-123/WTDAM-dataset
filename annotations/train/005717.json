@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally inscribed at the point where the wind turbine nacelle connects to the tower, the outer shell is visible as a result of cracking, erosion and repair.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cap and connecting flange",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage; Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top and flange edges of the tower on the left, local repairs on the right side of the surface",
+    "Key Visual Evidence": "Large red orange spots on the left, with the top metal ripped open inside black; silver ribbon on the right repaired",
+    "Probable Cause": "The vehicle may be broken by a collision with a trailer or by long-term corrosion.",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, undamaged area testing to assess depth",
+    "Medium- and Long-Term Repair Recommendations": "Structural reinforcement or replacement of damaged sections and re-processing of the preservatives according to the results of the test",
+    "Follow-Up Inspection Focus": "Flange connecting bolts, welding, repair status and corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

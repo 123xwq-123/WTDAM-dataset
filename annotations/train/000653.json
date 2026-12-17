@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Drone view nacelle tail, capboard opening at an unusually large angle down",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles tail cap/conducting panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom of the nacelle tail covers the area of support and connects it",
+    "Key Visual Evidence": "The cap is open at a lower angle, the lever or lock lock is abnormal, unlocked",
+    "Probable Cause": "Failure of locks, chain failure or failure of supporting devices",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, ground alert, arrangements for high-altitude inspection of the locking system",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace defective locks, chains and supporting parts to ensure tight closure",
+    "Follow-Up Inspection Focus": "All the state of the nacelle tail cap, lock, chain and connector"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

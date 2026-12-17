@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange Sealing layer attached to the tower, yellowish-orange rough surface and cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flanges link to the ring to the sealing belt",
+    "Key Visual Evidence": "The surface of the sealing layer is yellowish-orange, with distinct mesh-like cracks, stripping and edge-glue",
+    "Probable Cause": "Long-term UV and wind erosion lead to ageing of sealing materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clearing the ageing seals, checking the flange gaps for water and gas infiltration",
+    "Medium- and Long-Term Repair Recommendations": "Renewed sealing of weather-resistant structures, enhanced corrosion prevention",
+    "Follow-Up Inspection Focus": "Other flange connections are sealed and bolts signs of erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metallic outer covering with a local inscription, containing a seal and a blinds vent, with a coating in the upper right corner.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is intersected by the edges of the upper right corner, with a spatial distribution",
+    "Key Visual Evidence": "White coating in the upper right corner, falling off, exposing yellow orange corrosion products, with stained-glass scars on the surface",
+    "Probable Cause": "Outdoor ageing or failure of sealing causes water vapour to enter",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time the corrosion zone is checked for de-corrosion coating",
+    "Medium- and Long-Term Repair Recommendations": "Check surrounding seals and re-waterproof if necessary",
+    "Follow-Up Inspection Focus": "Attention to expansion of corrosion in the upper right corner and sealing of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

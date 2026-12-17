@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The grass has long striped, fallen components with metallic lines, and a white wind-electric structure.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade lightning protection system components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The parts are broken and located on the ground at the base of the tower.",
+    "Key Visual Evidence": "The long striped composite material with wires and lines protruding from the tower on the grass",
+    "Probable Cause": "Fatigue load or lightning strike causing connection failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate grounding, site lockdown, check-out and batch of units",
+    "Medium- and Long-Term Repair Recommendations": "Repair connections, replace parts that have fallen off, and check for similar hazards",
+    "Follow-Up Inspection Focus": "Blade lightning protection system Complete connecting points and edge structures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

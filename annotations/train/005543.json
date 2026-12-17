@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower at the top of the tower connecting to the nacelle",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and circumference area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange ring welding and surrounding coating",
+    "Key Visual Evidence": "White surface with red orange spots splashed out, coating locally stripped",
+    "Probable Cause": "The failure of the seal caused water vapour to enter and long-term outdoor exposure to cause erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time we maintain the coating, we remove the coating and add the coating.",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the seal bars and change the sealing material if necessary",
+    "Follow-Up Inspection Focus": "Flange extending and coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

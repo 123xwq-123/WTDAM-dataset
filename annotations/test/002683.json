@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower base flange connecting area erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base flange and connecting area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Transition zone on the surface and bottom of the cylinder walls of the flange disc, circular distribution",
+    "Key Visual Evidence": "Red orange traces of the flood, coating, and the dismantling of the foundation",
+    "Probable Cause": "Anti-corruption coating aging, water vapor accumulation causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning and testing corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Polished after defrosting and re-coated corrosion resistant coating",
+    "Follow-Up Inspection Focus": "Flange bolts, welding and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

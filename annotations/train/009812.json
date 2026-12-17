@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is mostly of gray-white sky, with a small white tower structure on the right edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No damage was found in the area visible only on the right edge",
+    "Key Visual Evidence": "White coating on the right edge, flat surface, with no signs of cracking, corrosion or deformation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The tower's surface image is recommended to be re-shot in a clear and complete manner without disposal.",
+    "Medium- and Long-Term Repair Recommendations": "The plan is based on effective detection data and does not require repairs based on this chart.",
+    "Follow-Up Inspection Focus": "Full image of tower surface and weld area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

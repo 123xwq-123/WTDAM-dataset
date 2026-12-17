@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component surface locations, red orange corrosion and black marking, along with fine longitudinal traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Steel surface (same as tower or connecting parts)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Black marking edges, irregularly distributed in a slice",
+    "Key Visual Evidence": "Red orange oxide traces, coating exposing base material",
+    "Probable Cause": "Coating Environmental corrosion after exposure to aging or mechanical damage to base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove corrosion and temporary anti-fouling paints",
+    "Medium- and Long-Term Repair Recommendations": "After the removal of the coating, the coating and paint are re-coated according to preservation standards",
+    "Follow-Up Inspection Focus": "Integrity and erosion expansion of the region coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

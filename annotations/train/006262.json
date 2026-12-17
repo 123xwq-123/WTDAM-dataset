@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge linear black damage to the edge of the blade",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge Linear distribution along the edge",
+    "Key Visual Evidence": "The black crack in the center of the coating, the edge coating falling off",
+    "Probable Cause": "Fatigue or failure of adhesive",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Detailed inspection and depth confirmation at close range",
+    "Medium- and Long-Term Repair Recommendations": "The results of the injection are either repaired or structural reinforcements",
+    "Follow-Up Inspection Focus": "The area of the connecting rod extends to the adjacent areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

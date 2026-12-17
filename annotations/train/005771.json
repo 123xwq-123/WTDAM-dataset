@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the wind turbine nacelle is locally inscribed, with metal support, vertical pipework and nacelle cover",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top attachment (sensor support/missile shovel and guidance)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical metal rod surface and fixed ribbon edges",
+    "Key Visual Evidence": "The vertical pole surface is uneven, roughly gray, and is clearly contrasted with the horizontal pole, with a suspected protective layer failing.",
+    "Probable Cause": "Long-term outdoor exposure, ultraviolet radiation, rain and salt fog cause coating to age and fall out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close inspection of depth and tightness of corrosion during the next tower inspection",
+    "Medium- and Long-Term Repair Recommendations": "Remove or replace corrosion-resistant parts if corrosion is severe",
+    "Follow-Up Inspection Focus": "Vertical rods, root flange, fixed ribbon and extended area of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

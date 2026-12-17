@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The left lower corner of the gray-white structure has a circular pale yellow area",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and skin",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower left corner is a circular isolated area, smaller in scope",
+    "Key Visual Evidence": "Round pale yellow patches, clearly inconsistent with the surrounding gray-white substrate color, clear edges",
+    "Probable Cause": "Suspected local coating of the collar after removal or grinding",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site verification of the regional nature and temporary waterproof protection for damage to the coating",
+    "Medium- and Long-Term Repair Recommendations": "If damage is confirmed, the corrosion resistant coating is restored according to standard procedures",
+    "Follow-Up Inspection Focus": "The edges of the circular area are not cracked or coated."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

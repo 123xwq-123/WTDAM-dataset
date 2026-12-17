@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "High-altitude overhead nacelle, top, hub and blade root, two staff working",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior and hub connecting area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top surface, edges and attachments around the nacelle",
+    "Key Visual Evidence": "White linens visible red orange markings, partial area coating stripped",
+    "Probable Cause": "Long-term environmental exposure leads to coating ageing and corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning the rubber and re-spraying the corrosion resistant paint",
+    "Medium- and Long-Term Repair Recommendations": "Strengthen coating regular inspection and maintenance",
+    "Follow-Up Inspection Focus": "Nacelles top corrosion and blade bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

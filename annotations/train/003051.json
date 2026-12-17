@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The bottom coating is stripped and eroded, with black banding on top",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal band area at the bottom of the image",
+    "Key Visual Evidence": "White paint curls off, exposing red orange corrosion layer, irregular edges",
+    "Probable Cause": "Long-term wet environment leading to coating failure, base material electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and re-brush corrosion coating",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of overall coating durability, regular corrosion maintenance",
+    "Follow-Up Inspection Focus": "Extended erosion and black belt covering areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

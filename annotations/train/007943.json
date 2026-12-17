@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine blade is locally marked on the edge with yellow stripes and gray patch marks",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges of the blade are striated, and the surface is localized.",
+    "Key Visual Evidence": "Yellow linear markings and grey markings around the neck",
+    "Probable Cause": "Surface repair or sealed aluminum ageing discoloration",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection close-up inspection of the repair layer strength",
+    "Medium- and Long-Term Repair Recommendations": "If the repair layer falls off, the coating is re-polished",
+    "Follow-Up Inspection Focus": "Yellow bar and corrective edge joints"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The upper left corner of the image shows only a small amount of gray-white edge structure, mostly shaded by vegetation.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown component edge",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Severe occlusion",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image is mostly covered by green vegetation, with only a small gray edge visible in the upper left corner, with no effective damage information.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The project will require re-shooting of clear, complete structural subjects for evaluation.",
+    "Medium- and Long-Term Repair Recommendations": "Optimized survey shooting angles to ensure coverage of major structural components",
+    "Follow-Up Inspection Focus": "The image of the blade, tower or nacelle is complete."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

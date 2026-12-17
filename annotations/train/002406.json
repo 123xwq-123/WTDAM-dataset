@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is for natural landscape only, not including wind turbine structures",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "No visible components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image is completely missing from the tower, blade, nacelle, and wind power structures.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shots of clear images containing key wind power components",
+    "Medium- and Long-Term Repair Recommendations": "Check the camera or route to ensure target locking",
+    "Follow-Up Inspection Focus": "Identify the process of image collection to avoid invalid data"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

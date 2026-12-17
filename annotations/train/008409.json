@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey large structural surface with dark irregular patches on the upper right corner edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or large structural panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edge area of the upper right corner of the image, small and concentrated",
+    "Key Visual Evidence": "In the upper right corner, dark irregular patches appear, contrasting with the gray coating, which are distinctly stripped.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection to confirm the nature of the damage and the status of the base material",
+    "Medium- and Long-Term Repair Recommendations": "If the underlying layer is not corrosive, repainting is required, otherwise the aluminum must be removed from the corrosion.",
+    "Follow-Up Inspection Focus": "Damage to the area and surrounding coating condition, expansion without corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

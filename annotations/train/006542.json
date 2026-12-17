@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle cover is located on the outer edge of the rim rising, and the inner black cable is exposed.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover side panel/cover panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle cover side facing the sternum, local stripe area",
+    "Key Visual Evidence": "The white metal cap edge is noticeably raised, uncoordinated, producing larger openings, and the inner black cable is unprotected.",
+    "Probable Cause": "Unstable installation, loose connections or strong wind loads that cause deformation of the board",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the outdoor cable insulation and temporary waterproof, dustproof, correct the cover",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace deformed aluminum parts to strengthen seal and wire protection",
+    "Follow-Up Inspection Focus": "Sealing and worn-out cables"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images are mostly water and grassland, with the bottom edges visible white structural surface locations.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown",
+    "Component System": "The Blade Structure (suggested by the Blade)"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Only a small white smooth surface at the bottom is exposed, with no visible abnormalities.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The film is recommended to be re-shot with clear script without disposal.",
+    "Medium- and Long-Term Repair Recommendations": "No, it needs to be evaluated after getting a valid image",
+    "Follow-Up Inspection Focus": "Make sure to take a full blade or tower surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade surface Local view, dark striped traces, background to the ground",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and skin",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Long-barred area along the blade, located on the left side of the image",
+    "Key Visual Evidence": "The gray-blue surface has several parallel deep gray traces, irregular edges, and a marked contrast with the surrounding colour.",
+    "Probable Cause": "Suspected lightning or mechanical friction caused the coating to fall off, and burning cannot be ruled out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Apply close-up inspection to determine the depth of the coating and whether the base material is involved",
+    "Medium- and Long-Term Repair Recommendations": "For simple coating damage, grinding and coating, and for structural assessment of the base material requirements",
+    "Follow-Up Inspection Focus": "Expansion of the edges of the deep stripe area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle overlooks the area connecting the top to the hub with a white sheet of orange traces hanging over the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle rear cover and hub area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle is connected to the hub near the dam, and the bolts are suspended in a floating pattern below the connecting area.",
+    "Key Visual Evidence": "The white coating surface has a distinct red orange streak of water concentrated below the bolts connecting area.",
+    "Probable Cause": "The failure of the seal at the connection causes rain to leak, causes corrosion of the inner metal parts and leaks with the rain.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended that the area be inspected closely during the next periodic inspection to confirm the source of erosion and the sealing status.",
+    "Medium- and Long-Term Repair Recommendations": "If the seal fails, re-seal and corrosion prevention treatment; if the coating is damaged, repaint",
+    "Follow-Up Inspection Focus": "The hub connects the bolts to the nacelle, the seal of the rotary bearing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

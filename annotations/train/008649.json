@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local surface, background grassland, striped traces and spots of wind power white components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper left corner striped area and lower right corner edge",
+    "Key Visual Evidence": "Long gray markings in the upper left corner, red orange erosion in the lower right corner",
+    "Probable Cause": "Environmental erosion or slightly foreign impact causing coating corrosion after damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close-up of the damage and cleaning of the surface during the next periodic inspection",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion or coating is found to be damaged, local grinding is done",
+    "Follow-Up Inspection Focus": "Concerns about the expansion of gray marks and erosion spots"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

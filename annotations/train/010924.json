@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange connecting area tower exterior wall, see flange, bolts and cover panel",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and connecting area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange connecting the surface of the rectangular cover on the left side along the bottom",
+    "Key Visual Evidence": "The surface of the paint surface is large, exposed to the bottom of the bottom, and the yellow orange corrosion marks below the flange.",
+    "Probable Cause": "The water is not used for the treatment of water and water.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Flange seals are checked to prevent further corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of corrosion expansion and more thorough corrosion prevention when necessary",
+    "Follow-Up Inspection Focus": "Flange, connecting gaps, bolts, corrosion, seal of the lid"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

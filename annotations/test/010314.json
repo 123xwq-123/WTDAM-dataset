@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower surface locations, visible horizontal arc-like fine lines and black spots",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The medial lower arc and upper black dot are about 10 cm wide",
+    "Key Visual Evidence": "The image is a thin line of arc, with black spots on the top.",
+    "Probable Cause": "Transport installation of rubbing or environmental contamination",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces and close-up arch trace properties",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, local repaints will prevent corrosion",
+    "Follow-Up Inspection Focus": "The area and surrounding coating of the arched traces changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

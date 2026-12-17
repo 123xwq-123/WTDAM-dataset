@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower at the top of the flange connecting to the nacelle, visible rectangular repair covers and flange bolts",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange connections and overhaul boards",
+    "Component System": "The tower connects to the nacelle"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Rectangular cover surface and right-hand flange connecting the underlying structure surface",
+    "Key Visual Evidence": "The surface of the cover is covered with paint, and the bottom of the flange is a yellow orange mark.",
+    "Probable Cause": "Coating ageing or failure of sealing connections causing water vapour to enter",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning damaged coating and repainting to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Check the flange Connection seal status and replace the seal if necessary",
+    "Follow-Up Inspection Focus": "Expansion of the corrosion of the connecting panels and flanges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

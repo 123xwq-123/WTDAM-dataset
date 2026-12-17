@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge missing aluminum structure on the right, minor cracks on the left",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right-hand rectangular missing area and the left-hand central vertical gap",
+    "Key Visual Evidence": "The right side of the continuous structural disruption forms a rule gap, and the left side of the root of the femur has black fine line cracks",
+    "Probable Cause": "Long-term interchangeable loads or strikes with foreign objects that cause fatigue and rupture",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Detailed close-up inspection to determine the depth and extent of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "Structural reinforcement or repair of the rear axle according to the results of the evaluation",
+    "Follow-Up Inspection Focus": "The direction of the cracks extending and the surrounding aluminum structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

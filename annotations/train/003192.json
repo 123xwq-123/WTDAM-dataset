@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blades that rupture the ground and fall into the grass.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible blade is in the ground grass.",
+    "Key Visual Evidence": "White long-barred structures lying on grassland and bare soil",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site lockdown, check towers and infrastructure damage",
+    "Medium- and Long-Term Repair Recommendations": "The damaged blade is replaced and the cause of the rupture is analyzed in depth.",
+    "Follow-Up Inspection Focus": "The blade is broken, the remaining blade root and the connecting flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

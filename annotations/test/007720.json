@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind farm grassland background, left-hand wind speedometer, right-hand white wind turbine blade local structure",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The edges of the coating are irregular orange spots, no coating is seen, falling, cracking or deforming structures",
+    "Probable Cause": "Unknown, suspected of being contaminated with mosquitoes or insects",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate disposal, clean confirmation recommended for next visit",
+    "Medium- and Long-Term Repair Recommendations": "No repair and maintenance required",
+    "Follow-Up Inspection Focus": "Changes in the surface adhesives of the welding area and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Workers are working in the hub center, in the background of a wind farm",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Connecting the hub to the blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Hub coating Continuous, flange and bolts area with no corrosion, cracks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Continuing regular maintenance work, attention to high air safety",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular appearance checks and bolts force torque checks",
+    "Follow-Up Inspection Focus": "Hub coating, bolts, connections and blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

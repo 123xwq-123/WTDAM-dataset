@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower table interesting metallic components, with black markings, local coating, stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower surface attachments and chain areas",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Identification around characters, linking chain, and distributed in a slice",
+    "Key Visual Evidence": "White paint slices rise and fall, reveal red orange spots, pin nails/bolts, and markings around the surface.",
+    "Probable Cause": "Coating Ageing or construction defects that cause water vapor to enter and cause corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating for further maintenance to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Remove traces, repaint corrosion resistant paint and paint, and check the connections for tightness",
+    "Follow-Up Inspection Focus": "Expansion of corrosion zones and corrosion conditions of lead chains/bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

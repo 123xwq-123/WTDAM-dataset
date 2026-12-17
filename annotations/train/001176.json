@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade tip Local area written in the background as grasslands",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (leaf area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is very small, near the back edge of the side.",
+    "Key Visual Evidence": "The edge of the wall is marked by a dark spotted mark, which appears to have fallen off the coating.",
+    "Probable Cause": "The small impact of the alien caused, with limited evidence",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate disposal, focus on the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs are made to prevent water infiltration",
+    "Follow-Up Inspection Focus": "The trace points and the front edge of the leaf coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

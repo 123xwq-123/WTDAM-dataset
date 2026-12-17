@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface: parallel black stripes visible locally",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left side of the image, parallel stripes, range limits",
+    "Key Visual Evidence": "The two dark parallel stripes contrast with the surrounding light blue coating.",
+    "Probable Cause": "Installing friction or slightly odd impact",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning and examining the depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If only the coating is damaged, polish the paint",
+    "Follow-Up Inspection Focus": "The coating of the area: ageing and corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

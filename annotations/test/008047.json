@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle on the back or tower top flange area marked with a black orange floating stain on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle hood/tower connecting flange and surrounding body",
+    "Component System": "The structure connecting the nacelle to the tower"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange above the white disc surface and along the bottom of the flange, streaked",
+    "Key Visual Evidence": "Deep scarring or oil spills, flange edge coating aging discoloration",
+    "Probable Cause": "coating aging, corrosion of base material after damage, or failure of sealing, causing lubricating oil leakage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Near-Range Inspection to Confirm the Stained Limestone Compound and Source",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion requires overcoating, or if oil leakage requires a replacement seal",
+    "Follow-Up Inspection Focus": "Flange, connecting gaps, bolts, erosion, oil change"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

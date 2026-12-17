@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blade Locally lying on grass with vertical gravel/traces on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade (back edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the column along the component along the vertical axis, through the area visible to the image",
+    "Key Visual Evidence": "The white surface has a distinct horizontal/vertical line in the center, with slightly rough edges.",
+    "Probable Cause": "• A combination of fatigue and fractures or ageing of the mold",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up eye inspection or knock-on test to confirm depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are identified, the grinding of the needle is repaired",
+    "Follow-Up Inspection Focus": "The area of the junction and the two-sided expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

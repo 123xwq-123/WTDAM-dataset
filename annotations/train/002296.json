@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle exterior is white, rectangular repaired surface coating of the panel stripped",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle liner and repair panels",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Repaired panel surface, irregularly sliced distribution",
+    "Key Visual Evidence": "The white paint surface is large, exposing gray white underlying material, with uneven edges.",
+    "Probable Cause": "UV ageing, wind erosion or mechanical collision",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The paint is cleaned without immediate shutdown and repainted during the next maintenance.",
+    "Medium- and Long-Term Repair Recommendations": "Inspection of corrosion, corrosion prevention and re-spraying of foundations",
+    "Follow-Up Inspection Focus": "Damage to the expansion of the edges and the emergence of foam surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

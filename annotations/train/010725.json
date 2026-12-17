@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange connecting tower exterior wall",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and cylinder exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The flange connects to the tower below the exterior wall, block-shaped distribution",
+    "Key Visual Evidence": "The white paint surface is irregularly falling off, exposing the underlying material, the edges are uneven",
+    "Probable Cause": "Erosion or installation of sand gravel causes coating to age and fall out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the damaged areas during the next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating to increase the corrosion resistance",
+    "Follow-Up Inspection Focus": "Coating damaged areas and flange connecting bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

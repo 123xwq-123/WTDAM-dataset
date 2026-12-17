@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower exterior wall Locally printed, visible metallic cardboard fixed cable and large area of yellow orange stains",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-hand corner of the component to the area and middle junction",
+    "Key Visual Evidence": "White coating: stripped, exposed to yellow orange rusting patches, and black spores around metallic cardamom",
+    "Probable Cause": "Coating Ageing failure leads to corrosion of base materials, or electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean up surface stains, check depth of corrosion and cardiac tightness",
+    "Medium- and Long-Term Repair Recommendations": "Grinding and spraying of corrosion resistant coating, standardised cable laying",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone, sealing of the cable, fixed points"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

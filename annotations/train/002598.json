@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower local, visible flange connections and external cable slots/cases",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower and external cable housing/cases",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Side facing face of the mask, range limits",
+    "Key Visual Evidence": "The side of the cover is a horizontal gap, with a suspected faulty cover or coating falling off.",
+    "Probable Cause": "Problems with long-term windshield vibration or installation processes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Next inspection close-up inspection of seals and indoor water intake",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is not validated, re-seal or tighten the connection",
+    "Follow-Up Inspection Focus": "Coverage of the seals and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

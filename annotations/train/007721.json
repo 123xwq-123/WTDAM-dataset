@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind structure edge is marked locally with a tiny discolored spot",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The edge of wind power structure",
+    "Component System": "External body"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Near the edge of the structure, very small spots",
+    "Key Visual Evidence": "Irregular dark spots on the edges, suspected of missing surface material",
+    "Probable Cause": "Unable to assess; It may be slightly wrinkled or coated.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to confirm the nature of the spots",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is confirmed to be damaged, local cleaning and repainting is allowed",
+    "Follow-Up Inspection Focus": "The integrity of the edge area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

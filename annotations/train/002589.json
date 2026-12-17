@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade and rotor components rolling over the grass, separating the entire flow cover",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade (root and middle)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root connections and whole blade",
+    "Key Visual Evidence": "The blade separates from the tower/nacelle, the root flange exposes, and the whole falls to the ground.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, prevention of secondary disasters, accident investigation",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade, inspect tower and foundation damage, analyze the cause of rupture",
+    "Follow-Up Inspection Focus": "The blade root flange, tower, top flange, base ring"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

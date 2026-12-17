@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade tip black dot abnormalities on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade tip surface, isolated pointed, smaller range",
+    "Key Visual Evidence": "Black irregular spots, suspected of impact or lightning-burning corrosion",
+    "Probable Cause": "The result of bird strikes, frostbite or thunderstorms",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The next regular inspection will be a close inspection of the site to confirm the nature of the damage.",
+    "Medium- and Long-Term Repair Recommendations": "If there is a shallow surface damage, locally repair corrosion protection; if there is a lightning strike, check the lightning protection system",
+    "Follow-Up Inspection Focus": "blade tip No expansion or separation of the damaged area and surrounding area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

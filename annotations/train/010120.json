@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower is marked locally with black dot on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower left-hand local area, dotted and short vertical distribution",
+    "Key Visual Evidence": "White coating on the surface of the surface, several tiny black spots, suspected of falling off the coating",
+    "Probable Cause": "Environmental erosion or slight mechanical friction",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time, clean and determine if the coating is damaged.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local corrosion repair",
+    "Follow-Up Inspection Focus": "The tower surface coating condition, especially in the area of the clay"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

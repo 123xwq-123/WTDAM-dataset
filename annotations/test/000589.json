@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root is specific to the region connecting the hub, with significant structural abnormalities and gaps.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root connecting area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root flange connecting interface and hub cover",
+    "Key Visual Evidence": "The connection is a huge black separation gap, with a white hull broken and the structure clearly wrong.",
+    "Probable Cause": "Extreme wind loads or fatigue that cause the connection interface to fail",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate emergency stop and lock-in of the wheels and the location of the search",
+    "Medium- and Long-Term Repair Recommendations": "For undamaged testing, it is highly likely that a blade or major structural repair will be needed.",
+    "Follow-Up Inspection Focus": "blade root bolts and the state of the hub flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

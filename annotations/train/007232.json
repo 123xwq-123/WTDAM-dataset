@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower surface localization, visible with a few tiny black dot or short-line marks, background green blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The white area to the right of the center of the image, extremely small and scattered",
+    "Key Visual Evidence": "There are many tiny black spots and short-line marks that cannot distinguish between stains, bumps or tiny cracks.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The trail is not treated immediately and will be confirmed at the next regular inspection.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, it can be repainted locally during regular maintenance.",
+    "Follow-Up Inspection Focus": "Coating condition in and around this area."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

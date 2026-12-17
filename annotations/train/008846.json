@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White flat structure localized, surface with pale patches, black patterns and erosion on the right side",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles outside the panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The intersection of the central plaque and the right edge of the surface",
+    "Key Visual Evidence": "Red orange markings on the right edge, light blue/gray coating in the middle",
+    "Probable Cause": "The water vapor intrusion caused erosion, middle coating aging or repair marks",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning the erosion area, removing the coating, checking the central plaque properties",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the seal of the outer covering to prevent water vapour from entering",
+    "Follow-Up Inspection Focus": "Progress in edge corrosion and coating changes in patches"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower surface is covered with black repair marks and yellow ribbon.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower has a vertical striped surface covering the belt area",
+    "Key Visual Evidence": "Black fillers are perpendicular to the gap, yellow ribbon edges rise, and the bottom is not flat.",
+    "Probable Cause": "tower temporary repair after stress cracks or manufacturing defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean the ribbon and conduct close-up damage-free testing to assess the depth of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "Standardised repair and restoration of corrosion resistant coating based on test results",
+    "Follow-Up Inspection Focus": "Repair area and surrounding coating whether the layer is detached or cracks are expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

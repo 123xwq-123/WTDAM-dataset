@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The back of the nacelle is unusually open with red patches on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back cover and top area of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Nacelles tail caps, chain sections and top coating",
+    "Key Visual Evidence": "The lid is tilted downward without closing, and the surface appears to have been painted red.",
+    "Probable Cause": "Failure of the chain or lock lock to open the lid",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, check the cover connections and temporary fixing",
+    "Medium- and Long-Term Repair Recommendations": "Replace the failed chain or lock, and replace the corrosion-resistant paint",
+    "Follow-Up Inspection Focus": "The coverage of the board is complete with the lock and lock."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

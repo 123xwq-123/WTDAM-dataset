@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange connecting area, visible coating damage and local corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and outer wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The flange connects the edges, upper right corner and lower cylinder locations",
+    "Key Visual Evidence": "The upper right corner of the edge shows paint falling off, yellow orange rust, white coating cracking",
+    "Probable Cause": "Long-term outdoor exposure to coating causes ageing failure and erosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Protecting against erosion and restoration of coating",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of the weather resistance of the coating system, local re-coating when necessary",
+    "Follow-Up Inspection Focus": "Concerns about whether the damage area of the coating is expanding and erosion is deepening"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

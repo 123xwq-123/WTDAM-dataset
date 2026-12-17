@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade with a spike breaking, background for the farm",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (leaf tip)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is the most extreme point of the blade, the gap is clearly recognizable.",
+    "Key Visual Evidence": "The blade tip separates from the subject, the gap is obvious, the upper and lower two parts are wrong.",
+    "Probable Cause": "The first is that the patient is unable to judge, may be overwhelmed, tired or overloaded.",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, blockade the tower below to prevent debris from falling on injured people",
+    "Medium- and Long-Term Repair Recommendations": "Replace the entire blade or perform structural repair of the blade tip, investigating the cause of the rupture",
+    "Follow-Up Inspection Focus": "The breaking surface, the remaining blade subject, the hub, the connecting bolts and the other blade tips of the wind farm"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

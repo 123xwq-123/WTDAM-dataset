@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade surface A row of flow generators, two rectangular gaps exposed at the bottom",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade is a pneumatic attachment (or a flow generator)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge Central to the flow generator array, missing two independent points",
+    "Key Visual Evidence": "The two rectangular spaces, with no normal triangles protruding, reveal a dark base",
+    "Probable Cause": "Aging or impacts of adhesives that cause the attachment to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection of the area and surrounding areas",
+    "Medium- and Long-Term Repair Recommendations": "Re-attachment of the decompressed hydrogen flow generator to check the quality of the adhesive",
+    "Follow-Up Inspection Focus": "Adhesive state and margin expansion of other flow generators"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

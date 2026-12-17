@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine white cylinder local surface, background grassland, low resolution",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower or blade local surface",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No damage is visible.",
+    "Key Visual Evidence": "Seen area surface smooth continuous, without cracks, corrosion or coating",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements are required to maintain normal inspections",
+    "Medium- and Long-Term Repair Recommendations": "It is recommended to clean the surface regularly and to pay attention to the coating condition",
+    "Follow-Up Inspection Focus": "The component is adjacent to the area and edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

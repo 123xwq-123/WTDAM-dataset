@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray-white structure has a local edge, a gray sky in the background, and a pale yellowish-orange patch on the surface.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown structural elements",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area on the left side of the surface",
+    "Key Visual Evidence": "The gray-white surface is pale yellowish-orange, and the coating is suspected to be ineffective.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resolution image replication is recommended without immediate disposal",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, the next time the inspection is scheduled, repair it.",
+    "Follow-Up Inspection Focus": "The surface of the specific component to which the region of obscurity corresponds"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

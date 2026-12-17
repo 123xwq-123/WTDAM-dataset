@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-electric blade Locally characterized, surface arcuate fine lines, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is a left-central arcade region, across a partial view",
+    "Key Visual Evidence": "Continuous fine-arcuate lines on a white smooth surface, visual incoherence",
+    "Probable Cause": "Fatigue stress, manufacturing defects or external impact",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent drones or personnel are recommended to check closely to confirm the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are found, grinding, cleaning and resin filling are repaired",
+    "Follow-Up Inspection Focus": "Arcuate traces and their two-sided extension areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

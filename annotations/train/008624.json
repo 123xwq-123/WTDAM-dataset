@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local edges marked with yellow green attachments on gray surfaces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's upper edge or flange is attached.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The border crossings, striped boundary distribution",
+    "Key Visual Evidence": "Yellow-green patches are attached to the surface, with clear boundaries with the surrounding gray coating",
+    "Probable Cause": "Long-term humidity causes coating aging or biological attachment",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection, close-up inspection confirms the attached material",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local cleaning and repainting is done.",
+    "Follow-Up Inspection Focus": "Completeness of the area coating and whether there is erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

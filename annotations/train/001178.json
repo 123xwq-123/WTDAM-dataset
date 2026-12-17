@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windblade on the grassland Locally, green square markings and rectangular slots on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade Location",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Green marking rules for surface, no cracks, coating, signs of damage or corrosion",
+    "Probable Cause": "The markings suspected of detection or measurement are indicated by the manual markings, non-damages",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Green labelling recommended for use without disposal",
+    "Medium- and Long-Term Repair Recommendations": "Implemented under the regular maintenance plan",
+    "Follow-Up Inspection Focus": "Concerns about whether there are any fine cracks in the marking area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

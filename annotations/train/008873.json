@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local white wind turbine components with vertical direct welding and surface fine linear traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left-handed, thin, long-barred distribution, small range",
+    "Key Visual Evidence": "A few fine yellow orange scratches on the white surface on the left, suspected coating damaged",
+    "Probable Cause": "External friction or maintenance of friction caused",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and confirm the depth of the scars during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "Local polishing and corrosion resistance to damage to base materials",
+    "Follow-Up Inspection Focus": "Scratch area and sealant properties"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

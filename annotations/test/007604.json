@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey and white blurred curves, only visible with faint slopes",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "No visible damage, only gray-white areas and blurred lines",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-acquire high-resolution close-up images",
+    "Medium- and Long-Term Repair Recommendations": "Optimize the parameters of the image or adjust the distance taken",
+    "Follow-Up Inspection Focus": "The obscurity area needs to be reviewed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

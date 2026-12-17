@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top and weather sensor locations, white surface with red orange patches",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top shutter and weather sensor support",
+    "Component System": "Nacelle structure; Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Plate-shaped local area near the left edge and sensor base",
+    "Key Visual Evidence": "The white surface is characterized by irregular red orange matter, contrasting with the fine coating",
+    "Probable Cause": "Coating Ageing decay leads to erosion of the base material or external contaminants accumulation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and confirm the properties of the red orange material during the next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, local de-icing and sealing is performed",
+    "Follow-Up Inspection Focus": "The top layer of the nacelle is complete and the sensor is connected to the top layer of the nacelle."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

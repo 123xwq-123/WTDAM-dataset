@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower top flange edge locally characterized, visible coating missing and black crater",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower tops the flange edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange edge local area, range limits",
+    "Key Visual Evidence": "White coating on the edge of the gray area exposed, with the center visible as a black crater",
+    "Probable Cause": "Mechanical collisions during transport or installation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time the test is done, remove the coating to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating and find the vacuum drums together and process the coating.",
+    "Follow-Up Inspection Focus": "Expansion of erosion at the damaged site and surrounding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

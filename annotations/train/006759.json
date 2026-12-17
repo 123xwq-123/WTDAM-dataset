@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green vegetation background and white structure at the bottom, blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower or blade (local)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The bottom white surface area",
+    "Key Visual Evidence": "The white surface is darkly blurred and cannot distinguish between stains or damage due to poor resolution.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution",
+    "Medium- and Long-Term Repair Recommendations": "The report also highlights the need for re-evaluation of the validity of images and the need for repair.",
+    "Follow-Up Inspection Focus": "Focus on the black spot area of the white surface to improve the quality of the images"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

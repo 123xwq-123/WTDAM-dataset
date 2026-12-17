@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The surface of the wind-electric structure has a vertical black linear trace",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Basic concrete structure",
+    "Component System": "Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertically across the visual area of the image",
+    "Key Visual Evidence": "The black linear traces are clear, the edges irregular",
+    "Probable Cause": "Concrete contraction or temperature stress",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up inspection, confirmation of cracks or seizures",
+    "Medium- and Long-Term Repair Recommendations": "If the active cracks need to be closed, the welding does not need to be processed",
+    "Follow-Up Inspection Focus": "The linear traces and their extension areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

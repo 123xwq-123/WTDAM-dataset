@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long-barred objects lying at the intersection of the grassland and the dirt road, ripping layers at the edges",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade remains (back edge or tip)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible component is located in grassland with a severely damaged edge",
+    "Key Visual Evidence": "The white long striped object has fibrous ripped edges, metal connectors exposed, and the components have completely detached.",
+    "Probable Cause": "blade trailing edge failure of adhesion or extreme loading causing rupture",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop-and-lock, arrange for trailer and professional evaluation",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade, analyze the cause of rupture and scan for the same model",
+    "Follow-Up Inspection Focus": "Blade trailing edge, attaching bolts to the rod and connecting bolts to the base"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

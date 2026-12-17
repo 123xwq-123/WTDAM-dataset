@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange connections locally inscribed, visible black bolts and surface corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange connecting bolts and flange discs",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper flange edges and bolts Roots, local banding distribution",
+    "Key Visual Evidence": "Yellow orange corrosion scars, bottom flange, edge paint scratched",
+    "Probable Cause": "coating aging or failure of sealing causes moisture to invade the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up corrosion areas, inspect coating, depth of corrosion of the bottom of the damaged material",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistant treatment, re-brush protective paint, evaluate the strength of bolts",
+    "Follow-Up Inspection Focus": "Flange, connecting surface seals, bolts, root corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

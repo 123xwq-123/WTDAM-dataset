@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's top flange connects the site to local features and projections of the grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange ring connections and edge banding distribution",
+    "Key Visual Evidence": "The coating is continuously brownish-red, exposing metallic base material.",
+    "Probable Cause": "Coating aging causes water vapor to enter and lead to electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and replace corrosion-resistant coating when regularly maintained",
+    "Medium- and Long-Term Repair Recommendations": "Check the flange, seal and re-seal to prevent water vapour from entering",
+    "Follow-Up Inspection Focus": "Extended and connected bolts state of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

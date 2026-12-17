@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge Localized, rectangular dark-colored areas on the left, and a smooth array of right-handed curved structures",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge (with a flow generator/noise reducing hose)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The rectangular area on the left side of the image, about 1/4 of the local area",
+    "Key Visual Evidence": "The region is dark in color, the surface is rough, and the boundaries are clear with the surrounding white coating",
+    "Probable Cause": "Coating ageing or local external force impact causing the coating layer to peel",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection, close inspection of the area to confirm coating status",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, the surface must be cleaned and the protective coating coated again.",
+    "Follow-Up Inspection Focus": "Rectangular area coating changes and connectivity to the root of the spine"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

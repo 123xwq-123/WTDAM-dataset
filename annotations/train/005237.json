@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade root area, surface perpendicular to black burning marks, tower and maintenance staff next door",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root outer surface, longitudinal striped distribution, wider range",
+    "Key Visual Evidence": "Black carbonation traces are streaked with branches, the surrounding coating is flaky, the base material is exposed.",
+    "Probable Cause": "Lightning caused high-temperature burning",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, ultrasound, thermal imaging and other harmless detection depth assessment",
+    "Medium- and Long-Term Repair Recommendations": "Check the lightning protection system depending on the structure reinforcement or replacement of the detection results",
+    "Follow-Up Inspection Focus": "Other areas around the damaged area, lightning-induced downlink, blade, and other areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

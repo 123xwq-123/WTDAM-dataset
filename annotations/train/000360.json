@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tail of the nacelle platform and the tower are connected, the metal platform edges are broken downwards",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle tail repair platform/cover panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom edge of the nacelle and the connecting point to the nacelle",
+    "Key Visual Evidence": "The metal plate separates from the subject, the gap is clear, the plate is vertical curved downwards",
+    "Probable Cause": "Long-term fatigue loads or extreme wind loads that cause connection disruptions",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, lock down below, arrange for upward inspection",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged platform structures, strengthening connections and strengthening the core fatigue",
+    "Follow-Up Inspection Focus": "nacelle tail connectors, welds and attachments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

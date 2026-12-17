@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade surface Local characteristics, background green grassland, surface with dark linear traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade surface is centered, and runs along the visible area in the direction of the angular curve",
+    "Key Visual Evidence": "The gray-white surface has a fine, continuous, dark linear trace, contrasting sharply with the surrounding coating.",
+    "Probable Cause": "Fractures or blunted lines caused by fatigue loads",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent close-up photos to confirm the depth and nature of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "If the structure cracks, the spark plug is repaired; if the cracks are only the garment cracks, the surface is sealed.",
+    "Follow-Up Inspection Focus": "Linear trace extension changes in endpoints and surrounding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle is located on the outside of the wind turbine, and the inside is exposed to red orange material.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle outer edge of the right rear side of the neck, through the body, range about 20 cm x 15 cm",
+    "Key Visual Evidence": "The outer edge of the wall is irregularly torn, material is clearly cracked, and the inner red orange material is exposed.",
+    "Probable Cause": "Extreme wind or extreme impact causing structural failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Emergency stop immediately, ground alert zones set up to avoid high-level casualties",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged nacelle cover parts to fully check whether the internal equipment is running out of water or damaged",
+    "Follow-Up Inspection Focus": "nacelle housing connecting bolts, internal generators and the appearance of the gearbox"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

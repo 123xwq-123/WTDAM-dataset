@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two operators are working on high-altitude rope operations at the wind turbine hub and blade root area.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and blade root connectivity",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface of the component is smooth, without cracks, corrosion, deformation or coating.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Ensure high-level operational safety and complete current maintenance tasks",
+    "Medium- and Long-Term Repair Recommendations": "Regular appearance checks and bolts force torque tests as scheduled",
+    "Follow-Up Inspection Focus": "Blade root bolts, hub surface coating, changing bearing seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

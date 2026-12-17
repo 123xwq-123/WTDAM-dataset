@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top white of the nacelle is covered with red orange patches on the surface, and the top left corner is covered with a shade.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle diffuse spots on the surface of the top of the outer membrane",
+    "Key Visual Evidence": "The white paint is irregular red orange in the area, the edges are clear and eroded.",
+    "Probable Cause": "UV rays, winds, and coating ageing, and the base material is rusting",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, clean up repaints when next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Evaluate the overall coating, re-spraying local corrosion resistance when necessary",
+    "Follow-Up Inspection Focus": "Expanded corrosion and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

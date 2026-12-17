@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine tower or nacelle external turbine local connections, visible solids and white irregular striped traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel or nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom of the column is a long line distribution along the column direction",
+    "Key Visual Evidence": "The bands below the seam are clearly white and rough, contrasting with the surrounding smooth paint surface.",
+    "Probable Cause": "Sealing, ageing, coating, stress cracking or repair marks",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the area's sealing/coating status during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the damage is confirmed, it is cleaned and re-processed for preservation or sealing",
+    "Follow-Up Inspection Focus": "The sealing condition of the weld and the extent of corrosion around it"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

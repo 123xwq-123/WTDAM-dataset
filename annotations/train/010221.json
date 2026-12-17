@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The interior of the building is in a dark colour, with a gray-white background and a blurry detail.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural edges",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area of the component edge",
+    "Key Visual Evidence": "The edges are not continuous, the surface is spotted, the coating is protruding in a spiral shape, and the stripes are visible.",
+    "Probable Cause": "Long-term storm erosion or strikes caused the coating to age and peel",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to get a clearer image or close-up check to confirm the coating status.",
+    "Medium- and Long-Term Repair Recommendations": "Surface cleaning and coating repairs at the next inspection",
+    "Follow-Up Inspection Focus": "The extension of the edge and its symmetrical position"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind power components local surface, background grassland, with fine black traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Central area of the image, isolated point-like or short-linear, with very small range",
+    "Key Visual Evidence": "White coating: black fine, short-line markings on the surface, clear edges, and scratches.",
+    "Probable Cause": "Small strikes or mechanical friction",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate processing, location recording and next round-trip inspection",
+    "Medium- and Long-Term Repair Recommendations": "Check for grey and repaint if necessary",
+    "Follow-Up Inspection Focus": "The area around the damage site is covered with a layer of coating."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

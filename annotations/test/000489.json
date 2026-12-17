@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle, wind turbine top, wind turbine cover is unusually open",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle air vent",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle area under the top vent",
+    "Key Visual Evidence": "The roof is rolled up and apart from the subject, the edges are deformed, the connecting cable is exposed",
+    "Probable Cause": "Strong wind loads cause lock locks or chain failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop inspection, temporary reinforcement or dismantling of the cover to prevent falling",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged lids and connectors, optimize locking facilities",
+    "Follow-Up Inspection Focus": "All the roof panels, ventilation doors and connectors on top of the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connecting ring-shaped coating missing, exposed yellow orange base material",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower flange, ring distribution of the connecting points",
+    "Key Visual Evidence": "White corrosion resistant coating disrupts the flange, exposing a large area of yellowish-orange base, with clear boundaries",
+    "Probable Cause": "Coating aging or transportation installation machinery wear",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Install an inspection of the tower to confirm the material and extent of erosion in the exposed area",
+    "Medium- and Long-Term Repair Recommendations": "Clean surfaces, remove rubber and add corrosion coating, restore protection integrity",
+    "Follow-Up Inspection Focus": "The ring connects the area and the surrounding coating edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

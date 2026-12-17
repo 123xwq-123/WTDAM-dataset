@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Road and vegetation background, lower right corner, location of grey blue components",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected Blade or Tower Location",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Severe occlusion; Missing critical region",
+    "Damage Location and Extent": "Location of the lower right corner component, details not visible",
+    "Key Visual Evidence": "The image resolution is extremely low and no fault characteristics can be identified.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shot images with clarity and focus on the components",
+    "Medium- and Long-Term Repair Recommendations": "Re-evaluation based on effective images",
+    "Follow-Up Inspection Focus": "Total surface and edge connections of components"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

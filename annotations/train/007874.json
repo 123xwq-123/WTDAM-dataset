@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Image showing the local surface of the wind turbine tower, visible linear traces and yellow stains",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution, up to the center, right-up to the center",
+    "Key Visual Evidence": "The white body is visible with a fine, long, dark gap, which is distinctly contrasting with the gray body.",
+    "Probable Cause": "Concrete contraction or stress concentration",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close-up detection of trace characteristics, width measurement",
+    "Medium- and Long-Term Repair Recommendations": "If a crack is identified, oxygen irrigation or surface closure is performed",
+    "Follow-Up Inspection Focus": "Linear trace stretching, changes in width and erosion of surrounding sediment"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover locally, marked with the word NordTANK, with edges coated, stripped and eroded",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top edge and ORDTANK mark above, dotted distribution",
+    "Key Visual Evidence": "White paint slices fall off, red orange marks appear, black gaps are visible at the edges.",
+    "Probable Cause": "Long-term outdoor exposure to coating aging, marginal water accumulation accelerating corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface defrosting and local repainting for the next maintenance window period",
+    "Medium- and Long-Term Repair Recommendations": "Inspected sealing and complete corrosion resistant coating when necessary",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and waterproofing of the sealant"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

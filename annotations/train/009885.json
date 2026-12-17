@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower at the top of the nacelle connecting flange, black bolts, blinds and yellow orange markings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower tower tops, connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange connecting upper area of the face, distributed in local bands",
+    "Key Visual Evidence": "The white paint surface has distinct yellow orange water-filled traces, starting near the flange gaps or bolts",
+    "Probable Cause": "Failure to seal or damage the coating of the connection, causing water to enter and causing corrosion of the steel",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the depth and extent of erosion during the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Clean up corrosion zones, re-proof coatings, check for replacement defective seals",
+    "Follow-Up Inspection Focus": "tower top flange connecting surface, bolts, tightening and erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

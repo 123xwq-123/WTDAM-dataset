@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-electric structure is white with a gray arc pattern, local characteristics of the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall or blade surface",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Arcuate band distribution at the bottom right of the image",
+    "Key Visual Evidence": "The white surface has a clear gray arc band with a distinct color difference with the surrounding coating",
+    "Probable Cause": "External rubbing or installation of transport wear",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The damage was confirmed on the spot, and the coating was cleaned and repainted.",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check for erosion in the area and incorporate preservation",
+    "Follow-Up Inspection Focus": "The trace area and surrounding coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower Local two round holes and fine white markings on the right side",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right edge of image, linear small range",
+    "Key Visual Evidence": "White fine linear markings, rounded edges of the hole neatly unclogged",
+    "Probable Cause": "Light friction or impact of foreign objects in transport installations",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection to confirm trace status nearby",
+    "Medium- and Long-Term Repair Recommendations": "If only for the damage to the coating, regular maintenance of the local paint is a preventative measure",
+    "Follow-Up Inspection Focus": "The trace area and the round hole edge coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

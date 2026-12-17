@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curves on the edge of the tower, black sealing bars, vertical hanging traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower door frame edge or curtain edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White coating on the inside of the marginal sealing strip, distributed vertically",
+    "Key Visual Evidence": "Two vertical, light-coloured hanging marks on the white surface, suspected of water or paint scars",
+    "Probable Cause": "Construction residues or rain washing away dirt",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface to confirm trace properties, check the sealing status",
+    "Medium- and Long-Term Repair Recommendations": "If the coating defects affect the preservation, the next maintenance local repair",
+    "Follow-Up Inspection Focus": "Edge sealing coating adhesion and sealing properties"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

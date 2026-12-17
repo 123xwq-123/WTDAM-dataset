@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images show mostly blurred green vegetation with gray-white edges at the top, and no clear wind power components.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Missing critical region",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "The image lacks visual characteristics of wind power structures and cannot detect damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clear wind-powered surface images need to be rethought",
+    "Medium- and Long-Term Repair Recommendations": "Optimize the angle and focal length of the survey to ensure that key components are covered",
+    "Follow-Up Inspection Focus": "Confirm the target, retrieve clear images of the tower, blade, and other parts of the scene."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

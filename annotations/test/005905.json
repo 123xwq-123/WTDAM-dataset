@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind farm is located on the local edge of the structure, with a row of neat connections, background grassland.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The structure of the edge connections (blade trailing edge or tower attachment)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The connecting points are continuously uniform, coating without breakage, cracking or erosion",
+    "Probable Cause": "Normal structure or process performance",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The project is being implemented in accordance with the regular inspection plan without any disposal.",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of the area without repairs",
+    "Follow-Up Inspection Focus": "Connecting coatings and coatings integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

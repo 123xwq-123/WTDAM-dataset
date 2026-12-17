@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind power component surface dark banded rough area characterized",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and skin",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local components, horizontal strip distribution, covering the lower half of the image",
+    "Key Visual Evidence": "The white smooth surface is in stark contrast to the dark rough area, with uneven textures.",
+    "Probable Cause": "Long-term wind erosion or extreme impact causes the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install close inspection, confirm depth and do temporary waterproofing",
+    "Medium- and Long-Term Repair Recommendations": "Re-coating after grinding and cleaning, repair of composite materials if structural layer is involved",
+    "Follow-Up Inspection Focus": "Expansion of the damaged edge area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

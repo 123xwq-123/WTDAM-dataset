@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind power structure is located at the corner of the intersection, the light is dark and the surface is dark.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural intersections/corners",
+    "Component System": "Tower structure or Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right side of the dark zone",
+    "Key Visual Evidence": "Irregular dark spotted traces of surface, suspected coating, malfunction or stain",
+    "Probable Cause": "Environmental moisture causes coating aging or decaying ash",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the area on site, confirm the stain character",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, locally polish the paint",
+    "Follow-Up Inspection Focus": "The coating is complete and sealed."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

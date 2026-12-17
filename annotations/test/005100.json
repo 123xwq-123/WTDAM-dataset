@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structure surface with a vertical white seal/fill trail and metallic connecting rod",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the image along angular lines",
+    "Key Visual Evidence": "The white filling material surface is flat, with fine scratches or bubbles",
+    "Probable Cause": "Sealing ageing or rough construction processes cause surface flatness",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended that the seals be checked for cracks or falling off during the next routine inspection.",
+    "Medium- and Long-Term Repair Recommendations": "If the seal fails, clean the surface and re-coat the weatherproof seal material.",
+    "Follow-Up Inspection Focus": "The condition of the sealing area and the edges and the combination of the base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

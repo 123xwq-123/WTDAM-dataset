@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle is a hole in the outer lid of the board, exposing the inner cable bundle",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles outside cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle external panel intersection, local linear area",
+    "Key Visual Evidence": "The white metallic panel edges rise sharply, creating a larger gap with the lower structure, and the inner black cable band is worn out.",
+    "Probable Cause": "Long-term vibration causes the fasteners to loosen or the installation of the coupling gaps to be too large",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate inspection of the exposure cable insulation and temporary waterproof packaging",
+    "Medium- and Long-Term Repair Recommendations": "Correction of the position of the board, tight connectors, cable support fittings",
+    "Follow-Up Inspection Focus": "Sealing gaps and ageing of cables"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

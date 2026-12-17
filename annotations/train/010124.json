@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The location of the dark round object is blurred, the background is gray",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Rounded components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Unable to identify",
+    "Key Visual Evidence": "The resolution is extremely low, there are no textural details, and damage cannot be judged.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is the high-resolution, multi-angle image, which is then evaluated.",
+    "Medium- and Long-Term Repair Recommendations": "Optimizing the equipment and processes for the inspection of images",
+    "Follow-Up Inspection Focus": "Surface and edge details of the circular component"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

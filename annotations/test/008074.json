@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The local gray surface of the wind power structure has dark linear traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central image, linearly slanted across the part of the view",
+    "Key Visual Evidence": "The deep, fine lines contrast sharply with the surrounding gray-white surface, and the continuity of the edges is unbroken.",
+    "Probable Cause": "Fatigue load causes surface linen cracks or structural layer microreplies",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deployment of traces in close proximity or drones to determine the nature and depth of the trail",
+    "Medium- and Long-Term Repair Recommendations": "The fact that cracks are grinding, filling and coating is needed to repair them.",
+    "Follow-Up Inspection Focus": "Whether the linear trace extends to the direction and endpoint"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

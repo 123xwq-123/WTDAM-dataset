@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine white component local curves, background grassland, surface with a few tiny black dots and black stripes at the bottom",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom of the image is scattered, with a vertical stripe at the bottom",
+    "Key Visual Evidence": "White surface with several small black spots and black stripes at the bottom edge, no exposures of base material",
+    "Probable Cause": "Environmental contamination or light coating, close to confirmation",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces to distinguish between stains and damage, and to check the black-brick material properties",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, repaint it locally the next time it is maintained.",
+    "Follow-Up Inspection Focus": "The region's coating integrity and blackprint changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

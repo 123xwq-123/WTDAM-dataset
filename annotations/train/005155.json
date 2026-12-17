@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower exterior wall Local characteristics of the area of the badge, red markings, fasteners and horizontal sealing of the seal",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "White coating smooth, tight head corrosion-free, sealing continuously unbroken",
+    "Probable Cause": "No damage, no guess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The new rules will be implemented in the future.",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of the ageing of sealed urine and monitoring of the status",
+    "Follow-Up Inspection Focus": "The overall quality of the coating and the appearance of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "No",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

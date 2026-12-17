@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower upper, nacelle back maintenance platform and blade root local specification",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle maintenance platform and the top of the tower",
+    "Component System": "Nacelle structure; Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The back of the nacelle metal maintenance platform, the bottom of the support and the connecting area",
+    "Key Visual Evidence": "Metal support and red orange markings on the edges below the platform",
+    "Probable Cause": "Long-term outdoor wet environment protective coating fails",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to remove anti-corruption paints",
+    "Medium- and Long-Term Repair Recommendations": "Inspection of the entire corrosion layer of the platform, severely corrosive parts replacement",
+    "Follow-Up Inspection Focus": "Platform support corrosion expansion and tower coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

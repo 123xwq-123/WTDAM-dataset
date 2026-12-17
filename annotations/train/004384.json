@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade Locally characterized, with vertical gray stripes on the surface, background grass roads",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface, moulded",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right side of the image, along the vertical strip",
+    "Key Visual Evidence": "The white substrate surface is irregular with a gray band, with a distinctly different coloration with the surrounding coating",
+    "Probable Cause": "Rain erosion causes the coating to age, fall off, or surface dirt",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next round of inspection is recommended to check close-up to determine if the coating is falling off.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface cleaning and repainting is performed.",
+    "Follow-Up Inspection Focus": "The region of the edge and surrounding coating of the stripes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

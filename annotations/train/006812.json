@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade surface Array of fluid generators, missing two components",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The current generator",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Two consecutive places in the middle of the flow generator array",
+    "Key Visual Evidence": "White triangular wing slits missing, exposing the dark rectangular mounting surface",
+    "Probable Cause": "The adhesive aging or slight impact causes the adhesive to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, and add adhesive when regular maintenance is done",
+    "Medium- and Long-Term Repair Recommendations": "Check the adhesive strength of the batch and evaluate process improvements",
+    "Follow-Up Inspection Focus": "Fixed position of adjacent and parallel flow generators"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

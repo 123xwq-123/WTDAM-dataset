@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind farm ground-based facilities, including white enclosures, gray metal enclosures and building foundations",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Ground electricity/control box and shield structure",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the grey box on the right, the white box on the left, the whole",
+    "Key Visual Evidence": "The top of the box is orange, the white box is clearly curved and not vertical",
+    "Probable Cause": "Long-term outdoor exposure to ground sediment or extraneous impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning weeds, checking white box fixtures and electrical safety",
+    "Medium- and Long-Term Repair Recommendations": "Other than corrosion-proofing, reinforcing or reinforcing slope boxes",
+    "Follow-Up Inspection Focus": "The bottom of the box is fixed bolts, the top is eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

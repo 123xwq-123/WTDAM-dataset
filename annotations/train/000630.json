@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade Leaf tips, background green, surface black spots",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area, dotted distribution of the front edge of the leaf",
+    "Key Visual Evidence": "White surface with irregular black spots, no craters or base material exposed",
+    "Probable Cause": "Local displacement caused by impacts or coating of foreign objects",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage and photos, including regular inspection and review",
+    "Medium- and Long-Term Repair Recommendations": "If damage is confirmed to have widened or exposed the base material, surface cleaning and repair shall be carried out",
+    "Follow-Up Inspection Focus": "The front edge and coating of the leaf tips are further stripped"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

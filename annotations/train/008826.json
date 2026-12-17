@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component local surface, two tiny black spots on top",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The upper edge area of the image, dotted distribution",
+    "Key Visual Evidence": "The two tiny black spots contrasted sharply with the white coating.",
+    "Probable Cause": "Small strikes or coating aging out",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the patient is not being treated immediately, and that the next regular inspection will be a matter of concern.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repair during regular maintenance",
+    "Follow-Up Inspection Focus": "Coating situation and expansion trends around the region"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

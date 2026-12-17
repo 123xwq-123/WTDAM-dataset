@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A wind turbine is tilted over the grass, nacelle, hub and blade visible near the ground",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and nacelle components",
+    "Component System": "The name of the game is \"Blade Structure\"."
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The upper structure of the whole machine, including the blade, nacelle and tower connections",
+    "Key Visual Evidence": "Wind turbine not running straight, lying horizontally on the ground, blade extended and close to the ground, support structure failing",
+    "Probable Cause": "Extreme wind, structural fatigue or installation accident caused collapse",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site lockdown, tower break and ground condition",
+    "Medium- and Long-Term Repair Recommendations": "Accident retrospective, assessment of the feasibility of complete dismantling or rebuilding",
+    "Follow-Up Inspection Focus": "The tower base, blade root, connecting point, base bolt"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

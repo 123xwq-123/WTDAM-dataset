@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top flange and repair cover board locally inscribed, coating fallen off and eroded",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and cylinder",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center area of the left side of the cap and the upper and lower flange connecting edges",
+    "Key Visual Evidence": "White coating of the capboard, large area of stripping exposed, flange bolts and welds with traces of the traces hanging",
+    "Probable Cause": "Long-term exposure to outdoor exposures causes coating to age, and water vapor entering the gaps causes erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage, remove the paint from the next window maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Flange inspection, sealing, re-marking or local corrosion control if necessary",
+    "Follow-Up Inspection Focus": "coating damage expansion and flange gap corrosion depth"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

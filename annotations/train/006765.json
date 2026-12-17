@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two metallic structures in the grassland background, with boxed equipment mounted on the right side and dark colour on the left side",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal-framed tower racks and mounting equipment",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area mounted on the top of the tower rack on the right",
+    "Key Visual Evidence": "Box-like device (suspected transformer) pose severely sloping and not maintaining level",
+    "Probable Cause": "Fixed bolts of equipment Loose or deformed tower structure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate field inspection, verification of the inclination of the equipment and vertical tower",
+    "Medium- and Long-Term Repair Recommendations": "Correction of towers or re-attachment of equipment to check for foundation sinking",
+    "Follow-Up Inspection Focus": "The tower connects the nodes, the base roots, the equipment is fixed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

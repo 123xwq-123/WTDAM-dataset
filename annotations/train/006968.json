@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green vegetation covers the area, with a few white structures visible at the bottom edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the \"bottom line\" of the system is not clearly identified.",
+    "Component System": "Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Severe occlusion; Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface state cannot be judged by the margin of the white structure alone",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is to re-shot a clear image containing a complete structural subject.",
+    "Medium- and Long-Term Repair Recommendations": "None",
+    "Follow-Up Inspection Focus": "Get a valid image of the tower, base ring or blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

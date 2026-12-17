@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The turbine tower has completely collapsed, broken blade pieces are scattered, and nearby utility poles are damaged.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine assembly (tower, blades, and nacelle).",
+    "Component System": "Tower structure; Blade structure; Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower base connection, the entire blade length, the nacelle, and the surrounding ground.",
+    "Key Visual Evidence": "The tower has detached from its foundation and lies on the ground. Fragments of the shattered blades are scattered, and a utility pole has snapped on impact.",
+    "Probable Cause": "Unable to assess. Weather and operation and maintenance records are needed.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Secure the site immediately, disconnect the power supply, and clear scattered components.",
+    "Medium- and Long-Term Repair Recommendations": "Investigate the root cause of the accident and assess whether to rebuild or replace the turbine.",
+    "Follow-Up Inspection Focus": "Foundation bolts, tower welds, and blade roots of turbines from the same batch at the same wind farm."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "There is a noticeable gap in the front connecting part of the naselle, and the inner blue component and yellow label exposed",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The entire flow cap connects to the front of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The back of the full-flow cap with the front of the nacelle flange area of connection, ring distribution",
+    "Key Visual Evidence": "White membrane separation, internal blue-ray structure and yellow label exposure",
+    "Probable Cause": "Connecting bolts loose or uninstalled",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the connection bolts tightness and shutdown handling when necessary",
+    "Medium- and Long-Term Repair Recommendations": "Re-calibration installation and increased mitigation measures",
+    "Follow-Up Inspection Focus": "Connecting bolts, flanges, face seals and internal exposures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

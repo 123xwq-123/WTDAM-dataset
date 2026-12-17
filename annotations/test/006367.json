@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-electric blade, locally characterized, with long striped gray markings and a metallic cap at the bottom right corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade with a repaired cover",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is tilted to the middle of the long bar area and around the metal cap",
+    "Key Visual Evidence": "The white coating is distinctly gray with a long striped mark and the edges irregular.",
+    "Probable Cause": "Long-term wind damage or past repair of traces",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance, close-up inspection of trace properties and coating attachment",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be broken, it is necessary to grind and re-coat the waterproofing.",
+    "Follow-Up Inspection Focus": "Long-barred trace areas and metal caps sealed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

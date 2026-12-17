@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower connects the top to the nacelle, local appearance, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower is located on the top of the tower.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's top flange is intersected, in a circular pattern",
+    "Key Visual Evidence": "flange linear black/dark traces and hanging on the flap",
+    "Probable Cause": "Sealing of the water or rainfall into the water, which carries dust and forms a floating suspension",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection close-up of the flange",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is found to be defective, removal or re-marking of the coating is performed",
+    "Follow-Up Inspection Focus": "tower top flange connecting seals and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

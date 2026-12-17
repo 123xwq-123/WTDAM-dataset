@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally printed on the nacelle bottom of the navigation wheel and flange connecting",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The navigation system connecting the flange",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange above the circumference of the circle surface, banded distribution",
+    "Key Visual Evidence": "White paint surface red orange spots, coating, stripping, exposures to metallic base material",
+    "Probable Cause": "Coating failure of ageing, water vapor intrusion causing oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be maintained, remove the corrosion zone and paint it",
+    "Medium- and Long-Term Repair Recommendations": "Inspect seals, re-coat the whole anti-corrosion if necessary",
+    "Follow-Up Inspection Focus": "Flange bolts, expansion and coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

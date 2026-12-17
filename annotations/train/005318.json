@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower surface locally marked with vertical weld and near-right upper-corner markings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is located in the upper right corner, with local slices on the bottom.",
+    "Key Visual Evidence": "Red orange corrosion product, white coating, stripping, irregular edges",
+    "Probable Cause": "Coating aging or seal failure of the edge of the label causing water vapour to enter",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and repaint the next time regular maintenance is done",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal of the same label and assess local overlay",
+    "Follow-Up Inspection Focus": "Whether the erosion zone is expanding, whether there are any cracks near the weld"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

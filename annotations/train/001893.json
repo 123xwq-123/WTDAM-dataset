@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-powered blade tip section is marked with visible structure breaking apart",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tip of the leaf connects to the subject, and the ring runs through it.",
+    "Key Visual Evidence": "The white leaf tips and the material are broken off with a distinct black gap and fault between the subject and the leaf tips.",
+    "Probable Cause": "Thunderstrikes, fatigue loads or strikes by foreign objects",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately shut down and lock the leaf wheel to prevent parts from falling off",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged leaf tips or perform structural repair, check lightning protection system",
+    "Follow-Up Inspection Focus": "Blade, other area cracks, debris around the tower"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

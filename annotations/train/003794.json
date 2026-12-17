@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower Local surface, oval-shaped openings, with grassland next to it",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No visible damage.",
+    "Key Visual Evidence": "The elliptical opening edges are smooth, without cracks and deformations",
+    "Probable Cause": "Design reservoir holes (dissolving or processing holes)",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special arrangements, normal inspections",
+    "Medium- and Long-Term Repair Recommendations": "If the design hole is confirmed, no repair is required",
+    "Follow-Up Inspection Focus": "The stress fractures of the perforated edges and the erosion of rainfall"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

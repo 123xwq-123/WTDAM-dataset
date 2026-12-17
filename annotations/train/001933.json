@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "View of the tower base flange connecting to concrete base",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange disc surface and bolts area connections",
+    "Key Visual Evidence": "Red orange traces cover parts of the flange disc, coating exposing metallic base material",
+    "Probable Cause": "Long-term outdoor wet environment causes corrosion coating failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deployment of near-spot checks for depth of corrosion and bolts tightness",
+    "Medium- and Long-Term Repair Recommendations": "Re-coating after removal",
+    "Follow-Up Inspection Focus": "Flange corrosion expansion and sealing of base rings"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

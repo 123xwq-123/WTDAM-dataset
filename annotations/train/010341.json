@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the wind turbine nacelle on the back of the tower",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the tower and the back of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Plate-shaped distribution of white sheet surface",
+    "Key Visual Evidence": "White paint is peeled off and exposes a gray bottom, accompanied by stains, no spots seen",
+    "Probable Cause": "UV ageing and windy sand erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint during regular maintenance next time",
+    "Medium- and Long-Term Repair Recommendations": "Re-spraying corrosion coating after grinding the damaged area",
+    "Follow-Up Inspection Focus": "coating expansion of corrosion at the damaged site"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

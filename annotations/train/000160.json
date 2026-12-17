@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle, blade root and tower top flange area",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top flange and blade root",
+    "Component System": "The structure of the nacelle / tower"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the bottom of the nacelle and the top of the tower connecting the flange",
+    "Key Visual Evidence": "The white coating shows a distinct black liquid trail that appears to be oil-eroding.",
+    "Probable Cause": "Failure of sealing of the diversion or hydraulic system leads to slight leakage and the formation of a mixture of dust.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular close-up inspection to check for active black leakage",
+    "Medium- and Long-Term Repair Recommendations": "If leakage is detected, seal replacement and coating repair; if ash builds up, clean",
+    "Follow-Up Inspection Focus": "The nacelle, the back sealing, the tower, the top flange and the steering wheel box"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

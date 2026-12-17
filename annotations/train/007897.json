@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The edge of the wind turbine is locally marked with grey repair marks, two round holes and a yellow marking line.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade or tower edge components",
+    "Component System": "Structural systems"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edge-belted area of the component, containing two circular fix points",
+    "Key Visual Evidence": "Long gray patch covering the original surface, two round craters filled with yellow ribbon markings",
+    "Probable Cause": "Surface repair work suspected to have been carried out after local corrosion, impact or installation hole clogging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site verification of the corrective zone consolidation status and attachment, cleaning of residual bands",
+    "Medium- and Long-Term Repair Recommendations": "Re-polishing, underpainting and surface painting of repair areas, restoration of coating integrity",
+    "Follow-Up Inspection Focus": "The edges of the repair area and the round holes are not cracked or fallen off"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

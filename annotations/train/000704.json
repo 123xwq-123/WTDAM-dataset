@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade with vertical traces at the base of the hub",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root extends along the axis of the outer surface",
+    "Key Visual Evidence": "White surface clear, dark linear traces of the spiny",
+    "Probable Cause": "Fatigue load or clamp failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Stop, arrange for close inspection to confirm the depth of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "If a crack is identified, the needle is repaired or reinforced, and the severity of the crack is determined, the needle is replaced.",
+    "Follow-Up Inspection Focus": "The end points of the cracks extend and the root flange bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

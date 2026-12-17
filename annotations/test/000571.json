@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle is locally inscribed on the back, surface coating stripped, the connection is wrong, cable hanging",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle back and tail connecting structure",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle covering the left surface and connecting flange, spotted splice distribution",
+    "Key Visual Evidence": "The white paint surface is exposed to red orange markings, connecting the gaps to the scalp and the faulty cracks, with cable hanging",
+    "Probable Cause": "Long-term vibrational fatigue and corrosion of the outdoor environment lead to coating failure and structural deformation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended shutdown, close inspection of connection bolts and source of suspension",
+    "Medium- and Long-Term Repair Recommendations": "Fixing or replacing damaged connectors, removing coatings, assessing structural strength",
+    "Follow-Up Inspection Focus": "nacelle cover connecting bolts, tail structure support points, expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower has a yellow orange irregularity area at the bottom of the ring.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower lower ring to flange/weld, ringwise distribution",
+    "Key Visual Evidence": "The yellow orange translucent band area below the ring is bounded by the surrounding coating",
+    "Probable Cause": "The sealing material may be aging or repairing coating, and it needs to be confirmed on the spot",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular maintenance will be close inspection of abnormal areas to confirm nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged or corrosive, the surface must be treated and re-coated against corrosion",
+    "Follow-Up Inspection Focus": "tower other rings weld and flange connection coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

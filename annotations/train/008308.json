@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower exterior wall large area of gray surface, a surface in the upper right corner damaged",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is in the upper right corner, irregularly patchy, with a smaller range",
+    "Key Visual Evidence": "Grey-white surface shedding, exposing dark or yellow-orange base, no metallic corrosion",
+    "Probable Cause": "Environmental ageing or slight excess force causes the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and locally repaint for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attach force, and complete preservation when necessary",
+    "Follow-Up Inspection Focus": "Whether the damage point and its surroundings have been expanded or new damage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

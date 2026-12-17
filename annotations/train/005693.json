@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The background of the grey and white sky, the upper left corner of the image is blurred, and a small black spot below",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The company's website is not available to the public.",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image resolution is too low and there is no effective visual feature",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is the re-shooting of high-resolution, focused, clear images.",
+    "Medium- and Long-Term Repair Recommendations": "No specific correction recommendations, and valid images are required for evaluation",
+    "Follow-Up Inspection Focus": "Close-up of the wind turbine's top facilities"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

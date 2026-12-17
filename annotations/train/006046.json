@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images show mostly grassland background and a small margin of white structure",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade is local (suspicious)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The image is low resolution, the main background is grassland, the wind turbine structure details are not recognizable",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The newly-recorded image of the wind turbine structure",
+    "Medium- and Long-Term Repair Recommendations": "The need for effective imaging and evaluation",
+    "Follow-Up Inspection Focus": "Key areas such as blade surface, tower and nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

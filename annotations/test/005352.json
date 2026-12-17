@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top flange of the tower is located at the point where the spindle is connected to the circumference of the tower, and the scratches can be seen.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower connecting top flange and circumference",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The flange connecting surface, the base of the circumference of the circle and the right side of the flange are directly connected",
+    "Key Visual Evidence": "Red orange traces from the seams to the downstream seams, local coating stripping, metal base material oxidation",
+    "Probable Cause": "Flange sealing failure or coating aging causes water vapor to enter and cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up corrosion zones, polish corrosion coating after de-grinding, check sealing",
+    "Medium- and Long-Term Repair Recommendations": "If the corrosion depth is greater and the strength of the corrosion is assessed without damage, re-sealed if necessary",
+    "Follow-Up Inspection Focus": "Flange connecting bolts, fitting and erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

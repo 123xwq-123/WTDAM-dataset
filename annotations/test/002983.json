@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White painted wind turbine tower intersecting coating stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell walls, where the shell is located",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is intersected and distributed in a band",
+    "Key Visual Evidence": "The white paint rises and falls, the deep orange layer underneath, and the traces spread around the area.",
+    "Probable Cause": "Failure to seal lead to water vapor infiltration, causing gap corrosion and coating falling",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove traces and repaint to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal and re-seal if necessary, regularly check",
+    "Follow-Up Inspection Focus": "The same type of tower, connecting bolts, connecting points and coating, damaged edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

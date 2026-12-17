@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower at the bottom of the tower has a white repair door and metallic shielding on both sides",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower, repair door and safety bulkhead on both sides",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Mainly distributed on the metallic side shielding columns and vertical surfaces",
+    "Key Visual Evidence": "Red orange spots on the surface of the shield, coating damaged",
+    "Probable Cause": "Long-term outdoor exposure to metal oxide",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance, protect against corrosion by removing the aluminum and repainting it",
+    "Medium- and Long-Term Repair Recommendations": "If the material is deeply eroded, replace the local component",
+    "Follow-Up Inspection Focus": "Expansion and welding of connecting nodes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

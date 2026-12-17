@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade local surface, visible green stripes and spots",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface Local area, striped and dotted",
+    "Key Visual Evidence": "The bright green material is covered with a white blade surface, which is noticeable in contrast to the surrounding material.",
+    "Probable Cause": "Unable to assess; Suspected patrol markings or local repairs.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Combined with historical transport records confirming the meaning of the green mark",
+    "Medium- and Long-Term Repair Recommendations": "If defects are not treated, repair according to standard procedures; if corrected, check adherence",
+    "Follow-Up Inspection Focus": "Green-labelled areas and surrounding coating status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

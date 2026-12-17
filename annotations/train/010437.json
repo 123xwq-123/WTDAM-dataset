@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover side coating, damage, corrosion and holes",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The back side of the nacelle cover, NORD sign above and left",
+    "Key Visual Evidence": "White coating large area falls off, exposing red orange corrosion, and a rimless hole",
+    "Probable Cause": "External object impact or installation of transport mechanical damage caused by coating corrosion after rupture",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Waterproof straps or sealed valves are used to temporarily block a hole",
+    "Medium- and Long-Term Repair Recommendations": "Installing the window for grinding, repainting and structural repair",
+    "Follow-Up Inspection Focus": "Damage to the area expanded and traces of water in the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

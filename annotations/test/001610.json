@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long striped windblade components lying flat on the grass",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade Local components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible component has fallen off and is on the ground; the surface below has sloping traces",
+    "Key Visual Evidence": "The components are stationary on the grass, not the mounting site; the surface is clearly slanted towards the black line",
+    "Probable Cause": "Expansion of fatigue cracks or extreme loads that cause rupture and fall",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, avoid falling and injuries, confirm the aircraft is out of service",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade, break in analysis cause failure, check the same model blade",
+    "Follow-Up Inspection Focus": "Other blade tips and root connections in the group"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

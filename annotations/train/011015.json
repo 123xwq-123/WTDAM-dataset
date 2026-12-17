@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower is connected by a circle of ribbons surrounding the traces of the nacelle.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The cylinder on top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is on top of the flange below, and it's been around for a week.",
+    "Key Visual Evidence": "The wide ribbon is rounded, the edges irregular, and the upper white paint surface is peeled off.",
+    "Probable Cause": "Temporary coverage of coating damage or potential problems",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Set up a tower or drone to check the actual status of the belt below as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Removal of temporary repairs, post-evaluation specification of repairs to coatings and structures",
+    "Follow-Up Inspection Focus": "The area and surrounding weld, flange connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

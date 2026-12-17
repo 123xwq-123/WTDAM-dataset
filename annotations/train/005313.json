@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower surface with red orange erosion along the line, cross-sectional cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel weld area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Cross-point of the center of the image and vertical/left-downline linear area",
+    "Key Visual Evidence": "Clear cracking lines, cracking coating missing red orange corrosion",
+    "Probable Cause": "Coating aging cracks or welding stresses caused by water vapor intrusion to cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Distance vision and damage-free detection to confirm depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If the structure cracks, it is necessary to stop the cracking and re-work the corrosion coating",
+    "Follow-Up Inspection Focus": "The endpoints and surrounding weld areas of the cracks extending"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

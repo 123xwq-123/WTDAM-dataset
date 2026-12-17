@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange connecting section locally inscribed, surface yellowish-orange markings and coating damaged",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange bolts tower to the right side wall, vertical striped distribution",
+    "Key Visual Evidence": "White coating The surface is clearly yellowish-orange with black sealing stripes on the right side",
+    "Probable Cause": "Coating Ageing or flange failure of sealing causes rainfall accumulation to cause corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended near-term corroding depth and coating attachment",
+    "Medium- and Long-Term Repair Recommendations": "Remove the corrosion resistant coating and re-coat the damaged area",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone and flange bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

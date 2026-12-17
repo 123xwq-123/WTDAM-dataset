@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade root Localized, background to farmland, vertical linear traces visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade surface extends perpendicularly across the visible region",
+    "Key Visual Evidence": "The structure of the continuous gaps is not completely lost.",
+    "Probable Cause": "Failure to weld or fatigue load",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The first is to arrange for close inspection as soon as possible to determine the depth of the cracks.",
+    "Medium- and Long-Term Repair Recommendations": "Injection repair or structural reinforcement to prevent water infiltration",
+    "Follow-Up Inspection Focus": "The point of stop and direction of extension of the cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

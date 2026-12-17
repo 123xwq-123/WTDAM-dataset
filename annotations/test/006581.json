@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle top white curve with black-tinted connecting area",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle roof covers and ventilation heat dissipation components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle lid connects the gaps and bolts to the vent",
+    "Key Visual Evidence": "Irregular dark lines at the connections, suspected sealing material ageing; bolts with discolored roots",
+    "Probable Cause": "Long-term outdoor exposure causes the sealing material to age, coating to break down",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next close-up check confirms sealing status of the container",
+    "Medium- and Long-Term Repair Recommendations": "If the seal fails, clean the old seal and re-apply the weatherproof seal.",
+    "Follow-Up Inspection Focus": "nacelle cover connecting gaps and outer bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

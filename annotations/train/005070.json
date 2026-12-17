@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A black dot abnormality in the center of the surface of a white wind turbine",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and skin",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Surface center area, dot-like distribution, very small range",
+    "Key Visual Evidence": "An irregular black spot on the white smooth surface, suspected of crater or missing material",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next inspection will confirm the nature of the point from close proximity.",
+    "Medium- and Long-Term Repair Recommendations": "Local repair to prevent water infiltration if structural damage is caused",
+    "Follow-Up Inspection Focus": "The area around the black dot and other parts of the blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

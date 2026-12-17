@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover localized, top cover abnormally open, surface coating, damage, corrosion and structural deformation",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover and top attachment cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top edge connections, near side markings, left edge and cover connections",
+    "Key Visual Evidence": "The top of the cover is heavily raised, the side coating is torn off, the red orange markings are on the top, the paint on the left side of the letter N collapses into the pit.",
+    "Probable Cause": "Environmental erosion and external impact lead to coating failure, structural deformation",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, set alert, temporary reinforcement or demolition of abnormal coverings, and protection against high vacuum pets",
+    "Medium- and Long-Term Repair Recommendations": "Repair coating, replacement or calibration of the coating board chain, supporting lever, calibration of deformed structural parts",
+    "Follow-Up Inspection Focus": "nacelle cover, cover connectors, surface coating and sealing of internal equipment"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

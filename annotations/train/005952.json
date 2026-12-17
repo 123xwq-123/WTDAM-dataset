@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower, local, ring to yellow orange repair belt, with monitoring sensor",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower ring to repair area, link to right side",
+    "Key Visual Evidence": "The yellow orange patch has a dark crack on the right side, the edges are not even, and the sensor support crosses the wall.",
+    "Probable Cause": "Repair materials ageing shrinkage or lack of adhesion causing cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning of cracked repair materials, inspection of steel underneath, temporary corrosion prevention",
+    "Medium- and Long-Term Repair Recommendations": "If cracks are found in the base material, they need to be professionally repaired and repainted",
+    "Follow-Up Inspection Focus": "Repair of the band edges, sensor base and connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind power structural components interconnecting coating stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the edge of the metal and around the metal pressure strip",
+    "Key Visual Evidence": "White coating exposed the bottom, red orange spots visible, gaps visible at the edges",
+    "Probable Cause": "Environmental erosion causes coating aging to fail, and water vapor intrusion causes corrosion of metal base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean up corrosion zones and perform corrosion resistant coating",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing of the seals to prevent further water infiltration",
+    "Follow-Up Inspection Focus": "Extended extent of corrosion and cracks in the interlayer"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

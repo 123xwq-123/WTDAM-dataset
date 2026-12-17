@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle is a curved supporting structure",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top for a lightning needle or sensor support",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the rods is about 1/3 of the way round",
+    "Key Visual Evidence": "The rods are not straight-line curved from the root, the end is obviously curved, deviating from normal shape",
+    "Probable Cause": "Lightning strikes, extreme wind loads or strikes with foreign objects that cause plastic deformation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "As soon as possible, arrange for high-level operations to check the degree of deformation and root connectivity stability",
+    "Medium- and Long-Term Repair Recommendations": "If the function is damaged or the connection loosens, replace the rod-shaped parts and check the welds or bolts",
+    "Follow-Up Inspection Focus": "nacelle top all the accessories, mine protection systems and antenna brackets"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

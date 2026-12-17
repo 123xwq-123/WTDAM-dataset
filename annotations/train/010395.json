@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of wind turbine nacelle on the back of the outer rim, background grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Nacelles outside the back",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Bolt in the lower left corner",
+    "Key Visual Evidence": "The bolts below the red orange markings hanging, the central black circle boundary clearly resembling a design hole.",
+    "Probable Cause": "Bolts coating failure caused the base material to erode",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion and painting, verifying the nature of black holes",
+    "Medium- and Long-Term Repair Recommendations": "Strengthening the maintenance of connectors",
+    "Follow-Up Inspection Focus": "The development of corrosion in bolts and the state of the round hole"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

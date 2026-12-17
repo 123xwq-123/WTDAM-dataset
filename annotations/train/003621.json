@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower has a white surface with an abnormal zone of bands, a black ring at the edge, and a yellow orange in the middle, which is suspected of being repainted or eroded.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's surface is circular and banded, across a visible range",
+    "Key Visual Evidence": "Gently white coating disrupted, with a roughly pale white/yellow-haired nude area, with black ribbon fixed on the edges",
+    "Probable Cause": "Preliminary correction of improper processes or environmental erosion leads to coating aging decay",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up damaged areas on site, verify that the yellow orange is corrosive, and check the sealing integrity",
+    "Medium- and Long-Term Repair Recommendations": "Completely wear out defective coating, re-proof coating and sealing according to standard",
+    "Follow-Up Inspection Focus": "Expansion of the coating and yellowish changes in the region"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

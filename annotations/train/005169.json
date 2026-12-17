@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray background, left-to-bottom arc lines, lack of structural details",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's surface is not clearly identified.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "Only arcuate lines, no structural damage characteristics such as cracks, corrosion, and other features were found.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shot clear, focused structural surface images",
+    "Medium- and Long-Term Repair Recommendations": "Optimizing the parameters and operation processes of the equipment for the inspection and filming",
+    "Follow-Up Inspection Focus": "The first thing to do is to get a good image and determine the focus."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the wind turbine nacelle on the side, marked NORDTANK, with red orange rusting spots visible on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDTANK letter ending K and above are intersected, dotted distribution",
+    "Key Visual Evidence": "White paint is stripped, red orange corrosion is exposed, base material is oxidized",
+    "Probable Cause": "Coating ageing, metal exposure to moisture and oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating when regular maintenance is done to prevent further corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting coating, attaching, local re-spraying enhances protection",
+    "Follow-Up Inspection Focus": "nacelle exterior welding and labelling surrounding coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

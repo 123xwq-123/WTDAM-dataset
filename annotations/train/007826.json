@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade edge locally marked with gray-white patches on the surface and suspected corrective marks",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade edges and adjacent surfaces, striped and blocked",
+    "Key Visual Evidence": "The gray, white and pale yellow patches differ markedly from the base material, and the texture is roughly like the repair material.",
+    "Probable Cause": "Coating aging outdated repairs or surface coating treatment",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Obtaining high-resolution images to confirm the plaque's nature, eliminating the risk of cracking or opening",
+    "Medium- and Long-Term Repair Recommendations": "Re-coating to prevent environmental erosion during regular maintenance",
+    "Follow-Up Inspection Focus": "Repair area and surrounding coating combined state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

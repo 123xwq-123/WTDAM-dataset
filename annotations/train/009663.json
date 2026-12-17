@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component surface, vertical fine line in the center of the horizontal connecting rod",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or cover",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal line connects the center of the valve, extending vertically downwards, with a smaller range",
+    "Key Visual Evidence": "Clear horizontal braided, a vertical fine linear trace in the center, suspected of cracking",
+    "Probable Cause": "Stress concentration or sealed-up ageing causes small cracks",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Field close-up trace nature, expansion of observation after cleaning",
+    "Medium- and Long-Term Repair Recommendations": "If a crack is identified, locally grind the sealing paint",
+    "Follow-Up Inspection Focus": "Focus on the intersection area and end of the vertical fine line"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

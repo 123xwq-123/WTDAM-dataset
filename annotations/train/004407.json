@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade surface Localized, parallel grey-belt traces and dark spots",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (front edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface Localized, distributed in parallel bands",
+    "Key Visual Evidence": "Two parallel grey-white stripes on the white surface, with irregular dark patches inside the upper stripe",
+    "Probable Cause": "coating aging or wear",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, close-up of dark spots during next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local cleaning and repainting is carried out",
+    "Follow-Up Inspection Focus": "Whether the belt area and surrounding coating is expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

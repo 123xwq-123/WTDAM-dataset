@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine blade flattened on the grass, with a surface visible for horizontal black cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade (with roots)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade root is the upper region, horizontal across the width of the blade",
+    "Key Visual Evidence": "The white-skinned surface is a clear, dark horizontal fissure",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The area was subjected to a harmless inspection to confirm the depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replacement of composite materials based on the results of the tests",
+    "Follow-Up Inspection Focus": "The direction of the cracks and the state of the root connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

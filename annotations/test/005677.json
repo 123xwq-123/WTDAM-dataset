@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-electric blade Local surface, black doted defect in the center, right side cylindrical structure",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central surface of the component, single point distribution, very small range",
+    "Key Visual Evidence": "Clear black-spot marks on a smooth white surface, suspected of perforation or deep damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to arrange a close-up inspection or drone retest to confirm the depth of the damage.",
+    "Medium- and Long-Term Repair Recommendations": "If the penetration is not detected, the coating is repaired and restored.",
+    "Follow-Up Inspection Focus": "Check for signs of cracks or splits in the black spot and surrounding area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

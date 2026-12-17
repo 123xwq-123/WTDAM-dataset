@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey white wind turbine tower top edge locally marked, visible horizontal dark lines",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower at the top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the component, horizontal extension",
+    "Key Visual Evidence": "The edges are clear, dark-colored, and the difference in color between the substrate and the substrate is noticeable.",
+    "Probable Cause": "Unable to assess; The image resolution is not enough to separate or intersect lines.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close-up visual inspection to confirm the nature of the gap",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks require irrigation, the seals are inspected for sealing",
+    "Follow-Up Inspection Focus": "The horizontal gap and its extension area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Light blue metal plate surface coating Large area stripped, white bottom exposed in the center and left",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior repair of the cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Center and left edges of the lid, irregularly plastered",
+    "Key Visual Evidence": "Large areas of light blue paint fall off, exposing gray-white underpaint or base material",
+    "Probable Cause": "Long-term environmental erosion or coating aging leads to decreased adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up damaged areas, polish and repaint the underlying and surface paints after grinding",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the coating status for signs of corrosion and add a de-icing treatment",
+    "Follow-Up Inspection Focus": "Whether the damaged edge is extended and the solids are corrosive"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

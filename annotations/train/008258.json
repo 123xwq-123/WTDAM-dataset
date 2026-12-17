@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey white surface with a small black dot on the top edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower wall or blade surface",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No obvious damage is visible.",
+    "Key Visual Evidence": "The surface is uniform in color, and the top black dot cannot identify defects.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not a special arrangement, and that the image is clearer.",
+    "Medium- and Long-Term Repair Recommendations": "The city is not in need of repairs and regular inspections are being carried out.",
+    "Follow-Up Inspection Focus": "The top edge of the black dot changes, requiring high-resolution confirmation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle bottom and tower top connecting flange and the circumference of the spindle locally inscribed",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle basement and tower connecting flange, diversion lattice and bolts",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper right-hand flange, welding and upper left-hand metal surface",
+    "Key Visual Evidence": "The upper right corner gaps are yellow orange markings, the upper left corner bolts are red orange corrosion at the roots",
+    "Probable Cause": "Long-term outdoor exposure coating aging, water vapor intrusion causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and re-brush preservative coatings, check the sealing status",
+    "Medium- and Long-Term Repair Recommendations": "Increased anti-corrosion inspection cycle and replacement of ageing seals",
+    "Follow-Up Inspection Focus": "Flange, extended corrosion, bolts, tight and deflected lattice"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower surface locally inscribed, black letters marked, red orange spots at the top right",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall (marked area)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is smaller in the upper right corner of the edge area",
+    "Key Visual Evidence": "Irregular red orange spots on the white background in the upper right corner, suspected of erosion",
+    "Probable Cause": "Coating Base material corrosion or sealing failure after damage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to determine the nature of red dots",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, local de-allowing of the coating",
+    "Follow-Up Inspection Focus": "tower surface coating integrity and marking of surrounding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray plane crosses the sky, lacking structural details",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected tower or blade locations",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Only cross-sectional, no cracks, corrosion or deformation characteristics",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The idea is to re-shot high-resolution, multi-angle images.",
+    "Medium- and Long-Term Repair Recommendations": "The data is not repaired, but is validly tested and evaluated.",
+    "Follow-Up Inspection Focus": "The surface condition of the components must be taken into account after the location of the components is clearly established"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

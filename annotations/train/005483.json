@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metallic components localized, black letters and red patterns near coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior repair or cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Slice distribution near the link of the chain, below and to the right of the black letter",
+    "Key Visual Evidence": "Red orange stacked iron ore, white paint film shredded, metallic base exposed",
+    "Probable Cause": "Coating Ageing or mechanical damage caused by water vapor intrusion to cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion areas, grinding and applying anti-corrosion paints",
+    "Medium- and Long-Term Repair Recommendations": "Re-spraying weatherproof paint, checking the chain and surrounding coating",
+    "Follow-Up Inspection Focus": "Extended corrosion and depth of corrosion at the linkage of the zinc chain"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

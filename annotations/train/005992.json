@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge Locally characterized by the area of the connecting rod, visible as black markings or bands",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge, continuous along the length of the blade near the intersection",
+    "Key Visual Evidence": "The combined line has a black fine-length gap, with a black-barred mark on the surface, and a suspected crack monitoring mark.",
+    "Probable Cause": "Long-term shifting loads lead to structural brake fracture",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Prioritize close-sight inspection and knock-out tests to confirm the nature and extent of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If a crack is identified, a correction or structural enhancement of the syringe is performed; if marked, focus monitoring is included",
+    "Follow-Up Inspection Focus": "whether the rear end of the fitting is fully extended and black-marked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Black rods on white cylindrical wind turbines are bound by bands of non-standard material",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root attachment",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root attachment",
+    "Key Visual Evidence": "Non-standard mechanical connections between black rods and white components using black-banded bands",
+    "Probable Cause": "Temporary bundling after the original connector fails due to strong wind or external force",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop inspection to prevent secondary damage from falling off attachments",
+    "Medium- and Long-Term Repair Recommendations": "Replacing standard connectors and restoring rigidity to the original plant",
+    "Follow-Up Inspection Focus": "connecting flange, bolts and attachment fixed state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

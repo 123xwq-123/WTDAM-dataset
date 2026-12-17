@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images show mainly large areas of farmland and forest, with white object edges in the upper left corner.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The field of view of the image is limited to agricultural fields and forests, and the white area in the upper left corner cannot identify the wind power component.",
+    "Probable Cause": "Angle deviation or untargeted drone",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The wind turbine subject needs to be re-filmed with an effective patrol image",
+    "Medium- and Long-Term Repair Recommendations": "Optimizing drone patrol routes to avoid inefficient shooting",
+    "Follow-Up Inspection Focus": "Ensure that key components such as blades, towers and more are covered"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

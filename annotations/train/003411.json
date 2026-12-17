@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area of shallow blue smooth surface, ground vegetation in the lower right corner, and severe image glare",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine's surface surface is a surface surface surface (presumably a blade or tower)",
+    "Component System": "blade structure or tower structure (unable to determine accurately due to image blur)"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No damage is visible.",
+    "Key Visual Evidence": "The surface is uniform in color and texture, with no cracks, scratches, color differences or anomalies attached",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The recommendation is to re-shot the image with clear focus without special disposal to eliminate minor defects.",
+    "Medium- and Long-Term Repair Recommendations": "Maintaining regular inspection plans without targeted repairs",
+    "Follow-Up Inspection Focus": "Surface status of the area and the boundary link"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

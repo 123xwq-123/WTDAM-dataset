@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange connecting site locally specified, ringed coating falling and doted damage",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The upper tower is near the ring area of the flange, with some damage.",
+    "Key Visual Evidence": "The gray strip of nudity surrounded the connection, and a white breakpoint center with a black hole.",
+    "Probable Cause": "Long-term environmental erosion or construction residues lead to coating ageing and decay",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent inspection of the damage depth and proximity of the base material",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, cleaning, refilling, and restoring corrosion resistant coating",
+    "Follow-Up Inspection Focus": "Coating status and extent of corrosion at the connection point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

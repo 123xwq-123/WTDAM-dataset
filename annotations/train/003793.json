@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local characteristics of the white wind power components and ground background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge or surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Surface coating complete, without cracks, corrosion, falling off or deforming",
+    "Probable Cause": "No damage",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue normal inspections.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping clean regularly and maintaining good surface condition",
+    "Follow-Up Inspection Focus": "Monitoring the integrity of the area and surrounding surface coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

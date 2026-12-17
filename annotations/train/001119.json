@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower overlooks the top of the tower and the nacelle, with red orange markings on the left side",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top and upper outer walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower exterior wall left edge, longitudinal striped distribution",
+    "Key Visual Evidence": "White coating Red orange irregular patches on the surface with typical steel corrosion characteristics",
+    "Probable Cause": "coating aging or extreme friction causing damage, causing corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance, close-up examination of corrosion depth",
+    "Medium- and Long-Term Repair Recommendations": "Remove and re-brush corrosion-resistant paints to prevent corrosion from spreading",
+    "Follow-Up Inspection Focus": "tower exterior wall coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

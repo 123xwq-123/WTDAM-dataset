@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The sea wind turbine tower is located on the surface, with a wave bubble at the bottom, and a vertical dark streak on the surface.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right-hand area of the image, extending downwards in a vertical strip",
+    "Key Visual Evidence": "visible or dark vertical floating traces, consistent with corrosion product water flow characteristics",
+    "Probable Cause": "The sea salt mist erosion caused the coating to fail, resulting in slight corrosion scars.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection focuses on verifying the area for active corrosion",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, surface cleaning and local corrosion prevention",
+    "Follow-Up Inspection Focus": "Coating at the source of the waterline's streaks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images show the grasslands, fences and remote waters, with no wind power structures",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the \"Fireflowers\" (Fireflowers)",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The whole picture is missing the tower, blade, nacelle, and other wind power components.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot of the actual image of the subject of the wind turbine",
+    "Medium- and Long-Term Repair Recommendations": "Not applicable",
+    "Follow-Up Inspection Focus": "The image of the tower, blade or nacelle is required."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

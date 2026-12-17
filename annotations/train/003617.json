@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "List of wind power components interesting color coating, black marking and the area of the welding specification",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The coating along the structure is intersecting, the upper left corner and the side of the crack is falling off",
+    "Key Visual Evidence": "The surface of the paint is clear and irregular, and the surface of the paint in the upper left corner is exposed to the base material.",
+    "Probable Cause": "Fatigue load or failure of the adhesive process that leads to stress concentration",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Detailed close inspection to determine the depth of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "Injection repair and local reinforcement, recovered corrosion resistant coating",
+    "Follow-Up Inspection Focus": "Expansion of the area cracks and layered drum pack"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine white outer hull locally, visible in black with the letter NO and metallic chain",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower surface or nacelle",
+    "Component System": "Tower structure or Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The range is limited below the letter O and near the chain",
+    "Key Visual Evidence": "The white paint surface is irregularly gray-white, with a rough texture",
+    "Probable Cause": "Environmental corrosion, exothermic friction or coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the next time regular maintenance occurs",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting the chain mechanism to prevent mechanical friction from increasing wear",
+    "Follow-Up Inspection Focus": "The coating is damaged area and connects to the surrounding zinc chain"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

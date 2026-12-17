@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White sharp components (same as the blade tip) are isolated on the grass surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip or broken wreckage",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible component is in the ground grass, with no visible crack points.",
+    "Key Visual Evidence": "White sharp components are located on grassland with no suspended or connecting structures, indicating rupture and fall.",
+    "Probable Cause": "Unable to assess; It is necessary to combine the breakdown analysis.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, site lockdown, clean up of debris, preventing secondary disasters",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade, complete tower inspection and basic connections",
+    "Follow-Up Inspection Focus": "The other blade roots, tower welds, lightning protection systems in the group"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

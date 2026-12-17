@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the wind turbine tower, oval opening and horizontal linear traces",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is centered, with a horizontal short-line distribution between the two rings towards the weld",
+    "Key Visual Evidence": "White coating with a distinctly deep, fine line on the surface, suspected of small cracks",
+    "Probable Cause": "Unable to assess. A manufacturing defect or scratching caused by external contact is possible.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent close-up eye inspection recommended to confirm trace properties",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are determined to be intact, they may be temporarily dealt with only for scratches",
+    "Follow-Up Inspection Focus": "The linear trace area and its direction of extension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

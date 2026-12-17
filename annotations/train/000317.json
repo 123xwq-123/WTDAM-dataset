@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower upper ring to metallic area, white coating disruption",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The upper ring to the belt area of the tower",
+    "Key Visual Evidence": "White coating disruption, exposing metallic ring bands, vertical direction with cable or repair marks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the tower rings to the area to confirm the cause of the coating damage and the condition of the base material",
+    "Medium- and Long-Term Repair Recommendations": "Coating repair or structural assessment based on the results of the inspection",
+    "Follow-Up Inspection Focus": "Completeness of the ring to the region coating and whether there are new cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

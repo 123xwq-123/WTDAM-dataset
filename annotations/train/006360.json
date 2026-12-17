@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine blade is white with a vertical grey banding on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade surface Long-bar axis area across the visual range of the image",
+    "Key Visual Evidence": "White coating on the edge of the irregular grey-white striped area, texture and smooth coating different, unseen base material naked",
+    "Probable Cause": "Coating ageing, airflow brushing, wear or past repair",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the area during the next periodic inspection to confirm the nature and depth of the trail",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface cleaning and repairing of the coating is done during the appropriate window period.",
+    "Follow-Up Inspection Focus": "Whether the edge of the grey belt region shows signs of expansion or exposure to base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind turbine is locally inscribed with yellow orange spots along the edges of the belt.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade leading edge Protective band or surface cover layer",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area along the edge of the banded layer",
+    "Key Visual Evidence": "Yellow orange stains are distributed along the banded edges, and the surface of the coating is colorless.",
+    "Probable Cause": "Sealing of old sludge or precipitation sludge deposition",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection close inspection of the impurities and coating",
+    "Medium- and Long-Term Repair Recommendations": "Confirm cleaning of surfaces, repairing coatings or re-glueing",
+    "Follow-Up Inspection Focus": "Distribution and decoloration of the banded area edge sludge"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

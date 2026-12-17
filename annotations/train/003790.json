@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White surface large area gray striped coating striped area",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower connector or blade root",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Component curved transition area, banded distribution, larger area",
+    "Key Visual Evidence": "White surface and gray bottom lines are clear, edge-inbound stripping, no metal corrosion is seen",
+    "Probable Cause": "UV ageing, wind erosion or coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance cleans the surface and temporarily seals the water",
+    "Medium- and Long-Term Repair Recommendations": "Repainting and restoration of corrosion protection",
+    "Follow-Up Inspection Focus": "The extent of the damage and the occurrence of cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

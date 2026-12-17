@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The hub cover is locally inscribed with red orange corrosion around the fasteners.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The hub is covered by the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is centered to the left of the black circle at the base and around the object.",
+    "Key Visual Evidence": "The red orange traces at the bottom of the black protrusion spread to the white coating.",
+    "Probable Cause": "Sealing failure or damage to coating caused by water vapor intrusion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the mold and fill the seal during the next maintenance.",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing status of similar fasteners",
+    "Follow-Up Inspection Focus": "Expansion of the corrosion point and other solids around the same circumference"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

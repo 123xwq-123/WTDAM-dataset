@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade tip Special writing, background green grassland, surface with black markings and coating stripped",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local areas on the lateral and anterior edges of the leaf tips",
+    "Key Visual Evidence": "White coating irregularly stripped, black carbonated or deep scratched on the left side, surface rough",
+    "Probable Cause": "Suspected burning or high-speed impact of an object causing a surface shield to fail",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface, assess depth of damage, and temporarily operate on the fibrous layer if not injured",
+    "Medium- and Long-Term Repair Recommendations": "Grinding the damaged area, repainting the brush protection coating, checking the lightning protection system",
+    "Follow-Up Inspection Focus": "coating whether the stripping is enlarged, with no cracks extending or splitting"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

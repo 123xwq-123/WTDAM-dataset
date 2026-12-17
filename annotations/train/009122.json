@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray plane crosses a light background, with extremely blurry and inexhaustible detail.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected tower or blade surface",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "The image resolution is too low to detect cracks, corrosion or coating damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The film is a re-imagining of high-resolution images.",
+    "Medium- and Long-Term Repair Recommendations": "Optimizing the equipment and processes for the inspection of images",
+    "Follow-Up Inspection Focus": "Confirmation of refocusing filming on the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

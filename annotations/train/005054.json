@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local vertical stripes of dark color abnormalities, background grasslands and water bodies",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base, tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower base, near the ground, vertically distributed",
+    "Key Visual Evidence": "Dark striped area, rough surface texture, suspected coating, stripped",
+    "Probable Cause": "Environmental erosion or impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Near-site inspection confirms depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "The first is the repair of the damaged building.",
+    "Follow-Up Inspection Focus": "tower base coating state and signs of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

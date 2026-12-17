@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is located at the top of the tower, and connects to the upper structure.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top ringed connecting corners and local surface spots",
+    "Key Visual Evidence": "The surface is covered with a series of black lines (sealed, ageing or cracking coating), a grey circular patch (coating falling off)",
+    "Probable Cause": "Long-term environmental exposure leads to the aging of the sealing material and the loss of local coating",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently recommended tower inspection of the sealing and surface area of the tower",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is found to be defective or the coating is missing, re-seal or repaint after cleaning",
+    "Follow-Up Inspection Focus": "tower top flange connecting seals and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

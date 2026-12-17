@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The images show only grassland with sky, no wind power structures",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "No visible components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The view is natural, with no wind power components.",
+    "Probable Cause": "Wrong angle or equipment failure",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-imaging of effective structures with wind power",
+    "Medium- and Long-Term Repair Recommendations": "Check the path of the patrol equipment and focus settings",
+    "Follow-Up Inspection Focus": "Ensure target areas are covered"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

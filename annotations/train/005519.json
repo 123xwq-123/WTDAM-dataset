@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower or nacelle exterior wall locally inscribed, visible coating stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower / nacelle exterior plasterboard and badge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower edge of the sign, the local area around the bolts and the splicing bolts",
+    "Key Visual Evidence": "Red orange spots spread, white coating cracked, exposed base material",
+    "Probable Cause": "Sealing failure or coating aging causes water vapor to invade and induces electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning of erosion areas, de-fouling and painting",
+    "Medium- and Long-Term Repair Recommendations": "Check the identification and seal of the seal and re-seal if necessary",
+    "Follow-Up Inspection Focus": "The edges of corrosion and the connections to the roots of the attachments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

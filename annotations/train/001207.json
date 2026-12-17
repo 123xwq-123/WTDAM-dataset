@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade tip specification, with the tip of the blade separating the subject from the wrong spot, background grass.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is the tip of the blade, the tip of the blade, and the tip of the blade is the subject structure.",
+    "Key Visual Evidence": "The angle of incidence of the blade tip is relative to the blade object and physical separation, forming visible gaps and fractures.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The emergency stop immediately, block the lower area to prevent debris from falling.",
+    "Medium- and Long-Term Repair Recommendations": "For detailed inspection, the blade may need to be replaced or major structural repairs made.",
+    "Follow-Up Inspection Focus": "The rest of the blade has no stretch cracks, and the hub is even in receiving position."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

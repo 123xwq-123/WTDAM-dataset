@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grassland background, upper edges visible gray-white component surfaces and dark linear traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade, skin or back edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the top component of the image, linearly extended",
+    "Key Visual Evidence": "The gray-white smooth surface has a distinctly deep fine linear trace, with strong contrast.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "It is recommended to immediately arrange close-up inspection or drone high-resolution replay.",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are identified, irrigation needs to be repaired or reinforced",
+    "Follow-Up Inspection Focus": "The cracks extend to the area and surrounding coating, welding and welding"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

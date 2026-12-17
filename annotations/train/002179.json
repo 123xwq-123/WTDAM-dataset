@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the tower, where the flange connects, shows grey ringed packaging and surface stains.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange and adjacent cylinders",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange connects the surface of the cylinder above, distributed in a ring shape",
+    "Key Visual Evidence": "The white paint is painted with black scratches and stains, and a circle of gray patches or sealing strips on top.",
+    "Probable Cause": "Long-term operation resulting in coating aging or wear, temporary repairs have been made",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be tested, clean the filters and check the sealing of grey-belts.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is not corrosive, it can be temporarily not treated, or the coating can be crushed and re-coated.",
+    "Follow-Up Inspection Focus": "Flanges bolts connections and banded edge coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

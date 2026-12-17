@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade Local surface, with fine lines, overshadowed by the upper right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image; Severe occlusion",
+    "Damage Location and Extent": "Central region of the component surface, linear distribution",
+    "Key Visual Evidence": "There are several blurred fine-grained scars on the surface that cannot distinguish between stains or cracks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Get high-resolution or multi-angle images to confirm the nature of the lines",
+    "Medium- and Long-Term Repair Recommendations": "The results of the high-resolution images determine whether to repair the image.",
+    "Follow-Up Inspection Focus": "The area and edge of the linear trace adhesives"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

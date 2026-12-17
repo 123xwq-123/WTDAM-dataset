@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange markings on the surface of the white sheet",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle surface of the roof or tower platform",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-handed structural intersection, linearly dotted about 30-50 cm",
+    "Key Visual Evidence": "The edges of the casting are continuously red orange, typical of the iron-dried casting.",
+    "Probable Cause": "The sealing failed, rainfall entered and internal metal corrosion was released",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent tower inspection confirms the extent of the seal and internal corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Removing traces, re-sealed seals, local preservation repairs",
+    "Follow-Up Inspection Focus": "The area of the welded area of corrosion is enlarged or new cracks occur"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local ring to intersect the tower coating damage bumps and cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Between the two black sealing bands, the top and bottom right of the raised object",
+    "Key Visual Evidence": "The white coating on the top of the elevator collapses exposing metallic gloss, with linear cracks visible below the right, and shadows around the surface showing a triangular shape.",
+    "Probable Cause": "External impact or installation stresses cause coating damage and cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent close-up inspection of cracking depth and coating status",
+    "Medium- and Long-Term Repair Recommendations": "Clean damaged areas, polish paint, and check if necessary",
+    "Follow-Up Inspection Focus": "Expansion of the area around the bulkhead and weld cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

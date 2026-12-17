@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower surface is marked locally with marked markings of erosion underneath the tower.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NOR sign below and near the vertical vertical, local dot",
+    "Key Visual Evidence": "Orange corrosion products are removed from the paint film, which is accompanied by foaming and peeling",
+    "Probable Cause": "Coating Ageing or construction defects that cause water vapor to enter and cause corrosion of the base material",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently maintained window removal and coating of corrosion resistant",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attach force, and expand the repair range if necessary",
+    "Follow-Up Inspection Focus": "The state of the corrosion point and the vertical direct aluminum coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

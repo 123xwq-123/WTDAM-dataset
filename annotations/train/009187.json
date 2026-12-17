@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray wind power component is written on the local edge, the background is sky, the image is blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural edges (sometimes referred to as tower shell wall or blade trailing edge)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge, the range limits",
+    "Key Visual Evidence": "The edges are visible with dark spots or slightly irregular, possibly damaging to the coating",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent close-up or drone inspection is recommended to confirm the nature of the damage",
+    "Medium- and Long-Term Repair Recommendations": "According to the inspection results, if the coating is damaged, local cleaning repairs are made.",
+    "Follow-Up Inspection Focus": "The state of the edge area and adjacent surface coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

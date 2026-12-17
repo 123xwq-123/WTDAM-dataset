@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windblade lying flat on the grass at the intersection of dirt roads",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "blade surface uniform in color, front edge and leaf tips without cracks, splits or impact marks",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Confirm the blade's position in support, check for hidden damage on the side of the ground.",
+    "Medium- and Long-Term Repair Recommendations": "Regular unscathed test before installation",
+    "Follow-Up Inspection Focus": "blade, surface coating, front edge corrosion resistant layer and root connecting flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

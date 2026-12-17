@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The light blue metallic structure is locally characterized, with dark stripes on the surface, and a sandstone background.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Light blue metallic components (same as towers or attachments)",
+    "Component System": "Tower structure or Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local, striped and doted distribution of component surfaces",
+    "Key Visual Evidence": "Irregular dark hanging traces and few dots, no metallic base material exposed or eroded",
+    "Probable Cause": "Rain washing, coating, construction hanging or slightly outer material attached",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close inspection and cleaning of surfaces to confirm trace properties",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, apply a local polish to prevent corrosion",
+    "Follow-Up Inspection Focus": "Whether the area is enlarged or eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

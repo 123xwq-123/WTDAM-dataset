@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine has a metallic suspension and connecting rods on the white casing, with a noticeable surface corrosion.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "External metal hooks/connectors",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The metallic hanging rings are concentrated on the surface and the edges of the roots.",
+    "Key Visual Evidence": "The metal rings are characterized by deep orange/red orange oxidation, with no coating damage to the roots.",
+    "Probable Cause": "Long-term exposure to high humidity outside causes corrosion resistance, corrosion of base materials.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The location of the installation is recorded and the maintenance of the installation is planned for the next periodic maintenance.",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion affects the strength, the connector is replaced and corrosion resistance is enhanced.",
+    "Follow-Up Inspection Focus": "The degree of corrosion of the ring and the integrity of the root connections."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

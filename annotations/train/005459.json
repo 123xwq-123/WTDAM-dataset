@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower flange is connected to the white coating, the large area of the tower is falling, and the yellow orange corrosion is evident.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "connecting flange outer ring distribution",
+    "Key Visual Evidence": "White coating exposes yellow orange markings, surface reflection is rough",
+    "Probable Cause": "Sealing failure of water gas intrusion or coating Construction defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Installation of high-altitude inspection of corrosion depth, temporary corrosion prevention treatment",
+    "Medium- and Long-Term Repair Recommendations": "The whole of the flange is completely removed, and the flange is sealed.",
+    "Follow-Up Inspection Focus": "The same tower other flange and connecting bolts state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

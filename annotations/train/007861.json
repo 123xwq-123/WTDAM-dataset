@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local white wind turbine components, left edge connecting corners with surface damage and orange patches",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or structural intersection",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the left edge of the image, pointed or sliced",
+    "Key Visual Evidence": "White surface layer is dropped, exposing dark/orange matter, suspected underlying material or layer of lead, and irregular traces around",
+    "Probable Cause": "Long-term aging, wind and sand erosion or strikes with foreign objects lead to a decrease in coating adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next periodic inspection to close-up depth of damage and whether the base material is involved",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, re-coat the sealing material after cleaning the surface",
+    "Follow-Up Inspection Focus": "Extensions of the edge and integrity of the edge coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

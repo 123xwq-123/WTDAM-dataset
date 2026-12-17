@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle at the top and hub connections, with a forest background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle and the front end of the hub",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The front of the hub is completely covered with a full-fledged cover area.",
+    "Key Visual Evidence": "Hub center with no flow cover, exposed metal flange face, bolts, holes and dark cavities",
+    "Probable Cause": "Lightning strikes, extreme winds or strikes with foreign objects cause the entire flow cover connection to fail",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, check for moisture in the hub's internal switching system and electrical components",
+    "Medium- and Long-Term Repair Recommendations": "Reinstall or replace the entire flow cover, reinforce the connection structure",
+    "Follow-Up Inspection Focus": "The hub is a transformer system, the nacelle connects the bolts to the hub, the blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

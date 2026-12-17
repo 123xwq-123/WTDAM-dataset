@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wreckage of the broken wind turbine blade was scattered on the grass, with the main beam and the hull shattered.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine blade remains",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade, whole, main beam and full-scale cutting",
+    "Key Visual Evidence": "The main beam is broken apart, the white hull is torn apart, and the internal structure is exposed to the ground",
+    "Probable Cause": "Unable to assess; Further investigation is needed.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closure, cleaning up of debris, tower inspection and damage to infrastructure",
+    "Medium- and Long-Term Repair Recommendations": "The new blade was replaced and detailed tests were carried out on the same batch of machine blade.",
+    "Follow-Up Inspection Focus": "The rest of the blade root, main beam and lightning protection system"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

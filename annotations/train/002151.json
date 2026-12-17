@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade is marked locally on the edge with a thin, dark linear mark on the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface center, linearly distributed, across the width of the part",
+    "Key Visual Evidence": "A clear, deep fine line perpendicular to the edge of the blade on a white surface, characterized by cracks",
+    "Probable Cause": "Fatigue load, manufacturing defects or slight impacts that cause stress concentration to rupture",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Drones are recommended to be set up as soon as possible or close inspection to confirm the depth of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "If the structural cracks require a grinding needle, then only the coating is repaired.",
+    "Follow-Up Inspection Focus": "State of the area and surrounding coating of cracks extending"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

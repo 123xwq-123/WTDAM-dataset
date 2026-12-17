@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The surface of the wind turbine blade is gray, the background is blurred.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected blade surface or edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "The image is extremely blurred and overshadowed by a large area of gray, with no recognizable damage.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The resolution of the image is recommended to be re-shot in high definition without immediate disposal.",
+    "Medium- and Long-Term Repair Recommendations": "The results of the survey were published in the Official Journal of the European Union.",
+    "Follow-Up Inspection Focus": "Complete surface coating and front/back edge structure of the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

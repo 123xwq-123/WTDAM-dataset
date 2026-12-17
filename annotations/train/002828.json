@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower white outer surface locally vertical directed edge coating scraping and erosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is perpendicular to the right edge, with a striped section of cloth and extending downward",
+    "Key Visual Evidence": "White coating rises and falls, exposing the underlying red orange traces and floating traces",
+    "Probable Cause": "The failure of the seal to seal lead to the accumulation of water vapor, causing gap corrosion and coating loss of attachment",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, high-altitude inspections, cleaning of the sedimentary layers and measurement of the remaining wall thickness were carried out.",
+    "Medium- and Long-Term Repair Recommendations": "The coating system is fully decomposed, the coating system is restored, the seal is repaired.",
+    "Follow-Up Inspection Focus": "The corrosion area and surrounding coating expanded, sealing the coating completely"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade root Metallic connecting area local specification, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root metal flange edge welded, locally striped",
+    "Key Visual Evidence": "Gray white coating stripped, exposed yellow orange corrosive metallic base material",
+    "Probable Cause": "Sealing ageing or coating damage caused water vapor to enter the corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, removing coatings, checking seals",
+    "Medium- and Long-Term Repair Recommendations": "Replacing seals and strengthening corrosion resistant coatings",
+    "Follow-Up Inspection Focus": "Yagen connections and coating damaged extension areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

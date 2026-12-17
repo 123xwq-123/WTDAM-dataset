@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange corrosion and coating of metallic components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower external platform edge components",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal edges of the components, distributed in continuous bands",
+    "Key Visual Evidence": "Red orange corrosion products with blue complete coating contrast clear, coating stripping",
+    "Probable Cause": "The water accumulation of the edges of the dust caused the coating to age, the base material to corrode electrochemically",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent inspections to confirm depth of corrosion and thinning of the cutting edge",
+    "Medium- and Long-Term Repair Recommendations": "Re-proof coating after grinding",
+    "Follow-Up Inspection Focus": "Expansion of the edges, welds and connections of the same type of components"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

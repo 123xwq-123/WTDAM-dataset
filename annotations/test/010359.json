@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The trailing edge of the wind-electric blade or the leaf tip region is structural rupture, white sheet is open, material is missing",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge / leaf edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Located on the blade trailing edge/leaf edge, across the intersection",
+    "Key Visual Evidence": "The white-skinned edge of the walls is a large V-shaped gap, with the upper and lower structures separated and disjointed.",
+    "Probable Cause": "Long-term fatigue loads or extreme loads that cause failure of adhesion or material rupture",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately stop, lock the wheels to prevent debris from falling off",
+    "Medium- and Long-Term Repair Recommendations": "Need for unharmed testing, re-examination, or major structural repair of blade",
+    "Follow-Up Inspection Focus": "blade full length, roots connecting and surrounding ground debris"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

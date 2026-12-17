@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower white coating surface metal rings doted defects below",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is a single-pointed, metallic ring along the upper tower",
+    "Key Visual Evidence": "White coating black surface irregular holes or craters with a coating residue on the edges",
+    "Probable Cause": "The resulting defects in the coating are caused by external impact or manufacturing installation defects.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection and clean-up repairs during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of the corrosion of the site and strengthening of coating protection when necessary",
+    "Follow-Up Inspection Focus": "The damage site and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Long striped blue wind power components local surface, background grassland, visible small black spots",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade local surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blue surface center, split-point distribution, very small range",
+    "Key Visual Evidence": "Three to four distinct black spots, suspected of missing surface material",
+    "Probable Cause": "Small strikes of foreign objects in transport, suspension or operation",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to confirm the nature of the spots",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local polishing and repainting",
+    "Follow-Up Inspection Focus": "The stain area and surrounding coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

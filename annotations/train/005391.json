@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-electric structure surface coating stripping and red orange spots",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Image edge intersection and local area, dot-like block distribution",
+    "Key Visual Evidence": "The edges are continuously red orange, the bottom of the gray material is exposed to the nakedness on the left, the bottom of the isolated spots on the right.",
+    "Probable Cause": "Long-term environmental effects lead to coating ageing, base material oxidation corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Removal and addition of preservative coatings",
+    "Medium- and Long-Term Repair Recommendations": "Regular coating inspection, heavy coating when necessary",
+    "Follow-Up Inspection Focus": "Extended corrosion and sealing conditions"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

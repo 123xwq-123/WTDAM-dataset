@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower base flange overlooking, visible ring-shaped erosion and coating falling off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange and transition phase",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Round area of tower base flange and base connections",
+    "Key Visual Evidence": "White coating underneath and flange connecting large area of red orange markings, coating failed",
+    "Probable Cause": "Long term wet environment leading to coating ageing failure, base material erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install tower inspections, measure depth of corrosion and remaining wall thickness",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistant treatment, re-brush coating, strengthen the bottom seal",
+    "Follow-Up Inspection Focus": "Flange bolts, base ring weld and corrosion resistant coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

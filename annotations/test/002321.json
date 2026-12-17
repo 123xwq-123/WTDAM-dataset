@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white metallic component has a surface with the word RDTANK, and a red orange corrosion along the edges of the spine.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The length of the band is about 10-15 cm.",
+    "Key Visual Evidence": "The white coating is removed, the red orange corrosion is evident, the base material oxidizes",
+    "Probable Cause": "The use of a seal to prevent water evaporation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Polishing, brushing and painting of corrosion resistant paints and coatings",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal and re-waterproof if necessary",
+    "Follow-Up Inspection Focus": "The area of the coating and the similar coating of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

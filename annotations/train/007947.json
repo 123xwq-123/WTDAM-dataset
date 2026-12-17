@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "High concrete structure edges locally inscribed with a background of ground vegetation",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower at the top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge banded area",
+    "Key Visual Evidence": "edge yellow lines and gray-white patches, inconsistent with the color of the substrate",
+    "Probable Cause": "Coating ageing, construction marking residues or rain brushing",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection nearby inspection confirmed",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, repaint it during maintenance",
+    "Follow-Up Inspection Focus": "The surface coating of the edges of the intersection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The back of the nacelle is locally inscribed with the tower connecting the area, the background is agricultural land",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles and tail caps",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The back cover of the nacelle connects the tailgate to the tailgate",
+    "Key Visual Evidence": "The interlayer keeps a distinctly black gap, uneven surface texture, and seals of ageing or repair.",
+    "Probable Cause": "Sealing material aged or repaired after coating falls off",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended drone inspection or tower confirmation of sealing status",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is confirmed to be defective, it must be cleaned and re-sealed in case of water entry.",
+    "Follow-Up Inspection Focus": "Nacelles, tail caps, connections and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

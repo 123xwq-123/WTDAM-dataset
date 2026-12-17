@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange patches and scars on the top right edge of the tower",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower is located on the top of the tower (with a nacelle connecting section)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower right edge, near nacelle connections, irregular striped distribution",
+    "Key Visual Evidence": "White coating The surface is markedly reddish-orange in contrast to the surrounding surface, with vertical streaks.",
+    "Probable Cause": "Coating Ageing or mechanical collisions cause local corrosion resistance failure, rain brushing causes corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces, remove coatings, restore corrosion resistance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating attachment, local corrosion resistance repair when necessary",
+    "Follow-Up Inspection Focus": "Red orange area expansion trends and tower welds, flange connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

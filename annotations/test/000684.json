@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind turbine nacelle with the NORDTANK markings on the outer rim, the intersection and the edges are eroded and coated.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle or conductive cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Mainly distributed in the intersection and upper border regions of the NORDTANK characters",
+    "Key Visual Evidence": "Red orange traces spread along the coating, white coating, skin falling off, base material exposed",
+    "Probable Cause": "Coating Ageing or failure of sealing to the seal causes water vapor to enter and cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface cleaning of erosion areas, removal of rubber and brushing of rubber-proof paint",
+    "Medium- and Long-Term Repair Recommendations": "The window period of shutdown is grinding, repainting and overall corrosion resistance coating",
+    "Follow-Up Inspection Focus": "Coating conditions and sealing of the corrosion zone"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

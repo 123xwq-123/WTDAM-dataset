@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade tip area locally inscribed, surface coating, damage and black stripes",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (leaf area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Leaf-edged surface, splintered about 5 cm x 3 cm, black striped about 2 cm long",
+    "Key Visual Evidence": "Gray coating striped patches and a black line mark, edge wear",
+    "Probable Cause": "Environmental erosion or exposure to foreign objects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently, drone or tower inspections have been conducted to confirm the depth of the black trail.",
+    "Medium- and Long-Term Repair Recommendations": "If only the coating is damaged, the coating is grated; if the base material is damaged, the structure needs to be repaired",
+    "Follow-Up Inspection Focus": "Black traces in the leaf edge area expanding and coating falling"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

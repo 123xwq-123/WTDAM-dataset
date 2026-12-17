@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is severely disconnected from the top of the nacelle.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the tower connects the flange to the base of the nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange connects the interface and surrounding cover to the bottom of the nacelle",
+    "Key Visual Evidence": "White outer slit displacement, deep cleavage between flanges, exposed metallic structure",
+    "Probable Cause": "Extreme loading or collapse impact causing connection failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, emergency stop if not collapsed",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged tower sections or nacelle basements, full inspection connecting bolts",
+    "Follow-Up Inspection Focus": "Flange connections, high-intensity bolts, tower welds"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

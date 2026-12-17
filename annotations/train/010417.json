@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connecting points are locally marked with erosion, coating, scratching and suspected cracks on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange adjacent cylinder walls on the left side and rings to the edge of the ribbon",
+    "Key Visual Evidence": "The center of the yellow orange erosion region has a distinct black longitudinal fissure, the edge coating is stripped",
+    "Probable Cause": "Coating failure causes corrosion, stress concentration and cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate installation of the tower to detect the depth of the crack",
+    "Medium- and Long-Term Repair Recommendations": "Repair or local reinforcement, re-proofing",
+    "Follow-Up Inspection Focus": "Other height weld and flange connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

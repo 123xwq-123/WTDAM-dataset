@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower exterior wall black mark near coating, stripping, erosion and fine cracking",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Black letter K on the right and upper, irregularly striped and linear cracks",
+    "Key Visual Evidence": "White coating rises and falls, exposing red orange corrosion, with clear linear cracks on the upper right",
+    "Probable Cause": "External impact or coating aging causes cracking and causing corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean bare metal, temporary anti-fouling treatment",
+    "Medium- and Long-Term Repair Recommendations": "The following are the main features of the product:",
+    "Follow-Up Inspection Focus": "Completeness of the area and surrounding coating, whether the cracks have widened"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

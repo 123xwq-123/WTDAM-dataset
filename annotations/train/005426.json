@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower locally, with coating, stripping, erosion and left-handed, elongated cracks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is distributed along the top of the screen, with a smaller range",
+    "Key Visual Evidence": "Gray-white painted leather rolls, red orange spots, left side fine-length cracks",
+    "Probable Cause": "Environmental ageing and humidity infiltration lead to coating failure, corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the paint and record the location of the cracks during the next maintenance.",
+    "Medium- and Long-Term Repair Recommendations": "High-performance corrosion-resistant coatings thoroughly cleaned and coated",
+    "Follow-Up Inspection Focus": "Extending and extending corrosion and cracking"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

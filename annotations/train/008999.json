@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved local area of wind power components with orange lines and abnormal textures on the edges",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Central linear region of the surface and left marginal localization",
+    "Key Visual Evidence": "The fine orange lines are suspected to be cracked, and the left edge grid texture exposed to coating damage.",
+    "Probable Cause": "Wind ash wear or material aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next close inspection to examine trace properties and marginal damage",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks and coating are found to be damaged, local polishing is done",
+    "Follow-Up Inspection Focus": "Expansion of trace regions and black edge junctions"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

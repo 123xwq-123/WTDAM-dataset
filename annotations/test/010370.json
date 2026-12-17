@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower flange connections locally inscribed with corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The ring connects the corners, the band distribution",
+    "Key Visual Evidence": "Yellow orange markings on the side of the bridge, white coating stripped",
+    "Probable Cause": "Sealing failure leads to water vapor intrusion, coating aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning corrosion, repairing coating, checking seals",
+    "Medium- and Long-Term Repair Recommendations": "Assess the depth of corrosion and strengthen corrosion prevention when necessary",
+    "Follow-Up Inspection Focus": "Flange, bolts, and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

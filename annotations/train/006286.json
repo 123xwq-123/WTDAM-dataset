@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windblade with three circular flares arranged along the edges, with green markings at the bottom",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge (with lightning receptor)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Three circular flares around the base of the flare, especially the green mark below",
+    "Key Visual Evidence": "The flash connector has grey fillers or repair marks on the connecting substrate, and green labels at the bottom.",
+    "Probable Cause": "The resulting damage may be caused by a mine impact or by a coating or a falling old age.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended on-site verification of the meaning of the green mark and verification of the sealing integrity",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, re-coat after cleaning to prevent water infiltration",
+    "Follow-Up Inspection Focus": "Coating and sealing around the receiver"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

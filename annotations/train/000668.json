@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge Adhesive area with a staged deformation and a curved texture",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is tilted along the trailing edge of the blade, covering the area visible to the image.",
+    "Key Visual Evidence": "The central part of the connecting line has a staged, curved texture, and a relative displacement of the upper and lower layers.",
+    "Probable Cause": "Manufacturing bias, transportation of suspension forces or long-term air fatigue",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Detailed close-up inspection and non-damaged detection to confirm internal damage",
+    "Medium- and Long-Term Repair Recommendations": "Structural or corporeal replacement of the silicon according to the results of the test",
+    "Follow-Up Inspection Focus": "The end and the two ends of the extension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

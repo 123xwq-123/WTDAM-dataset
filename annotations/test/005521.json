@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle side blinds, vertical pipes and suspected foreign objects",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior windshield and attached pipes",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Circular and surface of the tube",
+    "Key Visual Evidence": "The right-hand frame of the blinds shows orange traces, and the center of the tube is surrounded by a white band",
+    "Probable Cause": "Long-term outdoor environments lead to coating ageing and wear, causing slight erosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning the top of the nacelle, checking the cause and condition of the pipe straps",
+    "Medium- and Long-Term Repair Recommendations": "Remove the paint and restore the corrosion resistant coating",
+    "Follow-Up Inspection Focus": "The bottom of the pipe is sealed, the inside of the blinds are dusted and corrosive"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

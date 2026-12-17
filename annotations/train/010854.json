@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top cylindrical attachment component to the nacelle's outer flap of the flap details of the connection, visible corrosion scratches",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle is connected to the flange by a pipe",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The flange connects the root and the bottom surface of the nacelle",
+    "Key Visual Evidence": "Flange gaps, yellow orange markings, and base paint damage",
+    "Probable Cause": "Sealing failure of rainfall infusion causing electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up corrosion and paint, check the sealing condition",
+    "Medium- and Long-Term Repair Recommendations": "Re-waterproofed sealing",
+    "Follow-Up Inspection Focus": "Expansion of the flange at the connecting point of erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

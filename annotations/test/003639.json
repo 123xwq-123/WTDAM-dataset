@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows white blade, local edges and a circular cover on the ground, with a grassed shrub background.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade (local) and floor covering",
+    "Component System": "Blade structure; Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the blade is circular, without damage.",
+    "Key Visual Evidence": "The red orange markings on the cover are clearly visible, and the blade is continuously intact in white fur.",
+    "Probable Cause": "Long-term outdoor exposure, lack of maintenance of rainwater erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site verification of the function of the cover plate, de-washing and waterproofing",
+    "Medium- and Long-Term Repair Recommendations": "Inclusion of ground accessories in the regular anti-corruption maintenance plan",
+    "Follow-Up Inspection Focus": "Sealing of the surface, progression of corrosion and blade surface condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

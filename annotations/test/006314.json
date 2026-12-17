@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind structure surface, black stains around the metal cap on the left, grey repair marks on the right",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall repairs door cover and surrounding leather",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal cap edges on the left and vertical stripes on the right",
+    "Key Visual Evidence": "Black erosion hanging around the lid, grey ribbon repair marks on the right",
+    "Probable Cause": "The failure of the seal on the cover leads to rainwater intrusion into the corrosion, and the right side is temporary repair of existing cracks.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the cover, inspect and re-seal the cover around the cover",
+    "Medium- and Long-Term Repair Recommendations": "If internal corrosion requires removal of the corrosion resistance, evaluate the repair and repair quality of the belt",
+    "Follow-Up Inspection Focus": "Sealing and correcting area integrity on the right"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

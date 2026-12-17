@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade Localized curve, black dot defects on the left upper, connecting rods on the right",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade is the back of the body.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is in the upper left, isolated dot shape",
+    "Key Visual Evidence": "Clear black hole or deep pit at the edge, suspected penetrative damage",
+    "Probable Cause": "Strike or lightning strike, need to be confirmed on site",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, close-up inspection was conducted to confirm the depth of the damage",
+    "Medium- and Long-Term Repair Recommendations": "If penetrated, fill repairs and waterproofing",
+    "Follow-Up Inspection Focus": "Whether or not there are cracks around the damage site"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

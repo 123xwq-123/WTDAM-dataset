@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green vegetation ground, non-wind power structural components",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unidentified wind power components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image shows a complete absence of wind turbine towers, blades or foundations.",
+    "Probable Cause": "The problem of wrong angle or image cutting",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-acquire effective monitoring images of the wind power structure",
+    "Medium- and Long-Term Repair Recommendations": "Check the integrity of the camera angles or image transmission of the automatic circuit system",
+    "Follow-Up Inspection Focus": "Identify and film the wind turbine as a whole or critical component"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

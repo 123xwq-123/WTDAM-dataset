@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle back cover is abnormally opened or off, suspended outside the main structure",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back cover of the nacelle/repair platform components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The external cover of the nacelle tail and the support connections",
+    "Key Visual Evidence": "The angle of separation of the cap and nacelle is abnormal, and the support beam is tilted with force",
+    "Probable Cause": "Strong wind fatigue or unlocking causes the connector to fail",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown and alert and arrange for high-level check-in connections",
+    "Medium- and Long-Term Repair Recommendations": "Replace deformed lids and malfunctioning connectors to check structural integrity",
+    "Follow-Up Inspection Focus": "All nacelle exterior seals, full-flow covers and bolts are tight"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

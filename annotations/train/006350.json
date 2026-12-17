@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade white surface local characterization, background grassland, visible gray striped traces and rounded bumps",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and skin",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White surface on the left and center of the image, crossed and longitudinally distributed",
+    "Key Visual Evidence": "The gray striped area is distinctly different in color from the surrounding white coating, and the surface texture is inconsistent.",
+    "Probable Cause": "Repair of traces or manufacture of welded sealants",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to close the area's patch layer",
+    "Medium- and Long-Term Repair Recommendations": "If a layer or cracking is found, the surface is cleaned and repainted",
+    "Follow-Up Inspection Focus": "The gray correction bars with edges and connections to the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

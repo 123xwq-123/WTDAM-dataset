@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle black burning marks on the top and sides, with many people working in the high-volume",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle roof and tower top",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle, the side and the top of the tower, with large vertical hangings",
+    "Key Visual Evidence": "Black smoke ash scars and burning residue, surface coating severe carbonation",
+    "Probable Cause": "Suspected internal electrical fire or lightning strike caused high-temperature burning",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, detailed internal inspection and fire source screening",
+    "Medium- and Long-Term Repair Recommendations": "Cleaning of the burning corrosion layer, unharmed testing of structural strength, repair or replacement of damaged parts",
+    "Follow-Up Inspection Focus": "The nacelle internal electrical system, hydraulic system and tower connecting bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

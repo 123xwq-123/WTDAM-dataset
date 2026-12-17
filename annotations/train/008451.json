@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component locally characterized, with small black spots visible on the edges, background blurred view",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area of component edges, dotted distribution",
+    "Key Visual Evidence": "White coating on the surface of irregular, fine, dark spots",
+    "Probable Cause": "The remains of the sand erosion or insect impact are not known",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate treatment is required and recommended for the next routine inspection to confirm proximity",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged and expanded, local repainting after cleaning",
+    "Follow-Up Inspection Focus": "Integrity and spotting changes in the area coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

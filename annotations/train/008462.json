@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved structures localized with arched dark stripes and black areas at the bottom right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Central arcade area and lower right corner location",
+    "Key Visual Evidence": "The arcade has a varying color band of about 10 cm, with no clear base material erosion around the black attachment at the bottom right corner",
+    "Probable Cause": "coating ageing or surface contamination accumulation, rainwater brushing traces cannot be excluded",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The site verifies the black regional nature of the lower right corner, cleansing the stains and confirming the coating integrity",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be defective, local grinding and painting treatment is performed",
+    "Follow-Up Inspection Focus": "Arcuate traces and changes in the lower right corner of the region, observe if erosion occurs"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

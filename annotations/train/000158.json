@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connecting locally, green box marked as a suspected crack",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower flange on the right side of the surface, bounded area within the green box",
+    "Key Visual Evidence": "The green test box shows fine, long-line marks, and the algorithm marks them as cracks.",
+    "Probable Cause": "Coating ageing cracks or local stress concentration",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be tested, close-up inspection of cracking depth, differentiation of coating or base material",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks in the base material are not damaged, the test evaluation is required, and if the cracks in the coating are damaged, the maintenance is performed.",
+    "Follow-Up Inspection Focus": "The area of the fissure and other parts of the same height of the flange are connected"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

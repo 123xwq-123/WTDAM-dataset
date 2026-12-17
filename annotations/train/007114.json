@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white smooth surface is crossed by a sloping, rough gray surface, and lacks the characteristics of a wind-electric component",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Local structure of the surface",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "White surface continuous, no signs of cracking, corrosion or coating damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The whole structure is recommended to be taken without special arrangement.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping a regular schedule of inspections without having to fix this chart",
+    "Follow-Up Inspection Focus": "The cross-sectional area and surrounding surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

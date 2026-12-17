@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Multiple metal patches on the surface of white cylindrical components, large area of yellow orange corrosion on the right",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or attached tubular components",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linearly distributed axis-linked area of component surface",
+    "Key Visual Evidence": "Multiple metal patches cover the black linear gap, with large yellow orange patches on the right",
+    "Probable Cause": "Fatigue load or malfunction caused by cracks, repaired",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning corrosion, inspection of patches and clearance integrity",
+    "Medium- and Long-Term Repair Recommendations": "Damage-free testing, depth of cracking and recovering corrosion coatings",
+    "Follow-Up Inspection Focus": "Patch edges, black lines extending, erosion extending"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

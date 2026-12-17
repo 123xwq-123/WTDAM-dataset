@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind power component surface coating striped characteristics",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The length of the length of the line is parallel to the side of the spindle, with irregular block distribution",
+    "Key Visual Evidence": "Large area missing from the white surface, edges rising, exposures to the bottom",
+    "Probable Cause": "Long-term UV radiation and rainwater erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently maintained windows for grinding and repainting",
+    "Medium- and Long-Term Repair Recommendations": "If the underlying structure is layered, it needs to be repaired by a needle",
+    "Follow-Up Inspection Focus": "The direction of the cutting edge and stretching of the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower structure edge red orange erosion patches",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower shell panel or connecting flange edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Component level intersection or edge, with continuous block/belt distribution",
+    "Key Visual Evidence": "Red orange iron oxide traces, white coating around the surface",
+    "Probable Cause": "The water or coating on the edges of the building causes the building materials to corrode.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface defrosting and brushing with anti-fouling paint and paint",
+    "Medium- and Long-Term Repair Recommendations": "Evaluate the surrounding coating, where necessary, large area heavy corrosion resistance coating",
+    "Follow-Up Inspection Focus": "Expansion of erosion zone and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

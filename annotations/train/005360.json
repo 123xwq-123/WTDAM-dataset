@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metallic surface with black TANK, red orange corrosion in the lower right corner",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the metal wallboard (with a badge)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local minor ranges on the lower right of the letter K",
+    "Key Visual Evidence": "Red orange spots and white coating: stripped, exposed base material",
+    "Probable Cause": "Coating Ageing or extreme friction causes protection to fail, and water infiltration to oxidize",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, removal of the coating when maintained",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating for strength attachment, evaluate the overall corrosion resistance life",
+    "Follow-Up Inspection Focus": "Expansion of erosion and adjacent connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

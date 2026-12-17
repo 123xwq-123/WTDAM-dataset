@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White-grey, monochrome yellow orange spots on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower shell panel (suggested)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is monolithic on the right, with a very small range",
+    "Key Visual Evidence": "The center is dark, surrounding irregular spots of yellow orange tint",
+    "Probable Cause": "Small impact or coating defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance, close-up inspection and repair of coating",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, locally polish the paint",
+    "Follow-Up Inspection Focus": "The spots are expanding, the surrounding coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

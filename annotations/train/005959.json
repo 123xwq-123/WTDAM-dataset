@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower flange connecting points with yellow markings and silver temporary repair materials",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange connects gaps and surrounding surfaces, repairing area about 30-50 cm",
+    "Key Visual Evidence": "Yellow orange traces and silver gray ribbon repairs",
+    "Probable Cause": "The failure of the seal caused the invasion of water vapor to cause corrosion, temporary blockage treatment",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean up the sludge, check the temporary fixing strength, confirm no leakage",
+    "Medium- and Long-Term Repair Recommendations": "Remove temporary repairs, remove corrosion, re-seal and restore coating",
+    "Follow-Up Inspection Focus": "Flange connecting gaps, repair area and surrounding coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

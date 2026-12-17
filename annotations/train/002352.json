@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally inscribed wind turbine nacelle exterior side of wind turbine, visible brand name and background lawn",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area below the red logo on the nacelle side and to the left of the NOR letter, limited in scope",
+    "Key Visual Evidence": "The white paint irregularly fell off, and the exposed dark bottom showed red orange traces hanging",
+    "Probable Cause": "coating ageing or slight impact causing peeling, corrosion after exposure to the bottom",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Included in recent maintenance plans, de-washing and repainting",
+    "Medium- and Long-Term Repair Recommendations": "Check if the damaged area is in water and perform structural repairs and re-spray corrosion protection if necessary",
+    "Follow-Up Inspection Focus": "The extent of erosion of the damaged area and the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

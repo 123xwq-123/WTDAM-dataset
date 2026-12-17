@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange large area of yellow orange irregular area on the right side of the connecting point and bolts on the left side of the protective cover",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Image of the surface of the cylinder on the right side, adjacent flange intersection, large area distribution",
+    "Key Visual Evidence": "Yellow orange irregular patches, in stark contrast to white coating, with markedly stripped edges",
+    "Probable Cause": "coating aging failure to corrode base materials, or seal off unsound water gas/oil contamination",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close inspection, cleaning of surfaces and assessment of corrosion depth as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "The entire anti-corrosion re-coating and leakage source was cleared",
+    "Follow-Up Inspection Focus": "Expansion of corrosion, flange, sealant and bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

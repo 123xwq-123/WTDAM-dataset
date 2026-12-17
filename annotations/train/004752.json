@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade Local white surface, right edge back edge, grassland background, with a slight black dot",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (local)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No obvious damage is visible.",
+    "Key Visual Evidence": "Black spots are extremely small, without cracks, deformations or coating",
+    "Probable Cause": "I can't tell you what it is (maybe dirt or noise)",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The company is also responsible for the maintenance of the infrastructure.",
+    "Medium- and Long-Term Repair Recommendations": "Next round of inspection, close-up to confirm the nature of the black dot",
+    "Follow-Up Inspection Focus": "Black dot position and completeness of the rear edge of the structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

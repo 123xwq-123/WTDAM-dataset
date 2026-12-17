@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white nacelle with the NORDTANK label on the outside of the hull, with red orange corrosion on the edges",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle is distributed in a banded manner, with the edges of the sides of the outer rim intersecting",
+    "Key Visual Evidence": "White coating exposes red orange erosion, traces of the paint extend along the edges, and some of the paint surface is bubbling",
+    "Probable Cause": "coating aging or failure of sealing, water vapor invasion causing corrosion of metal base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the depth of erosion and sealing during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "Decomposition of corrosion zones and re-sealed coatings",
+    "Follow-Up Inspection Focus": "The extent of the erosion area, surrounding seals and seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

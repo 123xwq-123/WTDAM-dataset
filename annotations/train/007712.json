@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windscreens are located on the edge of the windmill, with dark spots on the edge of the windmill.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacellar outer rim or structural fitting",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edge of the pit is smaller, pointed and wide.",
+    "Key Visual Evidence": "The edges of the white coating are irregular dark spots on the edges, which disrupt continuity",
+    "Probable Cause": "Strike or coating aging displacement",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recording location, near-distance confirmation and cleaning during next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If exposed, local polishing paints prevent corrosion from spreading",
+    "Follow-Up Inspection Focus": "Complete coating of the edge and other impact areas along the edge"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

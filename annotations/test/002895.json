@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the area connecting the cylinder to the back of the nacelle",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle back cover or the transmission chain cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right-hand side of the white cylinder's bottom circle",
+    "Key Visual Evidence": "The cylinder has a distinct yellowish-orange stripe at the bottom, which is clear in contrast to the white coating.",
+    "Probable Cause": "Failure of sealing causes oil leakage to absorb dust or rainfall accumulation causing erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection focuses on trace properties, whether the observation has expanded after cleaning",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, the coating must be removed; if oil leakage requires a replacement seal",
+    "Follow-Up Inspection Focus": "The sealing status of the cylinder bottom and whether there are droplets on the ground"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

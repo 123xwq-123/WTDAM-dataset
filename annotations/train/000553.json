@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade Structural damage and coating abnormalities at the root and top of the nacelle",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade root and the top area of the nacelle",
+    "Component System": "Blade structure; Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Structural deformation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left side of the blade root flange near the top of the nacelle",
+    "Key Visual Evidence": "blade surface black vertical cracks, nacelle outer plates rise apart, the root is yellow orange",
+    "Probable Cause": "Extreme loads, fatigue or lightning strikes",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown and lockout of the site, preventing debris and water entry",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade or nacelle coatings, complete structural scarring",
+    "Follow-Up Inspection Focus": "The screw is a type of electrical connector."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

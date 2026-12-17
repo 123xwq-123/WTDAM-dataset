@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Rectangular metallic cover on the white structure surface, with black smoke haze marks on the top and around",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Repair of the lids",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge and upper surface of the cap, distributed in a dispersive manner",
+    "Key Visual Evidence": "Black smoke from the top of the lid contrasts strongly with the white surface, where the surface of the lid is darkened.",
+    "Probable Cause": "Suspected electric arc or electrical fault fumigation, need to be verified on site",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site tower inspection, smoke detection and internal power failure",
+    "Medium- and Long-Term Repair Recommendations": "Repair coating, inspect minefield grounding systems, replace cover plates or re-sealed if necessary",
+    "Follow-Up Inspection Focus": "Electrical connections inside the lid, sealing and new smoke traces around the lid"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

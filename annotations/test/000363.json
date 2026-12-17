@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade Locally characterized, a row of tight and dark traces along the edge, background blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or front edge protective structure",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the tight connector line, locally visible",
+    "Key Visual Evidence": "Dark irregular fine lines along the fastener, suspected of a fracture or malfunction of the substrate layer",
+    "Probable Cause": "Air fatigue or installation stress concentration",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Next round of close-up photos confirm the depth of the crack",
+    "Medium- and Long-Term Repair Recommendations": "If the structure cracks are identified as needing to be reinforced, then the coating is corrosion-proofed",
+    "Follow-Up Inspection Focus": "Concentrated connector area and surrounding membrane expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

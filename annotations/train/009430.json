@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coated metal surface bolts with various yellow orange corrosion patches connecting",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel or flange connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Bolt in the image, distributed in a dot-like manner around the connection point",
+    "Key Visual Evidence": "bolts Yellow orange markings on the head and around the coating",
+    "Probable Cause": "Sealing or coating aging causes water vapor to enter and cause electrical and chemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating and paint to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Check the same type of connection point coating, overall preservation when necessary",
+    "Follow-Up Inspection Focus": "The height of the bolts and the state of the flange surface coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade: white surface, with vertical color traces at the edges of the blade",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade (front edge or cross-mode area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution of the intersection of the edges of the components",
+    "Key Visual Evidence": "The edges are dark/yellow orange in vertical traces, contrasting with the surrounding coating.",
+    "Probable Cause": "Long-term exposure to coating causes aging or accumulation of impurities",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The government has also announced that it will continue to monitor the operation without immediate intervention.",
+    "Medium- and Long-Term Repair Recommendations": "Clean and inspect coating for next regular inspection",
+    "Follow-Up Inspection Focus": "The state of the coating and extension area of the edge intersection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

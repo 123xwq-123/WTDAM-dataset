@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green-leaning long-band wind power components, black spots on the surface, and damaged edges in the blue background",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or attached components",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges of the upper left edge of the component and the surface spots",
+    "Key Visual Evidence": "The edge of the rim is irregularly shaped, with distinct black spots on both surfaces",
+    "Probable Cause": "Strike or installation damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Drones are being deployed for close inspection to confirm depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If structural damage is confirmed, it needs to be repaired to prevent expansion",
+    "Follow-Up Inspection Focus": "End damage and surface black spots"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

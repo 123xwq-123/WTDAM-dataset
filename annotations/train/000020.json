@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower and blade collapsed, structure completely shattered",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower and blade",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is broken in the lower part of the tower.",
+    "Key Visual Evidence": "The tower is clearly broken apart, blade scattered debris on the road and grass.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Blocking sites, cleaning up debris, preventing further disasters",
+    "Medium- and Long-Term Repair Recommendations": "Investigation of accidents, demolition of wreckage and assessment of the risks of the aircraft of the same model",
+    "Follow-Up Inspection Focus": "Infrastructure and surrounding geological conditions"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

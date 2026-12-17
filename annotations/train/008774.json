@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray metal surface is locally marked with orange markings on the edges of the lower right corner of the grating.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle outer shell or heat-exhausted coating board",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Bolt/pin connections in and around the lower right corner, range limits",
+    "Key Visual Evidence": "Yellow orange spots and water markings around the connectors",
+    "Probable Cause": "Sealing failure or coating damage caused by water intrusion causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of close inspection confirms depth of erosion",
+    "Medium- and Long-Term Repair Recommendations": "Grinding and re-spraying of corrosion-resistant coating",
+    "Follow-Up Inspection Focus": "The sealing and coating integrity of the connector"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

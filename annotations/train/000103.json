@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine overturned, tower roots ruptured, blade shattered, nacelle touched ground",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine (tower, blade, nacelle, base) is the main wind turbine.",
+    "Component System": "Tower structure; Blade structure; Nacelle structure; Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower, the base, the blade, the nacelle and the base connections",
+    "Key Visual Evidence": "The tower broke from its roots, lying on the ground, the blade shattered, the nacelle touched the ground, the base connection destroyed.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, assessment of the stability of the wreckage, disconnection of power grid",
+    "Medium- and Long-Term Repair Recommendations": "Demolition of wreckage, accident investigation, re-evaluation of towers and infrastructure design",
+    "Follow-Up Inspection Focus": "Attention to the status of the base and tower connections of the batch and prevent similar accidents"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

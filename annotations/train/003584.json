@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower, ground, grassland, power box and pipeline",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Ground piping and electrical cabinets",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Surface and connections of ground blue metallic pipes",
+    "Key Visual Evidence": "Red orange spots on the surface of the pipeline, color imbalances in coating, local absence",
+    "Probable Cause": "Long-term exposure to humid outdoor environments, lack of maintenance",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Weed cleaning, on-site inspection of the corrosion depth of pipes and coating condition",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion coating after coating, and replace severe corrosion sections when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the corrosion of the pipes, sealing of the electrical boxes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

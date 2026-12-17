@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows the white surface of the wind-electric blade, background grassland, and traces of grey bands and spots visible perpendicular to the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the blade, localized banding and splinter regions",
+    "Key Visual Evidence": "The white base is markedly gray longitudinal banded and rectangular patches, coating missing or falling off",
+    "Probable Cause": "Environmental ageing, rainwater erosion or failure of pre-existing repair materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to clean the coating and check if the area of the fall is expanded.",
+    "Medium- and Long-Term Repair Recommendations": "Worn out damaged coating, re-sprayed corrosion protection layer",
+    "Follow-Up Inspection Focus": "Exposure to base material on the skin, expansion and edges of gray patches"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

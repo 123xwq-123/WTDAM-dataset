@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top is inscribed with the brand name NORDTANK, metal mesh caps open and drop, with red spots on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top metal mesh plate and surrounding area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle rear cover and its locking mechanism area",
+    "Key Visual Evidence": "Metal mesh caps are not closed downward, separated from the nacelle material, visible anti-slip and internal thermal insulation",
+    "Probable Cause": "Failure of maintenance facilities that are not restored or locked",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site inspection and localisation of the lock pads to confirm lock lock status",
+    "Medium- and Long-Term Repair Recommendations": "If the locking device is damaged, it needs to be replaced, the strength and sealing of the chain is checked",
+    "Follow-Up Inspection Focus": "Nacelles top all sealing and locking facilities perfect"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

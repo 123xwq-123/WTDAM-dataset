@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally characterized edges of wind turbines, visible in rough white banded areas",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White-belted area at the edge of the component",
+    "Key Visual Evidence": "The edges are visible in a white irregularly rough strip, with a clear contrast to the smooth surface",
+    "Probable Cause": "Long-term wind erosion or coating aging",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will be with high-resolution cameras focused on the area.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean and repair locally",
+    "Follow-Up Inspection Focus": "The other edges of the same blade and the corresponding position of the symmetrical blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

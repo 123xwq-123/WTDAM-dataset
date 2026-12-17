@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine with a curved surface, yellow orange markings on the bottom of the turbine, black spots on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle outer covering or full flow cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area of the bottom arc connections and the surface black dot of the fragment",
+    "Key Visual Evidence": "Yellow orange water markings, several black craters or drop points on the surface",
+    "Probable Cause": "Failure of sealing causes water vapor to enter corrosion, coating aging and minor strikes of foreign substances",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next close-up inspection of the depth of erosion and the nature of black spots",
+    "Medium- and Long-Term Repair Recommendations": "Remove the coating and re-coat the corrosion resistant paint, re-seal the coating",
+    "Follow-Up Inspection Focus": "Expansion of corrosion at the intersection and surface coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

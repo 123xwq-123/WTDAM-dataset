@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower base white surface left red orange corrosion or coating stripping",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower outside the wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical stripes on the left edge of the image",
+    "Key Visual Evidence": "White coating, irregular edges, red orange patches and floating",
+    "Probable Cause": "Environmental humidity causes coating to corrode after failure of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent cleaning and repairing coatings",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of the overall underlying corrosion resistance and complete maintenance when necessary",
+    "Follow-Up Inspection Focus": "weld and coating damage changes around"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

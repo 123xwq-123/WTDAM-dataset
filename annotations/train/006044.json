@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind structure surface linear traces of the wind, background grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower surface localization, linearly curved distribution",
+    "Key Visual Evidence": "White surface with a viscous, dense, and dense gap that shows material separation",
+    "Probable Cause": "Fatigue load or extreme impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, close-up inspection to confirm depth of cracks and internal damage",
+    "Medium- and Long-Term Repair Recommendations": "Structural reinforcement or component replacement based on the results of the test",
+    "Follow-Up Inspection Focus": "Spine expansion and stress concentration areas around the cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

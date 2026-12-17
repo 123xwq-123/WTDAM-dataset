@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle and blade are in suspension mode",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacel and Blade",
+    "Component System": "Nacelle structure; Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "blade leading edge and smooth surface, nacelle outer sheath intact",
+    "Probable Cause": "The first is the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil\" (Curveil) which is the main part of the \"Curveil)",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Specify the operation of the suspension, close the nacelle after operation",
+    "Medium- and Long-Term Repair Recommendations": "No special recommendations",
+    "Follow-Up Inspection Focus": "The Nacelles, the locking mechanism, the blade root, the connection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

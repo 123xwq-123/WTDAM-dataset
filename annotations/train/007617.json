@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade edge large area coating falling, exposing the inner fiber layer",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade edge long-barred distribution, occupying a prominent position in the upper left of the image",
+    "Key Visual Evidence": "Large area missing from the white surface, exposed to yellowish-orange internal fibrous layer, irregularly torn edges",
+    "Probable Cause": "Long-term air erosion or strikes with foreign objects that cause a failure of surface protection",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean air and temporary sealing protection as soon as possible to prevent water vapour from entering",
+    "Medium- and Long-Term Repair Recommendations": "Repair of professional composites, restoration of air outer form and enhanced protection",
+    "Follow-Up Inspection Focus": "The damage is widening and new cracks are emerging around the dam"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

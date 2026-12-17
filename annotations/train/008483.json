@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray white tower has a circular enclosure, green markings and yellow orange floating stains on the surface.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower pipe/wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The circle is distributed along the direction of gravity, below and at the edge of the blockage.",
+    "Key Visual Evidence": "Yellow orange floating stains suspected of water or moisture traces, coating integrity questionable",
+    "Probable Cause": "bolts Hole seal not tightly corrosive inside the water or coating aging damage",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site cleaning of the filters and inspection of the blockages and coating integrity",
+    "Medium- and Long-Term Repair Recommendations": "If internal corrosion or cracking is found, waterproofing is performed",
+    "Follow-Up Inspection Focus": "Yellow orange foam sources and green-labelled area coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

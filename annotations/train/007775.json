@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade edge locally inscribed, visible irregular small protrusions or spots",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade edge (front or back edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The location of the component edges, scope limits",
+    "Key Visual Evidence": "The edges are visible with several small rises or black spots, which disrupt smoothness.",
+    "Probable Cause": "Wind and sand erosion or material aging lead to wear of the coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Regular patrol and continuous observation of changes in spots",
+    "Medium- and Long-Term Repair Recommendations": "Local cleaning and repainting for the next periodic maintenance",
+    "Follow-Up Inspection Focus": "The edge area coating integrity and spotting spread"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

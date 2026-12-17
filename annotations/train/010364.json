@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle is inscribed on the back of the full-flow cap, showing surface corrosion and coating defects.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles / Full flow cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Connecting areas, fragmented distribution of bolts and bolts",
+    "Key Visual Evidence": "White coating dropped, exposed to base material and red orange markings",
+    "Probable Cause": "Environmental exposure to coating causes aging and corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface de-washing and repainting for subsequent maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Check coating compatibility, repaint when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the sealing and corrosion of aluminum"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

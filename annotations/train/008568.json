@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower shell panel shows yellow orange markings on the edges of the tower.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the linear axis",
+    "Key Visual Evidence": "The surrounding coating is clear in contrast to the surrounding coating.",
+    "Probable Cause": "The failure of the sealing or coating caused the water vapor to enter the water.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the site during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "Remove and re-brush corrosion coating",
+    "Follow-Up Inspection Focus": "The coating of the coating is complete and corrosive"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

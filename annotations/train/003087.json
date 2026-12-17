@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Left edge corrosion and coating damage to wind power components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel edge or intersection",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical edge on the left side of the image, stripped down",
+    "Key Visual Evidence": "Red orange corrosion product stacking, white coating large area stripped",
+    "Probable Cause": "The failure of the edge seal or mechanical damage to the coating, causing damage, and the invasion of water vapor causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and add anti-fouling paints and face paints",
+    "Medium- and Long-Term Repair Recommendations": "Check the edge seal and add waterproof seals when necessary",
+    "Follow-Up Inspection Focus": "Extended depth and horizontal corrosion connectivity status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle exterior wallpaper, white body and black style",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The name of the company is \"Castle\"",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The curved, splattered surface of the image below the right and below the middle",
+    "Key Visual Evidence": "White paint rises and falls, exposing the gray-white base of the bottom",
+    "Probable Cause": "UV ageing or wind erosion causes coating to decrease its adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, clean and repaint at the next regular maintenance",
+    "Medium- and Long-Term Repair Recommendations": "After grinding the coating, re-brush the corrosion-resistant paint",
+    "Follow-Up Inspection Focus": "coating whether the damaged area has widened or eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

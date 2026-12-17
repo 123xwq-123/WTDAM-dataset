@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is white with horizontal linear traces on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's exterior wall is horizontal, with two traces of the tower.",
+    "Key Visual Evidence": "The image of the walls is a small, dark crack and a long, arched crack, with a clear edge.",
+    "Probable Cause": "Manufacture of split-line modules or transport installation of collisions",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Medium"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, close-up inspections have been conducted to confirm the depth of the cracks.",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks need to be repaired with a replacement coating, if only the coating is damaged, then the replacement is a preservative.",
+    "Follow-Up Inspection Focus": "Cracks extending direction and surrounding tower welds"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

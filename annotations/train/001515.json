@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle tail full flow cover close-up, background grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle is a full-fledged tail cover.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle tail is distributed sparse-pointed above the surface and side of the flow cover",
+    "Key Visual Evidence": "White paint, irregular dark patches, craters and paint, rough edges",
+    "Probable Cause": "Local coating caused by strikes or collisions Failed",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site inspection confirms depth of damage, cleaning, grinding and repairing paint corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Check the impact source, assess the base material when repainted, and strengthen the protection if necessary",
+    "Follow-Up Inspection Focus": "Focus on coating, expansion, corrosion and cracking of base materials"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

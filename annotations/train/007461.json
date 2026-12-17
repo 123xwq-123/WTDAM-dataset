@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface Local characterization, background blurred natural landscape",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image below is a small, spatial distribution.",
+    "Key Visual Evidence": "There are 2-3 irregular black spots on the white smooth surface",
+    "Probable Cause": "Small strikes or ice-clashes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection will be closer to the damage.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, locally polish the paint to prevent water infiltration",
+    "Follow-Up Inspection Focus": "Changes in the coating state of the area and surrounding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

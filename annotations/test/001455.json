@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The back and top of the nacelle, surface visible corrosion and coating falling off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the back of the nacelle, with the NORD sign above, is a long-barred distribution",
+    "Key Visual Evidence": "White coating large area stripped, red orange markings evident, edges irregular",
+    "Probable Cause": "Long-term outdoor environment causes coating aging failure, underlying material erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Included in the recent plan for surface cleaning and preservation repairs",
+    "Medium- and Long-Term Repair Recommendations": "After the complete removal of the coating, spray the anti-corrosion coating again, and check the nacelle's water resistance.",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone and moisture in the corresponding position inside the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

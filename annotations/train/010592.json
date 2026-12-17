@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine blade trailing edge with the tower locally inscribed, the background is grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge and tower locations",
+    "Component System": "Blade Structure/Tower Structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top surface of the tower on the right",
+    "Key Visual Evidence": "Irregular gray patches with white coating around them",
+    "Probable Cause": "Long-term environmental exposure or slight friction causes the coating to fall off",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface and close inspection of the patches to confirm the extent of damage to the coating",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs will be made the next time it is maintained.",
+    "Follow-Up Inspection Focus": "blade trailing edge, adhesive coating and tower coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

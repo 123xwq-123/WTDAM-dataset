@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White background surface with red orange and gray blue irregular patches",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower surface coating",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the image in the center and left",
+    "Key Visual Evidence": "Grey-blue underlying exposure and red-orange oxide buildup",
+    "Probable Cause": "Coating caused by environmental erosion or foreign-force damage to the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended on-site verification of damage scale, cleaning of corrosion and repainting",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of overall corrosion resistant coating life, local corrosion resistance when necessary",
+    "Follow-Up Inspection Focus": "Coating around the damage site Adhesive and corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

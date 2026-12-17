@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blade with black dot damage on the local surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top left of the image, spotted isolated distribution",
+    "Key Visual Evidence": "Black dot crater holes, dark in the center, dim on the edges, visible scars and lack of material",
+    "Probable Cause": "Suspected lightning strikes or high-speed alien impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deploy a tower or drone to inspect the depth of damage from close range",
+    "Medium- and Long-Term Repair Recommendations": "Surface repair or lightning protection system based on the results of the inspection",
+    "Follow-Up Inspection Focus": "The damage point and the surrounding area cracks expand or subdivide"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

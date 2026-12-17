@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray area is flat with a small amount of grass at the bottom.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or blade surface",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface is uniform in color and only a few small spots are not enough to be considered damaged",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the image is not a special arrangement, and that the image is clearer.",
+    "Medium- and Long-Term Repair Recommendations": "Maintaining a regular inspection schedule",
+    "Follow-Up Inspection Focus": "Surface coating with no signs of wear or erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

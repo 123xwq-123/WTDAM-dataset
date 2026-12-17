@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two metal trusses on the grass, the left tower completely overturned and the right tower upright",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower is a metal truss tower (presumably a wind tower or lightning tower)",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire structure and base connections of the grid on the left",
+    "Key Visual Evidence": "The left-hand tower is parallel to the ground, contrasting sharply with the right-hand vertical tower",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout to confirm if the collapse structure is electric or life threatening",
+    "Medium- and Long-Term Repair Recommendations": "Demolishing damaged components, investigating the causes of the collapse, evaluating reconstruction or reinforcement schemes",
+    "Follow-Up Inspection Focus": "Base anchorage, surrounding cable channel and connection node"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

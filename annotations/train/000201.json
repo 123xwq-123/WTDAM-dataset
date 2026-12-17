@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine collapses, tower breaks, blade splits, foundation with black burning marks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine (tower, blade, nacelle, base) is the main wind turbine.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Ablation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's roots rupture to the center, the blade breaks apart, the nacelle and the base surface burn",
+    "Key Visual Evidence": "The tower is completely folded, blade detached from the hub, the base platform has a large area of black scratches.",
+    "Probable Cause": "Suspected fire or structural fatigue caused the tower to collapse after failure, specific investigation needed",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closures, environmental risk assessment, and disposal of debris",
+    "Medium- and Long-Term Repair Recommendations": "Dismantling of the aircraft, analysis of the roots of the accident and re-evaluation of the design of the same model",
+    "Follow-Up Inspection Focus": "Infrastructure and surrounding soil, groundwater conditions"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "surface of the top or bottom of the tower nacelle, visible horizontal cracks and local erosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle, the outside of the basement.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "External surface extends horizontally, near-loop connecting",
+    "Key Visual Evidence": "Clear black line cracks, painted surfaces around and eroded",
+    "Probable Cause": "Fatigue load or stress concentration causes surface cracking, then coating damage, base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "As soon as possible, arrange for near-damaged detection (magnetic powder or penetration scans) to confirm the depth of the cracks.",
+    "Medium- and Long-Term Repair Recommendations": "The results of the tests were used to grind, weld, reinforce and repair corrosion resistance.",
+    "Follow-Up Inspection Focus": "The area of the cracks extending, the weld and the flange connecting surfaces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

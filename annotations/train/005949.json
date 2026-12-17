@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower flange connections corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is a circular, banded, interlocking area",
+    "Key Visual Evidence": "The edges of the coating are irregularly eroded, with the edges of the coating being pale brown.",
+    "Probable Cause": "Failure to seal lead to water vapor infiltration and metal substrate corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, assessing depth of corrosion, temporary corrosion prevention treatment",
+    "Medium- and Long-Term Repair Recommendations": "Re-coating and optimized sealing after complete removal",
+    "Follow-Up Inspection Focus": "The flange erosion expansion and bolts state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

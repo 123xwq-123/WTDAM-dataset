@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White painted surface with local markings at the intersection of black sealing bars, visible yellow orange markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel, where to be found",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The black seal is distributed in bands underneath the bands.",
+    "Key Visual Evidence": "Yellow orange trail marks, left painted bottom exposed to dark",
+    "Probable Cause": "The failure of the sealing caused water to leak and caused corrosion under the coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean corrosion zones, local corrosion-resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Inspect and repair the sealing structure to prevent water from leaking again",
+    "Follow-Up Inspection Focus": "Extended extent of corrosion and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

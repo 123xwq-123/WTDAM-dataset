@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-powered structure edge connecting rod visible material damage",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge is attached",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution in a pointed or short-barred manner",
+    "Key Visual Evidence": "The wire is visible as a ruptured gap, white substrate material exposed, coating falling off",
+    "Probable Cause": "Fatigue load or failure of the adhesive process causing cracks",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently arranged drones or close-up inspections to confirm the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If there are cracks in the shallow layer, the need to repair the needle; if there are structural layers, it needs to be reinforced.",
+    "Follow-Up Inspection Focus": "The joint extends the area and the symmetrical side surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

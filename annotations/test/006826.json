@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A row of white triangle flow generators, with two rectangular dark colors missing",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The current generators array",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left and right sides of the middle row",
+    "Key Visual Evidence": "White triangular wing fragments missing, exposing deep bottom remains",
+    "Probable Cause": "Adhesive ageing or slight excess force causing fall",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance, close-up inspection and repair",
+    "Medium- and Long-Term Repair Recommendations": "Inspection of the batch adhesive process and strengthening when necessary",
+    "Follow-Up Inspection Focus": "The same blade, other flow generators and adjacent blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

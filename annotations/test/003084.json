@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Details of the top cylindrical attachment to the top cover",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle, the bottom of the attached facility",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The cylinder base and the top of the nacelle are connected by a ring area and metal bands",
+    "Key Visual Evidence": "Sealing crack, edge coating stripped, orange patches on the surface of the ribbon",
+    "Probable Cause": "UV ageing and rainfall accumulation lead to seal failure and metal corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time we maintain, we check the seal and clean the corrosion.",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistant and re-sealed",
+    "Follow-Up Inspection Focus": "Sealing integrity and erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

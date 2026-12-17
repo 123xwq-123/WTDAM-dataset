@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower below white surface, rings of black lines near the intersection",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower cylinder (below)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower is a short, narrow linear distribution near the lower ring to weld",
+    "Key Visual Evidence": "White coating on black line opening, edge clear, disrupting coating continuity",
+    "Probable Cause": "Wind load fatigue or welding defects that cause stress concentration",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site close-up inspection and intact detection to confirm depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If there are structural cracks, polish the filling and strengthen the fatigue monitoring",
+    "Follow-Up Inspection Focus": "Ring to weld, door frame surroundings and stress concentration area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

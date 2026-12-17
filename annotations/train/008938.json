@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white coating surface of the wind turbine is a vertical stripe repair area, visible fibrous weaving textures and black sealing on both sides, with water pearls on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Perpendicular to the striped area, across the image above and below, about 1/3 of the width of the component intersection",
+    "Key Visual Evidence": "Yellow mesh-shaped fiber textures exposed, black sealed ribbon on both sides, water-beaded surface",
+    "Probable Cause": "The surface protection layer is aged or fallen off after repairs to the original structure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface, check the black seal edge to see if it's clean and clear of any contamination",
+    "Medium- and Long-Term Repair Recommendations": "Washing areas, re-coating the clothes or preservative coating",
+    "Follow-Up Inspection Focus": "Fixed area margin seals and fiber layering"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

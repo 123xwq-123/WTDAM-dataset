@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coating with a local inscription, visible surface coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-sided curved area, irregularly plaque-shaped, smaller area",
+    "Key Visual Evidence": "The white paint surface is falling off, exposing gray material at the bottom, and the edges are not neat",
+    "Probable Cause": "UV radiation ageing, wind and sand erosion or slight impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, clean and repaint next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attach force, and apply heavy coating when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the damaged area and signs of cracks and corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

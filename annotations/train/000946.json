@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade root cylinder segment repair belt and its black cracks on top",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root cylinder segment ring shape repair belt area",
+    "Key Visual Evidence": "Repair of the central black linear cracks through the repair layer",
+    "Probable Cause": "Structural fatigue or malfunction of repair materials",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, tower inundation, depth of cracks detected",
+    "Medium- and Long-Term Repair Recommendations": "The structure of the blade is assessed based on the results of the test.",
+    "Follow-Up Inspection Focus": "Cracks extend length, width and repair edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical components locally, black ring-like sealing bands, yellow orange hanging and fine cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower flange connecting area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The region between the black ring band and the right side, with a line of cracks",
+    "Key Visual Evidence": "Yellow orange water is visible, the edges of the black seal are uneven, and fine linear cracks are visible on the right side.",
+    "Probable Cause": "Sealing failure in water causes internal corrosion to emerge, coating aging cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up surface traces, close inspection of cracking depth and sealing condition",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion-resistant treatment, cracking or local reinforcement, and re-sealed",
+    "Follow-Up Inspection Focus": "The scaling of cracks, the expansion of the erosion range, the state of the sealing edge of the band"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

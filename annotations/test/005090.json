@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower external walls local coating damage and metal connections corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall and external metal connectors",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower exterior walls, irregularly banded around the connecting elements",
+    "Key Visual Evidence": "White coating missing yellow underlying, gray metallic support black corrosion texture and paint surface cracking",
+    "Probable Cause": "Coating due to ageing or mechanical damage, corrosion of connectors caused by environmental exposure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent arrangements for surface cleaning, defrosting and corrosion prevention paints",
+    "Medium- and Long-Term Repair Recommendations": "Check the tightness of the connectors and optimize sealing waterproofing measures",
+    "Follow-Up Inspection Focus": "The connector coating around the scraping expands and erodes deep"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

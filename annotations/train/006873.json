@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Irregular dark scratches and scratches on the surface of gray-white components",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower or blade surface",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left and central areas of the image, scattered distribution",
+    "Key Visual Evidence": "The surface is visible with several dark linear scratches and dot-like coating.",
+    "Probable Cause": "External friction, impact or maintenance damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection will be close-up inspection of the coating and the base material.",
+    "Medium- and Long-Term Repair Recommendations": "If the base material is exposed, timely preservation repairs are required and otherwise regular maintenance is included.",
+    "Follow-Up Inspection Focus": "Signs of non-corrosive expansion at the edges of the scratches"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

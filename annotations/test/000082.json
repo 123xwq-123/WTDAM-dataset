@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle is severely burned, the shell is damaged, the interior is exposed",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle outer cover (whole cover) and the blade root",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top and back of the nacelle, where the blade root connects",
+    "Key Visual Evidence": "Carbonation of the exterior of the building, melting of the building, white remains, structural nudity",
+    "Probable Cause": "Lightning or internal power failure that causes fire",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Emergency stop, lockout, confirm fire source extinguishment, prevent fall",
+    "Medium- and Long-Term Repair Recommendations": "Replacing nacelle coatings and internal damaged parts to investigate the cause of the fire",
+    "Follow-Up Inspection Focus": "The nacelle, the internal electrical system, the transmission chain, the tower connecting the flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

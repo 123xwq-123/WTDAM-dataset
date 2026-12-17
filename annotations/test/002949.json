@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coated surface locally printed, vertical straight, coating falling off and bottom corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left-handed connecting area and bottom edge",
+    "Key Visual Evidence": "Large area gray coating falling, red orange corrosion at the bottom edge",
+    "Probable Cause": "Environmental erosion leads to coating ageing, water vapor invading base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove coatings to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspected sealing and overall preservation of corrosion",
+    "Follow-Up Inspection Focus": "Extended corrosion and sealing of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

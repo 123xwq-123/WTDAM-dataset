@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge Local characteristics, metal rods and multiple black bands visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge (lightning receptor or sensor support area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge, the area of the blade that is attached to the trailing edge, along the direction of distribution",
+    "Key Visual Evidence": "Multiple black ribbons are vertical to the rear end of the ribbon, typically suppressing the rear end of the ribbon crack repair feature",
+    "Probable Cause": "The shifting air load causes the rear end adhesive to crack.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check for rupture of the belt and assess the actual length and depth of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "Remove temporary straps, wear, spray and repair of glass fibres",
+    "Follow-Up Inspection Focus": "Expansion of the end of the crack, metal rods root connections, coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

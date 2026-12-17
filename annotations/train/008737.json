@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The background of the sky is gray, with a slight black spot on the left-left corner, and the edge of the structure.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural edges",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is located at the bottom left corner of the structure edge, with a very small range",
+    "Key Visual Evidence": "Several tiny black spots, suspected of paint falling off or surface defects, appear on the edges.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No stop, keep normal operation, next inspection confirmed",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged and the area expanded, repair it when regularly maintained",
+    "Follow-Up Inspection Focus": "The state of the edge coating of the structure and whether it has been extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

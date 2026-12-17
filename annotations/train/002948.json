@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The bottom edge of the white metallic component is a red orange corrosion band with a fixed part above.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower shell panel or flange edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower edges of the components, the banded distribution, the wider range",
+    "Key Visual Evidence": "Red orange oxide traces, white coating irregularly stripped missing",
+    "Probable Cause": "The coating is made of a layer of water or wet environment that causes corrosion of the base material after failure.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove and brush corrosion-resistant paint and paint",
+    "Medium- and Long-Term Repair Recommendations": "Improving drainage resistance, regular inspection of coating integrity",
+    "Follow-Up Inspection Focus": "Extended erosion area and connecting state of the upper fixed parts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

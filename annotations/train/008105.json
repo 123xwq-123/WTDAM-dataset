@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower with fine linear traces on the surface and a dark corrosion belt at the bottom of the connections",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower cylinder and bottom connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Long-distribution traces along the cylinder surface; rings at the bottom of the connecting ring to the edge of the corrosion band",
+    "Key Visual Evidence": "surface thin, long dark lines, bottom edges irregular dark erosion areas, coating local absence",
+    "Probable Cause": "coating aging cracks or stresses causing linear breakdown; underwater vapor accumulation causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Apply close-up inspection to determine the nature of linear traces and depth of bottom erosion",
+    "Medium- and Long-Term Repair Recommendations": "Underlying corrosion-resistant treatment, if linear traces are cracked, then damage-free testing and repair",
+    "Follow-Up Inspection Focus": "Extension of the linear trace end and bottom connecting flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

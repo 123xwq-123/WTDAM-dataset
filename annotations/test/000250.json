@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge Local characteristics, background grassland, dark traces along the edge of the blade",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the blade trailing edge along the vertical axis of the blade, across the area visible to the image",
+    "Key Visual Evidence": "Linear dark traces of the convex mold, partially disjointed and partially disjointed, and suspected structure cracking",
+    "Probable Cause": "Transition load fatigue or manufacturing adhesive defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install drones or towers to check for cracks and depth of penetration",
+    "Medium- and Long-Term Repair Recommendations": "If the structure is found to be cracked, it needs to be repaired and externally reinforced by injection.",
+    "Follow-Up Inspection Focus": "Back-end adhesive coating and adjacent moulding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

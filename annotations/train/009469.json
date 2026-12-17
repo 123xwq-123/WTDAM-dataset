@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Concrete tower with vertical, dark linear traces on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image center runs vertically through the visible region",
+    "Key Visual Evidence": "A vertical hole with a dark, edge-shaped opening dividing the surface into two parts on the left and right.",
+    "Probable Cause": "Concrete shrinkage or stress cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Field close inspection, measurement of gap width and confirmation of the design of the coupling",
+    "Medium- and Long-Term Repair Recommendations": "If cracks occur, surface sealing to prevent water infiltration",
+    "Follow-Up Inspection Focus": "Vertical linear trace extension and change in width"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

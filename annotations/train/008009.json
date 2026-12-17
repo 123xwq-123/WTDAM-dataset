@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image is blurred in the lower right corner, with a gray-white edge, and a background of vegetation.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The local edge of the structure (same as a blade or tower)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image is blurry, with only yellow orange marks, and there is no distinction between stain, coating or corrosion.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The idea is to re-shot clear, close-up, multi-angle images.",
+    "Medium- and Long-Term Repair Recommendations": "The actual damage is calculated based on the actual damage.",
+    "Follow-Up Inspection Focus": "Surface and edge state of all components"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

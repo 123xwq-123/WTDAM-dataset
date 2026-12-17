@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Black-brick markings in the lower right corner of the grey-white component",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the blade is a suspected",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The gray area on the lower right of the image, fine-grained",
+    "Key Visual Evidence": "Black high contrast linear markings, edge sharpness, clear separation from surrounding surfaces",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close-up high-resolution inspection to confirm depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, repairing or structural reinforcement based on the results of the inspection",
+    "Follow-Up Inspection Focus": "The change in the trace area and its direction of extension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

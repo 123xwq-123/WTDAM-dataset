@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root and the hub connecting the flange are all yellow orange.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root connecting flange",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange gaps and downward hub surface locations",
+    "Key Visual Evidence": "Yellow orange traces of the spots are suspended downward from the gaps in the connections to form a stainless steel.",
+    "Probable Cause": "The failure of the seal caused the internal metal corrosion to be penetrated by water vapor",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "As soon as possible, arrange tower inspection to confirm the source of corrosion and the status of bolts",
+    "Medium- and Long-Term Repair Recommendations": "If bolts need to be replaced and re-sealing corrosion resistant",
+    "Follow-Up Inspection Focus": "Flange, seal, bolts, corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "People are located at the top of the wind turbine hub, connecting to the blade root, background desert",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "blade surface smooth continuous, hub free of cracks, corrosion or coating",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate confirmation of the aircraft's shutdown and safe evacuation of personnel",
+    "Medium- and Long-Term Repair Recommendations": "Regulating the operation process in high-altitude and strengthening safety training",
+    "Follow-Up Inspection Focus": "Blade root bolts, hub surface coating and front edge"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

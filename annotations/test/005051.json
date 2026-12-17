@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Linear traces of white surface slopes, edge structure in the upper right corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area is visible along the right angle",
+    "Key Visual Evidence": "Continuous linear grooves or rises on the white surface, irregular edges",
+    "Probable Cause": "Wind ash wear or coating ageing, and ice buildup can't be ruled out",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection or cleaning of surfaces to avoid ice interference",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, repair the restoration protection in a timely manner",
+    "Follow-Up Inspection Focus": "The trace area and blade leading edge"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

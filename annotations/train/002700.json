@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White vertical structure with tail wings and ground concrete base, left lower corner metal cover with corrosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower and ground base",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the bottom left corner of the ground concrete base is a circular metal cover surface",
+    "Key Visual Evidence": "The surface of the metallic cover is covered with red orange markings, the coating is completely inoperable",
+    "Probable Cause": "Natural oxidation corrosion caused by long-term humid outdoor environment",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No emergency treatment, one at a time during the next routine inspection",
+    "Medium- and Long-Term Repair Recommendations": "Remove or replace the corrosion-resistant seal",
+    "Follow-Up Inspection Focus": "Ground base sealing and tower base coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle tailpipe connections are marked with silver ribbons wrapped around and eroded",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "external accessory or connecting pipe of nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of the flange area connecting the right end of the tube and the left side of the cylinder fragment",
+    "Key Visual Evidence": "The right side of the pipe has large surface area of yellow orange markings, connecting silver ribbon non-original process",
+    "Probable Cause": "Long-term outdoor environment causes coating aging failure, causing base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion areas, assessing depth of corrosion, and checking for sealant of the ribbon",
+    "Medium- and Long-Term Repair Recommendations": "Removing old coatings and traces, re-proof coating, standardizing sealing of connectors",
+    "Follow-Up Inspection Focus": "Extended erosion, sealed area of the belt"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

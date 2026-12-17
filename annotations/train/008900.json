@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower has a local appearance at the top or bottom of the nacelle, with a weather sensor on the right",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior/ tower upper cylinder body",
+    "Component System": "The structure of the nacelle/tower"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface is flat without cracks, erosion or coating. The strip falls off, dark stripes are used as structural binding or shading.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Maintain the usual inspection schedule.",
+    "Medium- and Long-Term Repair Recommendations": "Pre-corruption inspection and maintenance on a regular basis",
+    "Follow-Up Inspection Focus": "tower surface and flange connections, outer winding valves and sensor base mount"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

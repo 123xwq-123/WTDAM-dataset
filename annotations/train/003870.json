@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The ground is predominantly vegetated with a slightly grey-blue structural surface on the left edge",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Local structural edges (suspected tower or blade)",
+    "Component System": "Tower structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Left edge gray blue surface continuous, flat, without cracks, corrosion or coating damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The recommendation is to re-shot clear images of the structural subject without disposal.",
+    "Medium- and Long-Term Repair Recommendations": "Optimize the route of the survey footage to ensure that the images cover the surface to be examined",
+    "Follow-Up Inspection Focus": "The tower or blade needs to be fully surface imageed for effective assessment."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

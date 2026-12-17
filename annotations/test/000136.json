@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two workers are working in the air at the wind turbine hub and the entire flood cap area",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and full-flow cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The entire flow cover and hub surface smooth, uniform in color, no physical damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Current high-level maintenance work completed in accordance with standard operating procedures",
+    "Medium- and Long-Term Repair Recommendations": "No special repairs required and regular regular inspections included",
+    "Follow-Up Inspection Focus": "Hub bolts, whole flow cover surface and blade root connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

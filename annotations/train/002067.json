@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade Locally vertical to the pick-up area, with a grass background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge / cross-mode area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is a vertical line of wire through the visible region.",
+    "Key Visual Evidence": "White coating surface continuous deep fine lines, irregular, and suspected material cracking",
+    "Probable Cause": "Manufacturing or operating fatigue",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, focused on checking for changes in cracking length",
+    "Medium- and Long-Term Repair Recommendations": "If expanded, grind and repaint the spray",
+    "Follow-Up Inspection Focus": "The extent of cracks and the water intake"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

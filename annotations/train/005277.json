@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine has a red brand mark on the white casing, and a pointed fault is on the sign's arc.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Red markings on the left-hand side of the arcuate stripe center, isolated pointed",
+    "Key Visual Evidence": "The red coating has an irregular dark defect, rough edges, and no cracks around it.",
+    "Probable Cause": "The impact of a flying object, ice or tool impact causes the local paint to fall off",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate stop, location recording, and repairs for the next regular maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Polishing, cleaning and repairing corrosion-resistant paints, restoring protective function",
+    "Follow-Up Inspection Focus": "Whether the damage point and surrounding area has erosion expansion or coating stripping"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

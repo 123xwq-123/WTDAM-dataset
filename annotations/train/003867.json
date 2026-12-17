@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Images of grassland vegetation and unseen wind power structural components",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "No visible components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image is all grass, with no towers, blade or foundation.",
+    "Probable Cause": "Wrong angle or non-target image",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-collected effective images containing wind power components",
+    "Medium- and Long-Term Repair Recommendations": "Optimized drone patrol routes to ensure targeted structure coverage",
+    "Follow-Up Inspection Focus": "The key areas to be photographed, such as towers, blades or foundations"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

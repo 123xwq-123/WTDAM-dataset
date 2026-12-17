@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white structure has horizontal, thin-length lines on the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade or tower surface",
+    "Component System": "Blade / tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal micro-arc distribution in the center of the image",
+    "Key Visual Evidence": "A fine linear trace with a non-consecutive point in the middle",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended recent close-up eye inspections to confirm trace nature and depth",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are tightened, the coating is over-coated",
+    "Follow-Up Inspection Focus": "Trace stretching area and ends"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade tip overview, background green grass",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges of the leaf tip, pointed boundary distribution",
+    "Key Visual Evidence": "There are several black dot defects on the white surface, with no visible crater or base material exposed.",
+    "Probable Cause": "Strike or local coating falling",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection will be to check the depth of the damage and the exposure of fibres at close range.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs to prevent water evaporation",
+    "Follow-Up Inspection Focus": "Front edge and connecting flares"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

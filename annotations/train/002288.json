@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle connects the outer welding valve and the metal support",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "top of nacelle cover and attached metal support",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal support base and bolts connecting the edges of the bolts",
+    "Key Visual Evidence": "Red orange markings around the base of the support and bolts, and uneven black fillers on the pad",
+    "Probable Cause": "Long-term exposure to metal oxidation and sealing material aging outdoors",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove corrosion and repair of sealants",
+    "Medium- and Long-Term Repair Recommendations": "Regular maintenance of top solid corrosion resistant coating",
+    "Follow-Up Inspection Focus": "Extended corrosion and sealing of the support connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

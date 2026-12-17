@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower base, grassland, corrosion with metal plate, cable scattered",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base Metal attachments (cladding/grounding components)",
+    "Component System": "Foundation structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Focused on porous metal plate surfaces and surrounding connectors",
+    "Key Visual Evidence": "Red orange spots on the surface of the metal plate, coating locally falling off",
+    "Probable Cause": "Long-term humid outdoor environment causes oxidative corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning weeds, fixing cables, checking the depth of erosion",
+    "Medium- and Long-Term Repair Recommendations": "Removal of corrosion-resistant treatment or replacement of corrosion-resistant metal plates",
+    "Follow-Up Inspection Focus": "tower base connections and corrosion conditions of similar metal parts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

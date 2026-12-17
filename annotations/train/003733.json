@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally characterized white exterior wind turbine nacelle with flange, bolts and air intake",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle cover is centered to the right, dotted",
+    "Key Visual Evidence": "The white panel has metallic rod protrusions in the center, and flange bolts on the left are visible.",
+    "Probable Cause": "Fixed fatigue breakage or installation residue",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up inspection and cleaning of the highlights",
+    "Medium- and Long-Term Repair Recommendations": "Confirm that the connection is broken and replace the fastener and do loosened treatment",
+    "Follow-Up Inspection Focus": "nacelle cover connecting bolts and surface-like highlights"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

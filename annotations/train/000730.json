@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "View angle shot of wind turbine blade leaf tips locally, background with ground and building",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (leaf area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade tip surface, dotted distribution",
+    "Key Visual Evidence": "White surface with several black spots, suspected coating, falling or slightly burning",
+    "Probable Cause": "Suspected lightning or strikes caused local damage to the coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Using drones or telescopes to make close inspections to determine the nature and depth of the spots",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, correct it in time to prevent water infiltration",
+    "Follow-Up Inspection Focus": "Flat-blade flares and surrounding areas, front edge coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

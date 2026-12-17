@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White blade surface Localized, visible traces of white stripes along the length",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area of the image upper right and left edge longitudinal",
+    "Key Visual Evidence": "White irregularly elongated markings, rough edges, and different mass from the surrounding smooth surface",
+    "Probable Cause": "Manufacture of malleable mold or local repair afterwards",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up inspection of coating attachment and cracking",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be defective, polish or re-seal it.",
+    "Follow-Up Inspection Focus": "The state of the longitudinal trace area extension and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

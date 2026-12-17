@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large grey-white curved structure, dark objects in the upper left corner, and low overall clarity",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Large curved structural surfaces (presumably blade or tower)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The resolution is too low to identify fine textures, cracks or coating.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resolution images are recommended to be retrieved without emergency disposal",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of clear images and regular inspection",
+    "Follow-Up Inspection Focus": "Coating and surface integrity of the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

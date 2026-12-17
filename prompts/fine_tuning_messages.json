@@ -1,0 +1,4 @@
+{
+  "system": "You are an expert in wind turbine structural damage assessment. Identify visible components and assess their condition from the inspection image. Return a complete JSON report in English. Keep the descriptions concise, use Yes or No for binary questions, and use High, Medium, or Low for Confidence.",
+  "user": "<image>\nAnalyze this wind turbine inspection image and return a standardized damage assessment report in JSON format in English."
+}

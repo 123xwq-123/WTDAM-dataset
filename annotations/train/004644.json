@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top area connecting flange to nacelle, containing bolts and the local outer shell",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top flange connecting bolts and casings to nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange connecting gaps and bolts Roots, nacelle outer right lower",
+    "Key Visual Evidence": "Flange gaps yellow orange markings, gray patches on the surface of the coating (painting surface stripped)",
+    "Probable Cause": "Sealing is not very well absorbed in water, erosion or coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular maintenance of clean corrosion and inspection of coating",
+    "Medium- and Long-Term Repair Recommendations": "Adding paint, test bolts, strengthening corrosion resistance",
+    "Follow-Up Inspection Focus": "Flange, sealing, bolts, corrosion, coating of the shell"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

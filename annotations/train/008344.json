@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade trailing edge is locally inscribed, with a suspected crack in the upper right corner.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper right corner rear edge area, local linear distribution",
+    "Key Visual Evidence": "Black linear gaps are visible next to the white brick structure, with a clear contrast to the surrounding finely-finished surface.",
+    "Probable Cause": "Fatigue load causing the back fascia to crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recent drone high-resolution inspection recommended to confirm the depth and expansion of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are identified, a need for a strong correction should be injected",
+    "Follow-Up Inspection Focus": "The direction of the cracks extending and the full length of the back edge"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

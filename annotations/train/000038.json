@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbines collapsed, blade, nacelle, and the ground fell.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade, nacelle and tower components",
+    "Component System": "The name of the building is the \"Blade\" or \"Nacelle\" or \"Tower\"."
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root, nacelle, outer shell, tower, connecting point, all scattered over the ground",
+    "Key Visual Evidence": "The blade lies disconnected from the roots, the nacelle outside cracks open internal debris, and the structure is no longer vertical.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, prevention of secondary disasters, accident investigation",
+    "Medium- and Long-Term Repair Recommendations": "The whole of the waste must be dismantled and the reasons for the design improvement analysed",
+    "Follow-Up Inspection Focus": "Tower welds, blade root and base connections of the same model"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

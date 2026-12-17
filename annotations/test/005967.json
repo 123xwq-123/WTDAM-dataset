@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle cover is locally inscribed with black letters NO and zinc, and orange patches below the letters.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover is repaired.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The letter O is a white panel below the letter O, smaller in scope and concentrated",
+    "Key Visual Evidence": "Irregular orange patches on the white paint surface, edges unclear, suspected coating stripped",
+    "Probable Cause": "Exposure to aging or minor physical friction outside",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection will be to clean the area to determine if there is damage to the dirt or coating.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local polishing to extend the corrosion resistance",
+    "Follow-Up Inspection Focus": "The plaque area and surrounding zinc chain linkage coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

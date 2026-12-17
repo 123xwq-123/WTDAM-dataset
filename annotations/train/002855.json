@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower level intersection coating stripping and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal line is more longitudinal, with a banded distribution below the horizontal line",
+    "Key Visual Evidence": "White paint flakes are peeled, exposed to red orange rust, and spread along the coating",
+    "Probable Cause": "The failure of the sealing or coating caused the water vapor to enter the water.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Grinding and painting of the floor and painting of the face",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the sealing of the weld and re-coat the corrosion coating",
+    "Follow-Up Inspection Focus": "The area of corrosion and the connections of the surrounding bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

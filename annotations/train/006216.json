@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge A curved, curved blade with a distinctive writing pattern, visible gaps and a grass background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade trailing edge is a curved curved curved edge",
+    "Key Visual Evidence": "The intersection is marked by black gaps, separation or cracking of the adhesive layer",
+    "Probable Cause": "Fatigue load or manufacturing defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended close inspection and measurement of the length and depth of the crack",
+    "Medium- and Long-Term Repair Recommendations": "Injection repair or local reinforcement based on assessment",
+    "Follow-Up Inspection Focus": "blade trailing edge Full length and other adhesive adhesive areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The hub's front cover is full of debris and large area is torn apart.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub full cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The hub's front end covers a large area, and the lid is cracked.",
+    "Key Visual Evidence": "White coatings, fibrous cracks, fragments hanging, and internal structure exposed",
+    "Probable Cause": "Lightning strikes, strikes by foreign objects or material fatigue",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, lock down below, arrange for upward inspection",
+    "Medium- and Long-Term Repair Recommendations": "Replace or repair the entire flow cover, check the internal structure of the hub",
+    "Follow-Up Inspection Focus": "The inside of the hub, the blade root, the connecting point, the front end of the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

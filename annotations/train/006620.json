@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally featured in the nacelle exterior and general style foam connections",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle liner and ventilation connector components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The white and black coatings are interlocking, limited in scope",
+    "Key Visual Evidence": "The middle of the coating is seen rising and falling and black spots.",
+    "Probable Cause": "Environmental ageing or slight vibration leading to coating",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close-up inspection of seal integrity during the next inspection",
+    "Medium- and Long-Term Repair Recommendations": "Cleaning of paints if the seal is not working or the base is corrosive",
+    "Follow-Up Inspection Focus": "nacelle cover and general style coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

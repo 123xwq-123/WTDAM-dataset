@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower surface rings to dark belted areas and edges damaged",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower cylinder rings in a banded distribution",
+    "Key Visual Evidence": "The area of the band is distinctly dark, with irregularly tapered edges, and contrasting with the surrounding coating is noticeable.",
+    "Probable Cause": "Long-term outdoor environments lead to coating ageing or sealing failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently, the tower was inspected to determine the extent of damage and whether the base material was involved.",
+    "Medium- and Long-Term Repair Recommendations": "If only the coating is damaged, then the coating is re-coated after cleaning.",
+    "Follow-Up Inspection Focus": "The ring is surrounded by a layer of coating."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

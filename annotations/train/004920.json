@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade surface is white with a local marker showing a tiny black dot.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade surface is small, pointed, and positively oriented.",
+    "Key Visual Evidence": "Evident black-spot marks on the white coating, suspected of crater or perforation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection, close-up inspection to determine depth of damage and absence of cracks",
+    "Medium- and Long-Term Repair Recommendations": "Coating is determined to be locally polished after damage or impact to a shallow surface",
+    "Follow-Up Inspection Focus": "Whether the black dot and surrounding area extend"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

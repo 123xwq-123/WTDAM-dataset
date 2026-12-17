@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade: white surface, background blurred grass",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Plate-shaped areas of the surface of the blade",
+    "Key Visual Evidence": "White surface irregular grey patches and yellow stains, coating integrity impaired",
+    "Probable Cause": "Long-term UV rays, rain and winds cause ageing to peel off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, close-up inspection confirms depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "Confirm coating, clean and repaint after damage",
+    "Follow-Up Inspection Focus": "The area coating integrity and whether there are cracks extending"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

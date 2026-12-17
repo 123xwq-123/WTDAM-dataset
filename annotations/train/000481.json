@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower tops are locally marked with a yellow orange ring band connecting the nacelle",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower top flange lower ring to belt area",
+    "Key Visual Evidence": "The white tower has a distinct yellowish-orange irregularly colored band, a rough texture, and suspected traces of staining.",
+    "Probable Cause": "Sealing failure causes water vapor to invade corrosion, or oil corrosion leakage of the navigation system coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close-up visual inspection, clearance of coverage and confirmation of underlying condition",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion resistance, check flange seal, and check if necessary",
+    "Follow-Up Inspection Focus": "tower flange, connecting point, weld and nacelle bottom seal"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

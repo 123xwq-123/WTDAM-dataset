@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle tail, the metal cap under the heat exchanger, opening abnormally downward",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle tail cap/heat scattering components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The metal caps and connecting devices below the tail of the nacelle heat dissipation lattice",
+    "Key Visual Evidence": "The gray metallic cap and nacelle subject are tilted downwards at about 90 degrees, clearly unclosed.",
+    "Probable Cause": "Long-term vibration that causes the chain or lock lock to fail or not lock after repair",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the tower as soon as possible, confirm the position of the roof and prevent high-empty pets",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace failed chain and lock locks to ensure tight closure",
+    "Follow-Up Inspection Focus": "nacelle all external repair covering panels, grates and top support locking devices"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

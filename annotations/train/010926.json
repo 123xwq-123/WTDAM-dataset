@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved metallic components locally, with black TANK letters and red patterns, and red orange corrosion on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "TANK near and below the letter K in the middle of the letter, dotted distribution, smaller range",
+    "Key Visual Evidence": "White paint is removed, red orange rusting patches are exposed, and the surface is concave.",
+    "Probable Cause": "Coating Ageing or extraneous friction causes protection to fail, oxidation corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Polishing, coating and painting of corrosion areas",
+    "Medium- and Long-Term Repair Recommendations": "Incorporate regular anti-corrosion inspection programmes to prevent erosion from expanding",
+    "Follow-Up Inspection Focus": "Coating and structural intersections around the erosion points"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

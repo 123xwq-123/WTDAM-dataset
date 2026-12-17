@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower base flange connecting large area of corrosion and coating falling",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange connecting area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange, disc, bolts and bottom tower walls",
+    "Key Visual Evidence": "Red orange coating covers flange and bolts, white coating missing, water running down the trail",
+    "Probable Cause": "Coating ageing failure, water vapor intrusion causing electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "On-site inspection of bolts, depth of corrosion, cleaning of float and coating of corrosion resistant paint",
+    "Medium- and Long-Term Repair Recommendations": "Ultrasonic wavelength measurement assesses depth of corrosion, repairs cap board and bolts tightness torque",
+    "Follow-Up Inspection Focus": "Flange bolts, depth of corrosion, base ring weld and waterproof seal"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower at the top of the black burning mark on the nacelle connecting flange",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower connects the flange to the top of the tower and the nacelle bottom.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower and nacelle connecting flange are spherical, banded downwards.",
+    "Key Visual Evidence": "The black fumigant carbonation traces are leaking from the connecting gaps attached to the coating surface.",
+    "Probable Cause": "The fire could have been caused by internal fires or lightning bolts.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, evacuation of internal fire sources or lightning protection system",
+    "Medium- and Long-Term Repair Recommendations": "Clean up burning traces, repair coating, optimize electrical crossover and lightning protection system",
+    "Follow-Up Inspection Focus": "tower flange bolts, lightning control and nacelle electrical cabinets"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

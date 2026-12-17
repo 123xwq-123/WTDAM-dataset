@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray white coating with two circular yellow orange markings and a cross mark on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the image is a circular area, left and right",
+    "Key Visual Evidence": "Round edge coating stripped, center black dot, cross-sectional cross-section on the surface",
+    "Probable Cause": "Suspected damage to the sensors or temporary equipment after removal of the residue and coating",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up residues, check coating if local repairs are needed",
+    "Medium- and Long-Term Repair Recommendations": "Integrated treatment of conventional preservation plans",
+    "Follow-Up Inspection Focus": "The state of the coating in the area and surrounding areas, whether there is an expansion of erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

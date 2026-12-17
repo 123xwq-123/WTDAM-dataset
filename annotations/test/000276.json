@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White nacelle with a white stripe, red orange spots visible in the upper right corner",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is in the upper right corner nacelle surface, dotted distribution",
+    "Key Visual Evidence": "Red orange spots on white paint indicate that the base material has been corrosive",
+    "Probable Cause": "Coating ageing failure causes base material oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the corrosion and remove the paint during the next maintenance window period",
+    "Medium- and Long-Term Repair Recommendations": "Grinding corrosion areas and repainting corrosion resistant coatings",
+    "Follow-Up Inspection Focus": "Extended erosion and closed connecting gaps on the left side"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

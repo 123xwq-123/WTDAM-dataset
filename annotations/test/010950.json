@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The area of the nacelle bottom with the tower connecting flange, with erosion and gaps on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle bottom and tower connecting flange area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle the outer surface of the base near the flange and the right-hand connecting point",
+    "Key Visual Evidence": "White painted yellow orange markings, black unclosed gaps on the right side of the sleeve",
+    "Probable Cause": "Coating ageing causes corrosion and sealing may fail",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close inspection to confirm the nature of the gap and extent of erosion",
+    "Medium- and Long-Term Repair Recommendations": "Cleaning corrosion and corrosion prevention, re-sealing if the gaps fail to seal",
+    "Follow-Up Inspection Focus": "The expansion of corrosion, the change in the gap between the coatings"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

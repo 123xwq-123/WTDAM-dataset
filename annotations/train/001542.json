@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle is a full-fledged cover with a plaster background.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle is covered with a full-fledged cover.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Highlights of the facial, pointed and lateral locations",
+    "Key Visual Evidence": "White shell visible from the crater, radial cracks, painted surface",
+    "Probable Cause": "Strike by strangers such as birds, frost or carrier collisions",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deployment of close-up inspection of depth of damage, temporary corrosion prevention treatment",
+    "Medium- and Long-Term Repair Recommendations": "Repair of paint and repairs of cracks",
+    "Follow-Up Inspection Focus": "Signs of cracking and erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

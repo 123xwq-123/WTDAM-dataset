@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A small gray rectangular attachment on the grass",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Grounded facilities/equipment boxes",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Image blurred but continuous on the edge of the structure, with no cracks, corrosion or deformation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up the garbage and keep the environment clean",
+    "Medium- and Long-Term Repair Recommendations": "External inspection is available on a regular basis",
+    "Follow-Up Inspection Focus": "Focus on infrastructure stability and door locking"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

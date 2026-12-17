@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coated metal structure locally, with red orange corrosion at the top right corner of the zinc chain connection",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower repair door chain link",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Concentrated on the upper right corner of the image, the chain linking the edges of the board and the screws around it",
+    "Key Visual Evidence": "The metallic edge of the metal plate above the chain is visible with dense red orange spots, white coating has been removed.",
+    "Probable Cause": "The water accumulation of dust in the coating caused coating failure, electrochemical corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular maintenance plan will include no immediate shutdown",
+    "Medium- and Long-Term Repair Recommendations": "After grinding the brush, re-brush the corrosion resistant undercoat and face paint to check the sealing properties of the brush chain",
+    "Follow-Up Inspection Focus": "Weld coating extension of the linkage of the silicon chain and surrounding weld coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

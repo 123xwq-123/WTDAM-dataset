@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower underneath the tower is marked with a cork coating.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The black letter NO is intersected below the level, with a striped band",
+    "Key Visual Evidence": "White coating striped, exposing a brownish corrosive metal surface",
+    "Probable Cause": "coating aging or failure of sealing, water intrusion causing corrosion of base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, repainting after de-corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating to increase the repair range to prevent recurrence",
+    "Follow-Up Inspection Focus": "The expansion of the edges of the erosion region and the sealing of the seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

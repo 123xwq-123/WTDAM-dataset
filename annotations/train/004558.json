@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Long-term linear traces of the white wind turbine surface visible in dark",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (back edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is visible from the vertical edge of the intersection.",
+    "Key Visual Evidence": "The intersection of irregular, dark linear traces, as distinguished from the patterned lines",
+    "Probable Cause": "Fatigue loads or welding defects that cause small cracks",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently arranged drones or close-up checks to confirm the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks require grinding, the injection molding is heavily repaired",
+    "Follow-Up Inspection Focus": "The vertical connecting rod and its extension area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

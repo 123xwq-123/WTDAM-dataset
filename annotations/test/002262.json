@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange erosion and coating on the upper left side of the tower",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's outer wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical stripes on the top left side of the tower",
+    "Key Visual Evidence": "Red orange traces penetrate the white coating, around the coating, tearing apart",
+    "Probable Cause": "Coating aging local damage, electrochemical corrosion after exposure to base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently scheduled high-resolution operations close to corroding depth inspection",
+    "Medium- and Long-Term Repair Recommendations": "After the removal of the coating, the coating is re-painted with anti-corrosion paints and facial paints.",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

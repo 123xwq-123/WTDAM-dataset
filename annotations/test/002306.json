@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local surface ring to repair belt and a hole damaged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Ring to repair belt area and one point of damage",
+    "Key Visual Evidence": "The gray repair material is rough, with black holes underneath, and white coating around it.",
+    "Probable Cause": "Repair materials ageing, falling or external impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The tower should be inspected as soon as possible for damage depth and underlying material.",
+    "Medium- and Long-Term Repair Recommendations": "Removal of defective repair materials, re-regulation of repair after corrosion treatment",
+    "Follow-Up Inspection Focus": "The condition of the repair area and surrounding weld, coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

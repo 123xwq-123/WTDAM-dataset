@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White blade surface, deep stripes and fine lines",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade surface (back or front edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface, with a long striped distribution on one side",
+    "Key Visual Evidence": "There are vertical, long, dark lines above the deep irregular fault zone.",
+    "Probable Cause": "Fatigue loads or strikes with foreign objects cause coating failure and cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Stop and arrange close-up sighting and knock detection in high-altitude",
+    "Medium- and Long-Term Repair Recommendations": "Injection reinforcement or structural repair based on the results of the test",
+    "Follow-Up Inspection Focus": "The direction of the cracks and the damage to the edges of the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The grass was scattered with white composite fragments, red-circle beams and burnt remains.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The suspected drone remains (non-wind power components)",
+    "Component System": "Non-wind power structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Ablation; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire structure was completely destroyed, with debris scattered over grassland about a few meters wide.",
+    "Key Visual Evidence": "The tube beam ruptures, black carbonate remains, the skin tears apart and the layers are scattered",
+    "Probable Cause": "A high-speed impact on the ground causes a breakdown, possibly with the battery or motor on fire",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up the wreckage and check the wind turbine itself for no impact traces",
+    "Medium- and Long-Term Repair Recommendations": "Investigation of the causes of the crash and enhanced management of the attached equipment",
+    "Follow-Up Inspection Focus": "Wind turbine blade and tower surface damage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

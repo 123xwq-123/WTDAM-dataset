@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower exterior white rectangular attachment base and metal supporting parts",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower external attachment or box",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal connectors on the right side of the bottom of the component",
+    "Key Visual Evidence": "The metal on the right side rises sharply upwards and the left side downwards, disproportionately deforming",
+    "Probable Cause": "Local plastic deformation caused by external impact or installation stress",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection, close-up inspection of whether the connector is loose or cracked",
+    "Medium- and Long-Term Repair Recommendations": "Recommended to correct or replace parts that affect fixed or sealing performance",
+    "Follow-Up Inspection Focus": "The connection point or connection point of the base metal connector to the subject"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

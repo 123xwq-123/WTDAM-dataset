@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windscreens intersect with grassland and have a few tiny spots",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall (below area)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of pointed slits near the edges of the component",
+    "Key Visual Evidence": "White surface showing a number of small dark spots, suspected coating",
+    "Probable Cause": "Crash, wind damage or insect remains",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and face-to-face inspection at the next regular inspection without stopping",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is cleared, local repainting during annual maintenance",
+    "Follow-Up Inspection Focus": "The area coating integrity and corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

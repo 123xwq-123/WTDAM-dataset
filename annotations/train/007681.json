@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine structural components edge welded locally, small dark spots visible",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The structure edge (same as the blade trailing edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The components are interlocking, pointed, and very small in scope.",
+    "Key Visual Evidence": "The edge line is marked by an irregular dark fault point, which appears to have fallen off the paint surface.",
+    "Probable Cause": "It could be an alien impact or a fabricated bug.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended that the next regular inspection of the site be carried out in close proximity to confirm the nature of the point.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local cleaning and repainting is done",
+    "Follow-Up Inspection Focus": "The coating on the edge of the fence along and around the fence"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

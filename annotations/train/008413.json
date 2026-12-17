@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade Local surface, with a flow generator, with stains and gaps",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface and flow generator",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Single point gap at the top of the flow generator; surface scattered in spots",
+    "Key Visual Evidence": "Black gap at the top of the flow generator, not in the same form as the complete attachment; irregular black points on the surface",
+    "Probable Cause": "Impact damage may be caused by strikes or thunderstorms; spots may be caused by environmental erosion or aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection close to the gap and spotting nature",
+    "Medium- and Long-Term Repair Recommendations": "If the gap affects the air performance, repair the hydrogen flow generator; if the patch identifies the coating damage, local repair",
+    "Follow-Up Inspection Focus": "Integrity of adhesion of flow generators and surface spotting trend"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's top flange connects to the local inscription, visible ring-shaped traces",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower tops connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The flange connects the loop gaps",
+    "Key Visual Evidence": "Yellow orange floating spots or sealed fat ageing discoloration",
+    "Probable Cause": "The failure of the sealing caused the invasion of water vapor",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning traces, checking seals and bolts",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion-resistant treatment and re-sealed",
+    "Follow-Up Inspection Focus": "Flange gap erosion expansion and sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

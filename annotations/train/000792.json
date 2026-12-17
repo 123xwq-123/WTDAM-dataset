@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of nacelle outer membrane, visible coating, damage and corrosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge connections and upper edge, local dot distribution",
+    "Key Visual Evidence": "Red orange spots on the white paint, coating, skin falling off",
+    "Probable Cause": "Long-term sunshine blasts lead to coating failure and aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to maintain, grind the brush and paint it to prevent corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Check the seal and apply the full weight if necessary",
+    "Follow-Up Inspection Focus": "Whether the erosion area is enlarged and free of cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

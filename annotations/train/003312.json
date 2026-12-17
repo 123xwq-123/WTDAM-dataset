@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Light blue wind turbine blade Local surface characterized with a background of ground vegetation or debris, visible in dark color irregular striped traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade Location",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Central and edge areas of the component surface, longitudinally striped",
+    "Key Visual Evidence": "Deep floating or spotted traces, different in color texture from the surrounding light blue coating, without visible cracks or ruptures",
+    "Probable Cause": "Environmental contamination, coating aging or slight surface wear",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface confirms trace properties and local repairs coating when necessary",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of the coating status of the area to prevent water infiltration of the base material",
+    "Follow-Up Inspection Focus": "Integrity of the damaged area and surrounding coating, whether there is a trend to expand"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

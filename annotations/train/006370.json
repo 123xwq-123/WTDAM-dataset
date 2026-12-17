@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local white windsurface, a long striped gray mark",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is top-line, long-barred",
+    "Key Visual Evidence": "A gray/semi-transparent strip on a white surface, with a distinctly different color with the surrounding coating",
+    "Probable Cause": "External rubbing or repair material ageing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface cleaning and repainting for next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Check for damage to the base material and structural repair when needed",
+    "Follow-Up Inspection Focus": "The area coating is either expansion or subdivision"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

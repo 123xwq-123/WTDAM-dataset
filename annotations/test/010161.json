@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local characteristics of gray-white structural components, with round holes and rough edge textures",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural panel or capboard locations",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge area of the image, range limits",
+    "Key Visual Evidence": "The edges have a granular, granular texture, contrasting with the smooth surface.",
+    "Probable Cause": "Sealing layer ageing or manufacturing edge process defects",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, next inspection to confirm whether there is an extension",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, repairing and re-proofing/sealing during regular maintenance",
+    "Follow-Up Inspection Focus": "The integrity of the edge area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

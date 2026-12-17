@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface Local, lower right corner of metallic material surrounded by black smoke haze traces",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface metal connectors",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right lower corner metallic component edges and surfaces",
+    "Key Visual Evidence": "The metallic material is surrounded by a white coating with black smoke-like discoloration, characterized by typical arc burning.",
+    "Probable Cause": "Lightning strikes lead to arc burning",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deep burning and internal structure inspection as close as possible",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, cleaning, burning areas, repairing coatings, and changing mine-proof components when necessary",
+    "Follow-Up Inspection Focus": "Metal parts bonded tightly and surrounding composite materials layered"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "High"
+  }
+}

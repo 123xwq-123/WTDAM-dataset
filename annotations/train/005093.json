@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower with white metal surface with weld, weld, bolts and chain",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "towers, bolts and chain linking",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top connecting bolts, head, chain shaft and surrounding coating",
+    "Key Visual Evidence": "bolts Red orange spots on the head and necklace, and paint damage around the face",
+    "Probable Cause": "Protective coating aging or mechanical damage to base material exposures to oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning and repainting corrosion resistant paints for corrosion bolts and chain-linked corrosion removal",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing capacity of the seals to prevent water vapor from entering the seals to increase corrosion",
+    "Follow-Up Inspection Focus": "Bolts, degree of corrosion, flexibility of the chain and seal of the bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

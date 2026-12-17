@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower rings to weld below the black dot abnormality",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower rings to weld the area below the spots",
+    "Key Visual Evidence": "The black dot marks are below which a tiny liquid of hydrogen is suspended.",
+    "Probable Cause": "Coating impacted by falling or welding defects causing corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent inspection close to the site confirms the nature of the damage",
+    "Medium- and Long-Term Repair Recommendations": "Remove coatings to prevent spread if they are corrosive",
+    "Follow-Up Inspection Focus": "The state of weld coating at the point and around it"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

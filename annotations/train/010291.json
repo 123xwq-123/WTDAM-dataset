@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower below is locally marked, with a grassland background, rings towards weld and dark spots on the right side",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower cylinder (below)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower lower ring to weld right side, small doted range",
+    "Key Visual Evidence": "The rings to weld the right side of the dark irregular spots, damaging the continuity of the coating",
+    "Probable Cause": "Transport or install collisions, or local coating aging off",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the next time regular maintenance occurs to prevent corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, strengthen the corrosion resistance coating inspection",
+    "Follow-Up Inspection Focus": "The state of the weld area coating at the break-in point and ring to the weld"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

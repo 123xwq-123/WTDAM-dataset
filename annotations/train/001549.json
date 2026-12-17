@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Lawns with white straight lines, no wind power components",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The image is not a wind-powered structure.",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Image content is non-wind-powered structure, and no damage assessment can be done",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Images with green grassland and white straight lines, lack structural features of metal or composite materials",
+    "Probable Cause": "The first is the \"Conservation of the Earth\".",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-collected effective images containing wind power components",
+    "Medium- and Long-Term Repair Recommendations": "Regulate the process of filming to ensure that the camera is targeted at the target parts",
+    "Follow-Up Inspection Focus": "The first is to get a good image without worrying."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

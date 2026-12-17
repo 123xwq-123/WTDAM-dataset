@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower exterior walls are black, and the red orange markings below the building.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Black components below and around the area",
+    "Key Visual Evidence": "The red orange trail extends downward from the black component, coating orange",
+    "Probable Cause": "Sealing failure or coating damage caused by water vapor intrusion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time we check, we remove the coating and fill it with corrosion resistant paint.",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing of the connection and replace the sealing material if necessary",
+    "Follow-Up Inspection Focus": "Extended corrosion and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine hub and blade root are connected by a special area with nacelle markings on the back.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and blade root connectivity",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle external welding valves and hub surfaces",
+    "Key Visual Evidence": "Red orange markings and white paint stripped off, hubs with black spots",
+    "Probable Cause": "Long-term wind and sand erosion lead to coating ageing, sealed water corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up the paint and prevent corrosion when next maintained",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the seal bars, local repainting when necessary",
+    "Follow-Up Inspection Focus": "nacelle corrosion expansion and hub coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

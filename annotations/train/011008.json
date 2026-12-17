@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Viewpoint Wind Turbine nacelle Top and sensor support",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle sensor support",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle on the top left of the sensor rack",
+    "Key Visual Evidence": "Black components on the left white bracket fall abnormally, not in accordance with normal state",
+    "Probable Cause": "Long-term vibration or force causing the connector to loosen",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Check the bracket's firmness and cable status on the next visit",
+    "Medium- and Long-Term Repair Recommendations": "If the support component is damaged or loose, tightened or replaced,",
+    "Follow-Up Inspection Focus": "nacelle top left sensor support and connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

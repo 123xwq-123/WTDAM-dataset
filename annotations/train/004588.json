@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower surface localisation, dark irregular area in the lower left corner",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area in the lower left corner of the image",
+    "Key Visual Evidence": "The deep rough texture contrasts sharply with the smooth surfaces around it.",
+    "Probable Cause": "Coating aging or environmental erosion",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended re-shooting clear close-up image confirmation",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, it is necessary to clean and re-coat the corrosion protection layer",
+    "Follow-Up Inspection Focus": "Expansion of damage in the lower left corner and exposure to base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

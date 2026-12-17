@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structural edges and a row of black cylindrical components, local corrosion traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower flange Connection or Sealing Component Area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The black cylinder is surrounded by a left-handed fitting and a right-handed fastener",
+    "Key Visual Evidence": "Yellow orange spots hanging around the bolts and bolts along the seams",
+    "Probable Cause": "Sealing failure or coating aging causes water vapor to enter and cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean float, polish and finish corrosion-resistant paints",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the seal and re-seal the seal if necessary",
+    "Follow-Up Inspection Focus": "Extended corrosion and surrounding connector coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

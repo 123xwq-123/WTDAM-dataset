@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade surface a row of steam generators, with a vertical dark abnormality in the center to the right",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Fluid generators and blade surfaces",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the flow generator array is to the right, single point distribution",
+    "Key Visual Evidence": "Vertical deep gaps in the triangular flow generators arranged according to the rules, with suspected components rising or falling",
+    "Probable Cause": "Long-term airborne loads that cause failure of adhesion or minor impacts",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of loose or cracked areas during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If loose, reattach or replace; if cracked, repair",
+    "Follow-Up Inspection Focus": "The damage point and the upstream and downstream flow generator status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

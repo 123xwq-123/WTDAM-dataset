@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The light is dim in the plane, with black ringed components on the right, and shady spots in the upper right corner.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower interior wall or attached fixed point",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The border area in the upper right corner of the image",
+    "Key Visual Evidence": "In the upper right corner, irregular shades of plaque contrast with the surrounding dark background",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate disposal required, near-confirmation at next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is confirmed to be damaged, local repainting after cleaning will prevent corrosion",
+    "Follow-Up Inspection Focus": "Trace characteristics and linkages of ringed components in the upper right corner"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

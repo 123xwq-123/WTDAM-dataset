@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine tower locally, with round holes and rectangular attachments",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower cylinder body and surface attachments",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Small range around the left edge of the rectangular component and the round hole",
+    "Key Visual Evidence": "Rectangular component edges vertical linear coating non-consecutive, rounded hole edges slightly colored",
+    "Probable Cause": "Installing stress or slightly extraneous friction to the coating",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up coating inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the damage is confirmed, local removal of the coating will prevent corrosion",
+    "Follow-Up Inspection Focus": "Development of corrosion around the edges of rectangular attachments and round holes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

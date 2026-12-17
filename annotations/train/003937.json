@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower surface locally marked with a linear arc and endpoint damage",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Arcuate distribution, from the left to the center of the image, with the end in the lower left region",
+    "Key Visual Evidence": "The curved, deeply subtle lines, slightly black flaws at the lower left, and a sharp crack in the suspected tip.",
+    "Probable Cause": "Stress concentration or slight impact causing surface cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Apply close-up visual inspection and penetration detection to confirm the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If there are cracks on the surface, polish the paint; if there is a structure, polish the paint.",
+    "Follow-Up Inspection Focus": "The arc-like fracture area and surrounding ring weld"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade trailing edge is a rectangular repair area in the middle of the flow generator array.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge area of the flow generator",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the flow generator array, with a rectangular area covering approximately several valve spaces",
+    "Key Visual Evidence": "Continuous triangle prominence is replaced by rectangular flat regions with smooth surface without damage",
+    "Probable Cause": "The appearance of the gas accessory may be lost or original damage repaired",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection will be close-up inspection of rectangular area edge seals",
+    "Medium- and Long-Term Repair Recommendations": "If the edges are cracked or untied, the seal must be re-polished",
+    "Follow-Up Inspection Focus": "Fixed the state of the regionally bounded and surrounding flow generators"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

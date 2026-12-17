@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White blade surface Local character, background grassland, with long striped gray markings in the center",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is centered, long-barred, and about one-third of the visible area",
+    "Key Visual Evidence": "The white coating shows irregular gray long stripes on the surface, with a marked contrast with the surrounding surface.",
+    "Probable Cause": "Strike or friction causes the coating to fall off, or the existing remnants to be repaired",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up inspection of the site and clean surface to confirm trace nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, locally grinding and spraying the protective coating",
+    "Follow-Up Inspection Focus": "Whether the area and surrounding coating of the trace has expanded or detached"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

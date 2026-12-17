@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local wind power structure, white panel components with dark cylindrical connections, vegetation and vehicle backgrounds",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall or attached supporting components",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White plate surface of the component",
+    "Key Visual Evidence": "The white surface is visible with dense irregular dark spots, with no clear markings on the edges",
+    "Probable Cause": "Environmental contaminants with or local coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Near-sighted inspection to confirm stain properties and surface cleaning is recommended",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, the correct time to repair the damage is taken.",
+    "Follow-Up Inspection Focus": "Connection coating status and signs of erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

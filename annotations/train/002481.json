@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle is locally inscribed on the back, surface coating damaged and eroded",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Nacelles outside the back",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right edge of the back of the nacelle, near the brand identification area",
+    "Key Visual Evidence": "White coating stripped, exposed red orange corrosion base, edges irregular",
+    "Probable Cause": "coating ageing or friction caused by defence failure, corrosion of base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the corrosion resistant paint from the mold and spray it again",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of erosion expansion and complete renovation when necessary",
+    "Follow-Up Inspection Focus": "Nacelles, external welding and other coating defects"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

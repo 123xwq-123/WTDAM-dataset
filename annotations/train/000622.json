@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge The longitudinal welding of the blade is fractured and damaged locally",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is located at the trailing edge of the welded joint, extending along the welded joint, with the right side clearly visible.",
+    "Key Visual Evidence": "Vertical splits and fault lines on the right side of the longitudinal spindle welding traces, with gaps at the right end",
+    "Probable Cause": "Fatigue loads or manufacturing defects that cause structural silicon layers to fail",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, close-up inspection, knock-out or ultrasonic detection of cracking depth",
+    "Medium- and Long-Term Repair Recommendations": "Structural strain repair or reinforcement, and severe blade replacement based on the results of the test",
+    "Follow-Up Inspection Focus": "The cracks extend and surround the blade, and the remainder of the adhesive is glued to the blade."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

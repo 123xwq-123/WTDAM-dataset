@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white structure is written RDTANK, with red orange spots in the lower right corner.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area below right of the letter K, small range",
+    "Key Visual Evidence": "White paint surface with red orange spots, paint layer stripped exposed to base material erosion",
+    "Probable Cause": "Coating Ageing or extraneous contact causes the protective layer to fail causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance window grinding removes the mold and repaints paint",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attaching force, and overlaying locally when necessary",
+    "Follow-Up Inspection Focus": "Expansion of the erosion point and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

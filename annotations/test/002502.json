@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle cover locally inscribed with corrosion and coating on the edges",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle lids for the patch and mark the upper region, distributed in a band",
+    "Key Visual Evidence": "The paint was torn off the edge of the coating, exposed to red orange rust, and water was running through the coating.",
+    "Probable Cause": "The failure of the sealing or coating caused by ageing water vapor to enter and cause corrosion.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up corrosion zones, temporarily close after grinding",
+    "Medium- and Long-Term Repair Recommendations": "Completely remove the aluminum to St3 level, re-spray the corrosion-resistant paint and strengthen the seal",
+    "Follow-Up Inspection Focus": "Extended extent of corrosion, sealing and free-forming of the clay"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White outer covering with local characteristics, with corrosion holes and curved metal rods",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover or accessory cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom of the hull connects the point holes and the metal rods bend to the right",
+    "Key Visual Evidence": "Red orange markings on the rim of the hole, metallic rods are abnormally curved",
+    "Probable Cause": "Sealing failure or corrosion of solids causing corrosion, electrostatic deformation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Dent tower inspection corrosion depth and rod function, anti-corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Correction or replacement of metal rods, sealing repair of damaged shell",
+    "Follow-Up Inspection Focus": "Rust point and surrounding coating, bending rod stability"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

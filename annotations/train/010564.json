@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade surface Localized, linear traces of vertical to dark color on white marble",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The position of the blade along the longitudinal (directional) convex line, through the image's visible region",
+    "Key Visual Evidence": "The image center shows a dark linear gap, contrasting with the surrounding white surface, showing a continuous intersection.",
+    "Probable Cause": "Manufacturing process defects or fatigue loads that cause the silicon layer to crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended that close-up examination or knock-out tests be conducted to determine the depth of cracks and whether they involve structural layers.",
+    "Medium- and Long-Term Repair Recommendations": "If the structure is found to be open, it is necessary to inject repair and surface strengthening to prevent water intrusion.",
+    "Follow-Up Inspection Focus": "Extend and double-expansion of the vertical connecting/combined line area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

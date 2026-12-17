@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tube attachment facility locally characterized with fine longitudinal traces of intermediate components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Pillars of the Arch",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Middle vertical surface, linear distribution, long and visible part 1/3",
+    "Key Visual Evidence": "A black fine linear trace on a white surface, with clear edges",
+    "Probable Cause": "Installment of transportation machinery for scratching or light impact by force",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, close-up depth of trail",
+    "Medium- and Long-Term Repair Recommendations": "If the wound and base material are polished, the corrosion-proofing process",
+    "Follow-Up Inspection Focus": "The trace and surrounding coating condition, observing whether erosion has widened"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

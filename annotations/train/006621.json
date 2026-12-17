@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top blue covers and curved metal rods, background lawn",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover top and attached metal rods (suspected to be a lightning bolt or sensor support)",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Location of the top blue surface of the nacelle and above the base of the metal rod",
+    "Key Visual Evidence": "Blue surface with gray-white patches, metallic bearing with undesigned curves",
+    "Probable Cause": "coating aging or environmental corrosion; bending of the bearing may be caused by strong winds or thunderstorms",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent inspection of the coating, depth of damage and fixed status of the bearings is recommended",
+    "Medium- and Long-Term Repair Recommendations": "Repair coating and prevent corrosion, correction or replacement if the material is seriously deformed",
+    "Follow-Up Inspection Focus": "Nacellar top coating condition and metal rods root sealing and deformation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

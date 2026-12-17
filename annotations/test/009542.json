@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray tower has a vertical, deeply subtle line on the left side of the surface, and the image is blurred.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The image extends vertically to the left, through the visible area",
+    "Key Visual Evidence": "A deep, thin vertical line with a clearer edge but no shadows or connections",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended to arrange close-up inspection of the site to confirm the nature of the lines",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are found to be intact, they should be detected and remedied.",
+    "Follow-Up Inspection Focus": "The vertical line area and surrounding coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

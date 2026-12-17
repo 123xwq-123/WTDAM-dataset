@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Images for blue sky and grass, windless structure",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unidentified components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "Images with only sky and grass, no targeted components",
+    "Probable Cause": "Angle deviation or untargeted target",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot of effective images of wind power structures",
+    "Medium- and Long-Term Repair Recommendations": "Optimized routes to ensure target coverage",
+    "Follow-Up Inspection Focus": "The data is then sent to the user."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

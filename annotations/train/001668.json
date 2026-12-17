@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind blade, locally characterized, background grassland, surface with green dot lines",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Blade (Local/Edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface on the lower right of the image, limited to a small range",
+    "Key Visual Evidence": "White coating surface irregular green dot and linear traces, suspected coating falling off or oddities attached",
+    "Probable Cause": "The impact or surface markings are not known for certain.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface confirms trace properties and repairs coating if damaged",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspections to monitor the coating status of the area",
+    "Follow-Up Inspection Focus": "Green trace areas and surrounding coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

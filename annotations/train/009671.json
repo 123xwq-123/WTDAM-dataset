@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white wind turbine has a horizontal, dark linear trace on the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade is a type of adhesive (sometimes called a back-end adhesive).",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is visible through the region along the horizontal axis of the curve",
+    "Key Visual Evidence": "The center of the weld is a dark irregular fine line, contrasting with the white surface.",
+    "Probable Cause": "Fatigue loads or manufacturing defects that cause adhesive layer cracks",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deploy close-up or drone re-examination to determine the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If the structure is open, the seal is fixed and the surface cracks are sealed.",
+    "Follow-Up Inspection Focus": "The adhesive extends to the area and surrounding surfaces of the joint"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

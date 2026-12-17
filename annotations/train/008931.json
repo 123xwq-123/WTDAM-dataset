@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Cylindrical component edge coating stripped, exposed inside yellow, with fibrous scissors",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange is connected to the edge of the tower.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local banding area of the component edges",
+    "Key Visual Evidence": "The edge coating is missing, exposed to a yellow bottom, with fibrous scaly tapers",
+    "Probable Cause": "Long-term vibration or mechanical collision causes coating damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up damaged areas, repaint corrosion paints",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of structural thickness during inspection and strengthening of protection when necessary",
+    "Follow-Up Inspection Focus": "Side flange connections and other edge seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

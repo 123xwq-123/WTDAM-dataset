@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metallic components zinc chain connection parts, coating, stripping and corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The door chain connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal plate surface, fragmented at the top of the chain",
+    "Key Visual Evidence": "White paint is bubbling off, red orange layer is exposed, and the point is dense.",
+    "Probable Cause": "Long-term wind erosion leads to coating aging, water vapor generates electrical and chemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning of corrosion areas and corrosion-resistant paint treatment",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of plate thickness, local replacement or strengthening when necessary",
+    "Follow-Up Inspection Focus": "The use of the brush to connect bolts and extend the edges of the brush"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

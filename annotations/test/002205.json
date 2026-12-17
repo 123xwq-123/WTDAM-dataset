@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade tip is completely torn and separated from the subject.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (leaf area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade at the end of the leaf tip",
+    "Key Visual Evidence": "Clear gaps and separation between the tip and subject",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, setting up a safe alert area to prevent debris from falling",
+    "Medium- and Long-Term Repair Recommendations": "Remove damaged blade or professional leaf tip, investigate the cause of rupture",
+    "Follow-Up Inspection Focus": "If the blade root and the remaining structure have any stretching cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

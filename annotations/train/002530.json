@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metallic beams locally marked, background grassland, black spots on the surface",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "White metallic beams/barbed",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Lower left corner and surface locations, dot-shaped fragment distribution",
+    "Key Visual Evidence": "Several tiny dark spots on the white paint surface, suspected of peeling off the paint surface",
+    "Probable Cause": "Environmental ageing or slight mechanical friction causes coating to fail",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the paint without immediate treatment and after regular maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of the integrity of the coating of the attached facility to prevent corrosion from spreading",
+    "Follow-Up Inspection Focus": "Coating of similar ground accessories"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower locally inscribed, with rings pointing towards the windmill and a fine, long arched mark",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower cylinder center ring weld below, linearly distributed in arc",
+    "Key Visual Evidence": "Continuous fine-arcuate traces, clear edges, and distinctly different colours with the surrounding coating",
+    "Probable Cause": "May be used for welding residual stress or mechanical scratching",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent close-up eye examination and penetration scans recommended",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are to be grinded to a halt, if the scratches are to be repaired, the coating is repaired.",
+    "Follow-Up Inspection Focus": "The direction of the trace endpoint and the area of the same height of the weld"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

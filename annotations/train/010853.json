@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connections are marked with corrosion, coating, damage and suspected cracks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connecting section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower flange linking ring band and right side flange edge",
+    "Key Visual Evidence": "Flange surface yellow orange corrosion, coating stripped, edges with fine black cracks",
+    "Probable Cause": "Environmental corrosion and shifting loads",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended close-up screening of cracks and corrosion prevention",
+    "Medium- and Long-Term Repair Recommendations": "The resulting cracks were repaired and repainted",
+    "Follow-Up Inspection Focus": "Flanges, welds and expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

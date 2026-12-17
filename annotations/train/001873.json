@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower base flange overlooking the connecting point, visible red orange erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base flange and connecting bolts",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange, disc surface, bolts, head, tower base, transition area",
+    "Key Visual Evidence": "White coating: falling, exposing metallic base material, red orange spots continuously distributed and with water flowing",
+    "Probable Cause": "Anti-corruption coating failure of ageing, humidity and electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "As soon as possible, arrange for close-up inspection on site, evaluate corrosion depth and bolts tightness",
+    "Medium- and Long-Term Repair Recommendations": "Completely remove corrosion resistant aluminum, re-brush high-performance coating, and replace severe corrosion bolts when necessary",
+    "Follow-Up Inspection Focus": "The bottom flange connections, bolts, pre-strength and extended corrosion range"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

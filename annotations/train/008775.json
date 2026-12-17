@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the wind turbine nacelle or tower on top of the white hull and support",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover/tower top and air obstacle light brackets",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Link to the top of the left edge, with a spot of the surface of the cartilage",
+    "Key Visual Evidence": "Left edge irregular black area, suspected coating falling off or missing material; surface black spots",
+    "Probable Cause": "Long-term outdoor exposure or mechanical impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Combined with the next periodic inspection close-up to confirm the nature and extent of the marginal damage",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, clean and repair, and if the wound and base material are damaged, corrosion prevention.",
+    "Follow-Up Inspection Focus": "nacelle cover edge connections and support base coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

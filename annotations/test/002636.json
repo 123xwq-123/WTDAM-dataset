@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white tower with the NORDTAN markings on the surface is localized with paint damage and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDTAN marks the left and bottom vertical near the ribbon, with a banded distribution",
+    "Key Visual Evidence": "The white paint surface is removed, exposing red orange corrosion products, concentrating on the vertical edges.",
+    "Probable Cause": "Coating Aging or slight friction causes the protective layer to fail, and water vapor to enter causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Grinding and coating of anti-fouling paints and face paints",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of coating status to assess whether large areas need to be repainted",
+    "Follow-Up Inspection Focus": "Concerns about the expansion of the erosion zone and the sealing of the seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

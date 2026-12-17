@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade: traces of vertical stripes on the local surface, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left-hand side of the image is perpendicular to the band",
+    "Key Visual Evidence": "The gray bands are distinctly different from the surrounding base colours, with smoother edges and horizontal bands.",
+    "Probable Cause": "Front-end corrosion repair or front-end protection belt installation",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection nearby inspection band edge adhesion status",
+    "Medium- and Long-Term Repair Recommendations": "Monitoring ageing if the patch is confirmed; regular checks if LEP are available",
+    "Follow-Up Inspection Focus": "whether the bars with edges and connections have risen or cracked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

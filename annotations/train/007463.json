@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower Local outer walls visible in a circular, colorless area",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower exterior walls right side single-sided circular area",
+    "Key Visual Evidence": "White coating with clear circular orange patches on the border, different in texture from the surrounding area",
+    "Probable Cause": "Local coating, removal or manufacture of repair marks",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Verify the transportation records to confirm that the known corrections are correct",
+    "Medium- and Long-Term Repair Recommendations": "Next time regular maintenance, local paint is preserved",
+    "Follow-Up Inspection Focus": "Circular area edges and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

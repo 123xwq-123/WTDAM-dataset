@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The structure is intersected by large areas of black patches, suspected of fungal or staining",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's interior walls are cornered",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Structural rectangles intersect and spread to the surface on either side",
+    "Key Visual Evidence": "Large black particle-like adhesives on the shallow base, irregular edges",
+    "Probable Cause": "Excessive humidity causes fungal growth or coating to fail",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site verification of black matter properties, clean surfaces and moisture measurement",
+    "Medium- and Long-Term Repair Recommendations": "Repair coating, inspection of seal and dehumidification systems",
+    "Follow-Up Inspection Focus": "The state of the coating and humidity of the surrounding corners"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

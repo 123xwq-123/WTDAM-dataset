@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structural surface locally marked with a graft repair mark and dark stains in the lower left corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Dark areas in the lower left corner and near the right-hand corner",
+    "Key Visual Evidence": "The gray repair belt and the bottom left corner of the screen are irregular black stains, and the surrounding coating falls off.",
+    "Probable Cause": "Pre-term maintenance residues or environmental moisture lead to coating aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the bottom left corner of the dirt, check if the base material is corrosive",
+    "Medium- and Long-Term Repair Recommendations": "Pre-corrective repairs to damaged coating, environmental moisture checking",
+    "Follow-Up Inspection Focus": "Whether the lower left corner area and the edge of the corrective band is enlarged"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

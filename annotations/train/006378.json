@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-powered components with black striped cracks and coating on the right side with repaired ribbon",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or tower exterior wall",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Components are distributed irregularly along the center of the cylinder",
+    "Key Visual Evidence": "The center of the strip is a black naked gap, the edges irregular, and the right side is covered with a wide band of ribbon.",
+    "Probable Cause": "Fatigue load or external impact causing the seams to crack and the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean up damaged areas, assess structural layer damage, temporary waterproof sealing",
+    "Medium- and Long-Term Repair Recommendations": "Grinding removes damaged coating, re-adhesive or reinforces, restores coating",
+    "Follow-Up Inspection Focus": "The joint extends the area and the symmetrical side surface"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower with large area of yellow corrosion and coating falling off the outside of the ring near weld",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower cylinder body and metal attachments on the left side",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Belt area near the weld and left-hand attachment",
+    "Key Visual Evidence": "White coating below yellow orange corrosion band, roughly stripped off the surface of the left side attachment",
+    "Probable Cause": "Coating Ageing or construction defects that cause water vapor to enter and cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close inspection of corrosion depth and coating force, surface cleaning and removal of lead",
+    "Medium- and Long-Term Repair Recommendations": "Remove the corrosion resistant paint and the surface paint after removal",
+    "Follow-Up Inspection Focus": "Expansion of the edge of the erosion region and welding of the left side attachments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

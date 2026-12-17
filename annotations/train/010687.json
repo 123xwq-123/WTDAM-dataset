@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover locally inscribed, surface coating, stripping, staining and suspected erosion points",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The name of the game is \"The NACELLE\"",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper left corner, top overhaul board and bottom local area, spotted distribution",
+    "Key Visual Evidence": "The surface of the paint in the upper left corner reveals the bottom material, the top covers the edges of the paint, and a dark erosion point below.",
+    "Probable Cause": "Long-term UV radiation, wind and sand rain erosion cause the coating to age and wear out, and local slight erosion.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean, grind and repaint the next time regular maintenance is done to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of overall coating condition, re-spraying high performance corrosion resistant coating when necessary",
+    "Follow-Up Inspection Focus": "Coating: Are the areas of the strip expanded and the coating is unpolluted"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

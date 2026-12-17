@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle on the back of the hub connecting to the wind turbine overlooks the inscription, surface coating, damage and scarring.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle connects to the hub area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "External surface of the hub and top of the nacelle",
+    "Key Visual Evidence": "White paint irregularly falls out of the bottom, with a crater of pitfalls on the surface",
+    "Probable Cause": "Ice or stray impact, combined with coating aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface and examine the depth of damage during the next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, corrosion prevention and spraying",
+    "Follow-Up Inspection Focus": "Hub surface coating and nacelle sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind structure localized, upper right corner black linear gaps visible, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edge area of the upper right corner of the image, distributed vertically",
+    "Key Visual Evidence": "A distinct black gap at the intersection of the white surface and the grassland, interrupting material continuity",
+    "Probable Cause": "Fatigue load or rupture of adhesive",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently recommended that drones be given close inspection to confirm the nature of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are identified, they need to be grinding, sanding and reinforcing.",
+    "Follow-Up Inspection Focus": "The direction of the cracks and the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

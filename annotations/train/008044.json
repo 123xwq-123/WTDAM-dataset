@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The structural metal tower shelves are located in outdoor snow, with a frontal shield, and a dark background.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The structure of the tower is a \"suspicious wind tower\"",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No clear damage distribution",
+    "Key Visual Evidence": "The tower's body contours are vertical, without curves or fractures, but surface details are not recognizable",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "High-resolution images or close-up on-site inspections are recommended",
+    "Medium- and Long-Term Repair Recommendations": "Detailed inspection and repair plan",
+    "Follow-Up Inspection Focus": "The connecting nodes of the tower, the Laso system and the basic connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

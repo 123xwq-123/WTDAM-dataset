@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's exterior wall connects the white walls, which are torn up, and the inner black components are exposed.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall and connecting accessories",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The gray metal attachment below the tower wall-facing connecting area",
+    "Key Visual Evidence": "The white wallboard irregularly tears and folds out, the edge coating is stripped, the inner black pole is visible",
+    "Probable Cause": "The impact or failure of the connector resulting in tearing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site screening of cracks depth, assessment of stability and prevention of parts falling off",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged boards, strengthen connections, re-corrupt coating",
+    "Follow-Up Inspection Focus": "The connection point and surrounding weld, bolts, are tight"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

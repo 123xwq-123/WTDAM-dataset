@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle rectangular repair of the cover and surrounding coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the nacelle outer shell.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Center and left rectangular cover, irregularly sliced",
+    "Key Visual Evidence": "Large areas of white paint have fallen off, exposing the underlying material, and left-handed fragments have been stripped",
+    "Probable Cause": "UV radiation ageing, wind and sand erosion or heat expansion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, clean up repaints when regular maintenance is done next",
+    "Medium- and Long-Term Repair Recommendations": "Check the corrosion of the base material and replace the local spraying of the corrosion resistant paint if necessary",
+    "Follow-Up Inspection Focus": "Whether the area of damage has been enlarged and the base material has been eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

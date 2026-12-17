@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-electric component surface, metallic conduction fixed through black bands, with few spots on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface and metal conductors",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Slash spots around the guidance track and at the bottom right corner, with bands covering the connections",
+    "Key Visual Evidence": "Red orange spots in the lower right corner of the image suggested the coating fell off; black ribbon crosses a fixed non-standard",
+    "Probable Cause": "Spots caused by strikes or aging; ribbons indicate that the original connector may be broken",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "On-site inspection of the steering wheel fixed bolts, cleaning and assessment of the depth of the spots",
+    "Medium- and Long-Term Repair Recommendations": "Replace connectors according to design specifications, local coating repairs",
+    "Follow-Up Inspection Focus": "Changes in the fixed direction and spotting"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

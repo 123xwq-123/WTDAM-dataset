@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top ventilation structure and surface of the casing",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle roof covers and top ventilation components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right-hand area of the top cover, the bottom of the cylinder component connecting gaps and the bottom-right corner metal part base",
+    "Key Visual Evidence": "The unusual paint surface is plaque-free, the base material is visible, and the connections are dark scars",
+    "Probable Cause": "Long-term UV and wind erosion lead to coating ageing, and sealant weakening of connections",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces and repaint corrosion resistant, check connections and seal",
+    "Medium- and Long-Term Repair Recommendations": "If the corrosion is expanded, the corrosion needs to be removed and the protective coating reapplied, strengthening the waterproof seal",
+    "Follow-Up Inspection Focus": "Coating, damage expansion, corrosion area change, sealing of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

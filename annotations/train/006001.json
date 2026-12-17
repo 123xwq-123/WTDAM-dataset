@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White painted tower exterior wall locally, red orange patches on the right",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Block-like distribution along the right-hand side of the image, along a fine line or at the point of intersection",
+    "Key Visual Evidence": "Red orange oxide buildup, coating, striped edge irregularities",
+    "Probable Cause": "Coating Local damage to base material oxidation or external corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface cleaning, de-washing and local repainting",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attach force, wear resistance when necessary",
+    "Follow-Up Inspection Focus": "Erosion areas and other parts of the tower of the same height"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

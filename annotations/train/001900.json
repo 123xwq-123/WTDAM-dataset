@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle overlooking the top of the hub",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle liner and hub connecting flange",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle side coating and hub connecting flange near surface",
+    "Key Visual Evidence": "White coating with red orange spots on the surface, and the black stain on the flange connecting the surface is suspected of being sealed.",
+    "Probable Cause": "Coating aging outdoor exposure leads to erosion, connecting seals aging and ashes absorption",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Install on-board checks, clear the checkpoints and confirm the sealing status",
+    "Medium- and Long-Term Repair Recommendations": "Anti-corrosion treatment of corrosion zones and replacement of seals when necessary",
+    "Follow-Up Inspection Focus": "Complete sealing and coating of nacelle and hub connecting flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

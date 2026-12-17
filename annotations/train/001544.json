@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the tower is locally marked with three round gray spots on the surface connecting the nacelle.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top and bottom of the tower are connected by a nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The outer wall of the tower, three circular areas arranged in a triangle",
+    "Key Visual Evidence": "White tower Surface has three rules of grey circular plaques, smooth edges, and color inconsistent with surroundings",
+    "Probable Cause": "The resulting coating may be removed after a previous local repair or slight impact.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next periodic inspection to close-up the plaque's nature and exposure to base material",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface treatment and repainting to prevent corrosion",
+    "Follow-Up Inspection Focus": "The top coating and the nacelle connecting flange are unusual."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

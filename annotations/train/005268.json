@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Details of the top flange connecting to the tower with the circumference of the sail, visible corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The system connecting the flange and the cylinder",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower top flange connecting gaps and edges to the circumference of the circumference",
+    "Key Visual Evidence": "Red orange markings on the side of the bridge, coating exposing the metal to damage",
+    "Probable Cause": "Environmental moisture penetrates the flange, causing the corrosion layer to fail",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be maintained, remove the coating and add corrosion-resistant paint",
+    "Medium- and Long-Term Repair Recommendations": "Check and replace seals to prevent water vapour from entering",
+    "Follow-Up Inspection Focus": "The folding of the rotor and the folding of the flange bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

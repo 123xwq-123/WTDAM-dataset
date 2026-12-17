@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local surface coating large area of erosion and erosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area of tower surface, striped or fragmented",
+    "Key Visual Evidence": "Large area of white paint, yellow underpainting and corrosion marks, irregular edges",
+    "Probable Cause": "UV ageing, temperature and water vapor cause coating failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Periodic maintenance of window surfaces, de-washing and local repainting",
+    "Medium- and Long-Term Repair Recommendations": "Assess the overall state of the country's corruption and, where necessary, develop a comprehensive corruption overhaul plan",
+    "Follow-Up Inspection Focus": "Whether the area is corrosive and the coating of other parts of the tower"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade Local white surface, clear along the edge of the blade, with a small black spot at the center",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the component is centrally oriented, single-pointed, and the surface is relatively small.",
+    "Key Visual Evidence": "A small black spot in the center of the image, suspected of paint peeling or a tiny crater, with no cracks or signs of enlargement",
+    "Probable Cause": "The first is that the carrier is not able to determine whether the carrier is a clutch or a clutch is a clutch.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The report also states that the government has not been able to address the issue of the issue of the use of the internet.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged and enlarged, local paint repairs to prevent corrosion",
+    "Follow-Up Inspection Focus": "The black spot location and the surrounding area of the back edge of the crater"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

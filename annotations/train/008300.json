@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle exterior exterior exterior locally inscribed with a windshield",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The area outside the nacelle (extraterrestrial area of the heat-shedding window)",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Lower right side window structure",
+    "Key Visual Evidence": "A black abnormal gap in a blade sequence that is not shaped like a normal blade closure",
+    "Probable Cause": "The blade is loosened by external impact or prolonged vibration.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection of the blade nearby",
+    "Medium- and Long-Term Repair Recommendations": "If loose or falling is confirmed, tighten or replace the treatment",
+    "Follow-Up Inspection Focus": "The blade is made of a single sheet of glass, with a single sheet of glass, and a single sheet of glass."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

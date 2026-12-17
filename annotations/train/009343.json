@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White coating: two yellow orange spots on the edge of the structure",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural edges or tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The boundary of the component, the distribution of points, the range limitations",
+    "Key Visual Evidence": "Larger irregular spots on the left side, ring-shaped spots on the right side, coating damage visible",
+    "Probable Cause": "Coating Local damage causes exposure to base material, environmental moisture causes corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface de-washing and repainting for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating, attach force, and expand the repair range if necessary",
+    "Follow-Up Inspection Focus": "Changes in the surface area of the erosion point and state of the edge coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

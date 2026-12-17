@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root and the hub connecting the flange are spelled out, visible structure separation and damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root and hub connecting flange",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root flange connecting interface and body area",
+    "Key Visual Evidence": "The flange connects a large black gap, the shell tears open and the material breaks the edges clear.",
+    "Probable Cause": "Extreme wind loads or accumulated fatigue that causes structural failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate emergency shutdown and lockdown of the turning point, setting up a warning zone",
+    "Medium- and Long-Term Repair Recommendations": "Need for a loss-free test evaluation, with the highest possibility of replacing the blade or major structural repair",
+    "Follow-Up Inspection Focus": "The screw is a type of electrical connector."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

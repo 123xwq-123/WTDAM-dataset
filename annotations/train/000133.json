@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White-winged debris scattered over the grass, with people in colored clothes, suspected of drones, standing next to the plane.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected drone wreckage",
+    "Component System": "Non-wind power structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage; Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The whole structure is completely destroyed, and the rubble is scattered over the grass",
+    "Key Visual Evidence": "White tubular wing rupture, scaly skin, internal structure exposed, black burning traces",
+    "Probable Cause": "Suspected of being shot down or hit by a high-speed vehicle",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Verify the source and location of the image, and confirm whether the wind equipment is waves",
+    "Medium- and Long-Term Repair Recommendations": "Strengthened border security monitoring in wind farms",
+    "Follow-Up Inspection Focus": "The wind farm area and the blade or tower that may be affected"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

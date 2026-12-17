@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle cover top moulded area, visible scattering of heat and various black stripes",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle cover is covered with a scalp",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle covers top layer, scattering over the top of the heat sink, a total of 3-4 sparse stripes",
+    "Key Visual Evidence": "White fur surface with irregular black stripes that conform to the characteristics of waterproof tape or sealed coating",
+    "Probable Cause": "Long-term vibrational fatigue caused by ruptured or failed sealants temporary blockage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Check the tower as soon as possible, remove the covers and confirm the true condition of the cracks below.",
+    "Medium- and Long-Term Repair Recommendations": "Remove temporary repairs, polish and repainting of corrosion resistance",
+    "Follow-Up Inspection Focus": "Black repair area and expansion of crack in the cage, internal water footprints"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

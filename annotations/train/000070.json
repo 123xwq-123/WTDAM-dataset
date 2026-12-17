@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower collapses, the blade breaks and falls to the ground",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower and blade",
+    "Component System": "tower structure/blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower base and the blade as a whole.",
+    "Key Visual Evidence": "The tower is flat, the bottom is separated from the base, the blade is shattered and the debris is scattered.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, prevention of secondary disasters, launch of accident investigation",
+    "Medium- and Long-Term Repair Recommendations": "Demolition of wreckage, rebuilding of foundations and towers, analysis of failure causes",
+    "Follow-Up Inspection Focus": "Other equipment tower welds, basic connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

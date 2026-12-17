@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The interior corner of the tower is bordered by a green and white surface with a striped white edge",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's interior wall or platform edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The white surface is a marginal area with small spots scattered on the green surface",
+    "Key Visual Evidence": "White surface with grey-blue markings; green surface with black patches",
+    "Probable Cause": "Construction traces, signs of light rust or early corrosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the area for contamination during the next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, the local corrosion resistance is added.",
+    "Follow-Up Inspection Focus": "White edge and green coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

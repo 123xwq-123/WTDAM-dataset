@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally featured in the nacelle exterior and general style foam connections",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles and air conditioning components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle outer rings to the connecting and surrounding surfaces",
+    "Key Visual Evidence": "The black lines are continuous, the surface is black with black spots",
+    "Probable Cause": "Long-term outdoor exposure to sealed aging or dust deposits",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface of the filler, check the integrity of the seal",
+    "Medium- and Long-Term Repair Recommendations": "If the seal fails, re-seal the seal",
+    "Follow-Up Inspection Focus": "Nacelles exterior welding seal and coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

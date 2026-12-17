@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the nacelle exterior side of the case, orange patches and algorithm marking boxes",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle side of the outer vertical line is directly perpendicular to the edge area, presenting a slit-like pattern",
+    "Key Visual Evidence": "White paint surface orange irregular patches, marked as damaged, with some areas exposed to dark underlying",
+    "Probable Cause": "Long-term outdoor aging and slight stresses cause coating failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the next time regular maintenance occurs to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the seal and re-cover the protective layer when necessary",
+    "Follow-Up Inspection Focus": "development of the damaged area and whether the corresponding position inside the nacelle is damp"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

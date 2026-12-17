@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The back of the nacelle is inscribed with the outer membrane and the exhaust pipe, where abnormalities in corrosion and adhesion are seen.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle plugs and exhaust pipes",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle exterior is the top left corner surface and the bottom pipe rings are connected to the intersection",
+    "Key Visual Evidence": "The upper left corner of the paint film shows a red orange patch, which is then exposed to yellow orange streaks.",
+    "Probable Cause": "Outdoor environment causes coating ageing, malfunctioning, corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up corrosion zones and temporary anti-fouling treatment",
+    "Medium- and Long-Term Repair Recommendations": "Re-coating and replacement of ageing seals after grinding",
+    "Follow-Up Inspection Focus": "If the corrosion is expanded, there are no cracks in the interlayer"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

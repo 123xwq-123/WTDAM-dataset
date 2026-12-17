@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image shows a white, local surface and a green vegetation background with darker light.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "White surface structure (suspected to be a nacelle or tower)",
+    "Component System": "Nacelle structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area, pointed or small block distribution of white component surface on the right",
+    "Key Visual Evidence": "White surface with irregular grey/orange patches, suspected coating, stripping or severe dirt",
+    "Probable Cause": "The resulting effects of the effects of environmental erosion, bird droppings or foreign force friction are not known.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next routine inspection is recommended for close inspection of the area.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, it is recommended to clean and repair the local corrosion.",
+    "Follow-Up Inspection Focus": "Integrity of the coating area and whether there is corrosion of the base material"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "assessment_fields": 24,
+  "fields": [
+    {
+      "code": "D1",
+      "group": "Image Caption",
+      "field_name": "Brief Description",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "O1",
+      "group": "Image Caption",
+      "field_name": "Image Quality",
+      "type": "ordered",
+      "canonical_values": [
+        "Low",
+        "Medium",
+        "High",
+        "Insufficient visual evidence"
+      ]
+    },
+    {
+      "code": "D2",
+      "group": "1. Component Identification",
+      "field_name": "Component Name",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "C1",
+      "group": "1. Component Identification",
+      "field_name": "Component System",
+      "type": "composite",
+      "canonical_values": [
+        "Tower structure",
+        "Blade structure",
+        "Nacelle structure",
+        "Ancillary facilities",
+        "Foundation structure",
+        "Unknown"
+      ]
+    },
+    {
+      "code": "B01",
+      "group": "2. Damage Assessment",
+      "field_name": "Assessable",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "B02",
+      "group": "2. Damage Assessment",
+      "field_name": "Damage Present",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "C2",
+      "group": "2. Damage Assessment",
+      "field_name": "Damage Type",
+      "type": "composite",
+      "canonical_values": [
+        "Coating damage",
+        "Corrosion",
+        "Crack",
+        "Fracture",
+        "Structural deformation",
+        "Impact damage",
+        "Ablation",
+        "Connection abnormality",
+        "No damage",
+        "Insufficient visual evidence"
+      ]
+    },
+    {
+      "code": "D6",
+      "group": "2. Damage Assessment",
+      "field_name": "Reason Not Assessable",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "D4",
+      "group": "2. Damage Assessment",
+      "field_name": "Damage Location and Extent",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "D3",
+      "group": "2. Damage Assessment",
+      "field_name": "Key Visual Evidence",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "D5",
+      "group": "2. Damage Assessment",
+      "field_name": "Probable Cause",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "O2",
+      "group": "2. Damage Assessment",
+      "field_name": "Damage Trend",
+      "type": "ordered",
+      "canonical_values": [
+        "Stable",
+        "Gradual deterioration",
+        "Rapid deterioration",
+        "Insufficient visual evidence",
+        "⊥"
+      ]
+    },
+    {
+      "code": "O3",
+      "group": "3. Potential Risk Impact Analysis",
+      "field_name": "Impact on Structural Safety",
+      "type": "ordered",
+      "canonical_values": [
+        "None",
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    {
+      "code": "B07",
+      "group": "3. Potential Risk Impact Analysis",
+      "field_name": "Impact on Operational Reliability",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "B08",
+      "group": "3. Potential Risk Impact Analysis",
+      "field_name": "Impact on Service Life",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "B03",
+      "group": "4. O&M and Response Recommendations",
+      "field_name": "Shutdown / Derating / Enhanced Monitoring Recommended",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "D7",
+      "group": "4. O&M and Response Recommendations",
+      "field_name": "Short-Term Actions",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "D8",
+      "group": "4. O&M and Response Recommendations",
+      "field_name": "Medium- and Long-Term Repair Recommendations",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "D9",
+      "group": "4. O&M and Response Recommendations",
+      "field_name": "Follow-Up Inspection Focus",
+      "type": "descriptive",
+      "canonical_values": null
+    },
+    {
+      "code": "B05",
+      "group": "5. Uncertainty Notes and Investigation Recommendations",
+      "field_name": "Additional Imaging Recommended",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "B04",
+      "group": "5. Uncertainty Notes and Investigation Recommendations",
+      "field_name": "On-Site or Historical Data Verification Recommended",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "B06",
+      "group": "5. Uncertainty Notes and Investigation Recommendations",
+      "field_name": "Image-Only Maintenance or Shutdown Decision Recommended",
+      "type": "binary",
+      "canonical_values": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "code": "O5",
+      "group": "6. Conclusions and Recommendations",
+      "field_name": "Confidence",
+      "type": "ordered",
+      "canonical_values": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    {
+      "code": "O4",
+      "group": "6. Conclusions and Recommendations",
+      "field_name": "Inspection Priority",
+      "type": "ordered",
+      "canonical_values": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    }
+  ],
+  "field_name_source": "Table 1 and Appendix 1.1/1.2 of the manuscript",
+  "report_group_order": [
+    "Image Caption",
+    "1. Component Identification",
+    "2. Damage Assessment",
+    "3. Potential Risk Impact Analysis",
+    "4. O&M and Response Recommendations",
+    "5. Uncertainty Notes and Investigation Recommendations",
+    "6. Conclusions and Recommendations"
+  ],
+  "multi_label_delimiter": "; ",
+  "o1_ordinal_values": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "o1_abstention_value": "Insufficient visual evidence",
+  "o1_legacy_aliases_normalized": {
+    "Fair to clear": "Medium",
+    "Occluded": "Low"
+  },
+  "o2_ordinal_values": [
+    "Stable",
+    "Gradual deterioration",
+    "Rapid deterioration"
+  ],
+  "o2_abstention_value": "Insufficient visual evidence",
+  "o2_abstention_symbol": "⊥",
+  "value_policy": "Translate archived values without reassigning labels. Source exceptions remain documented in metadata/quality_flags.csv."
+}

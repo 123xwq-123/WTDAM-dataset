@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle tail metal maintenance platform, visible corrosion and coating falling off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Nacelles are a metal maintenance platform.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Surface, edges and supporting levers for connecting metal platforms",
+    "Key Visual Evidence": "The metal plate has a large area of red orange spots, the edge paint surface is severely stripped, and the connecting area is dark stained.",
+    "Probable Cause": "Long-term humid outdoor environment, corrosion resistant coating aging failure leads to corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the filler and re-brush the corrosion-resistant paint, clean the contaminants at the connections",
+    "Medium- and Long-Term Repair Recommendations": "Check the bolts for tightness and replace severely corrosive parts when necessary",
+    "Follow-Up Inspection Focus": "Expansion of platform corrosion, degree of corrosion of connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

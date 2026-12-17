@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle is white cylindrical at the rear and the bottom of the spark plugs are local",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle or cooling system components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom flange of the cylinder, the connecting point and the lower edge, the upper edge of the heat dissipation film",
+    "Key Visual Evidence": "The flange is suspended beneath the flange with black/orange fluid floating, and the fringe of the scattered heat is stained, suspected of erosion or leakage.",
+    "Probable Cause": "The failure of the seal causes rain to leak into the corrosion or leakage of mixed dust from the internal oil liquid.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will be to close-up the sealing and corrosion status of the seal.",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion requires the removal of corrosion resistance, if leakage requires the replacement of seals.",
+    "Follow-Up Inspection Focus": "Flange connections, heat dissipation areas and source of traces of the suspension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

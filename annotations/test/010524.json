@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle outer hull location, NORD mark, surface perforated hole",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Fracture; Structural deformation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORD sign above and near the N on the nacelle side",
+    "Key Visual Evidence": "The body of the metal is irregularly cracked, the edge material is missing, the paint surface is falling off",
+    "Probable Cause": "Strong force impact or mechanical squeeze",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, inspection of internal equipment and lines to prevent rainfall from entering",
+    "Medium- and Long-Term Repair Recommendations": "Assess the feasibility of repairing the structure and recommend replacing the damaged nacelle cover",
+    "Follow-Up Inspection Focus": "Connecting bolts and internal electrical components to the nacelle around the damaged area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

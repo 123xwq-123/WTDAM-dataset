@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical wind turbine locally, with main cylinder wall and side-by-side attachment pipe structure, green background",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel and associated pipes",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal connectors on the left side of the cylinder surface and the edges of the right side of the connecting rod",
+    "Key Visual Evidence": "The edges of metallic slices rise on the left side, with stains or marks on the surface; the right side of the slices are unevenly arranged in a clay shape",
+    "Probable Cause": "Long-term windborne vibration causes the connector to loosen or seal material to age",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the solidity of the left-hand metal and corrosion, cleaning and welding of the dirt",
+    "Medium- and Long-Term Repair Recommendations": "Remove coating and re-seal the bonding, tight connecting parts",
+    "Follow-Up Inspection Focus": "Left-hand connectors and connecting coating status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

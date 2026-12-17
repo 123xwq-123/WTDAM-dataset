@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade root and hub area connecting, lower left blade root coating dropped",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade root connects to the hub area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root left lower outer surface, striped and blocked distribution, larger area",
+    "Key Visual Evidence": "Large area of white paint missing, exposed red orange underneath, edges irregularly stripped",
+    "Probable Cause": "Airborne loads, UV aging or strikes caused the coating to fail",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Included in the recent maintenance plan, cleaned damaged areas and repainted",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting coating, assessing whether coating needs to be upgraded; monitoring whether it is expanded",
+    "Follow-Up Inspection Focus": "blade root coating damaged area and connection gap, symmetrical blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

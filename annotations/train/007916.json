@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray surface has a fine, dark linear trail.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Single-linear cracks extending from the left side to the mid-corner",
+    "Key Visual Evidence": "The line is straight, with a clear continuous deep line, and a straight edge.",
+    "Probable Cause": "It may be a surface cracking or a cleft of adhesive",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended close-up or drone inspection to confirm depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "Surface cracks can be closed and structural cracks need to be reinforced",
+    "Follow-Up Inspection Focus": "The stretching of the cracks and the surrounding areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Dark tower lower surface, irregular dark traces and vertical hanging at the bottom edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical area extending upwards and downward",
+    "Key Visual Evidence": "The bottom edge is irregular, dark stripe marks, with vertical dark hanging lines above",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Place nearby inspections to confirm trace properties",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, it is necessary to remove the coating and re-proof it",
+    "Follow-Up Inspection Focus": "The bottom flange connections and similar trace areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

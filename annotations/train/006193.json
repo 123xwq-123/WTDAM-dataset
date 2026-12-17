@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metallic striped structure, rule triangle cast textures, background gray-white plane",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The following is a list of the most common types of metallic striped components:",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area of the central triangle between the two protrusions of the component is very small.",
+    "Key Visual Evidence": "Small black spots or craters, suspected of dropping off the coating, no underlying material erosion",
+    "Probable Cause": "Micro-particle impact or manufacturing defects, insufficient evidence of environmental corrosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The new system will include routine inspections to see if the spots are expanding.",
+    "Medium- and Long-Term Repair Recommendations": "If there is a widening or trace, local coating is used to repair the damage.",
+    "Follow-Up Inspection Focus": "The trend of change in the spots and the connections around them"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

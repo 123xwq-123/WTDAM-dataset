@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade root and hub connecting area specification, white components and flange structure",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade root and hub connectivity",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade root connects to the hub flange",
+    "Key Visual Evidence": "A thin, long black object, with a vertical downward slope, is visible at the connection gap, and is suspected of loosening cables or attachments.",
+    "Probable Cause": "Long-term vibration causes small attachments or cables to loosen",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning suspended objects, checking the seals and attachment tightness of the connections",
+    "Medium- and Long-Term Repair Recommendations": "Regularly inspect the connection points to prevent the alien falling and causing secondary damage",
+    "Follow-Up Inspection Focus": "blade root bolts connections and lightning protection system"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

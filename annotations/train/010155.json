@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Vertical flow marks on the edges and back surfaces of white arched components in a dim environment",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower interior wall or flange connecting edges",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical distribution area of the background wall and component edges",
+    "Key Visual Evidence": "Multiple vertical dark streaks and spots, roughly flat on the edges of the components",
+    "Probable Cause": "Long-term rain brushing or wet environments lead to coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-filmed after improved lighting to confirm surface trace properties",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be broken or corrosive, local repainting is done.",
+    "Follow-Up Inspection Focus": "Integrity and expansion of corrosion in the region"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

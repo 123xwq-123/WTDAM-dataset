@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle connecting gaps, exposed inner cables and wavelength tubes",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior connections",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Nacelles outside the connecting point of the connecting point of the connecting point of the connecting point",
+    "Key Visual Evidence": "There are distinct gaps in the outer welding pads, and there is black banding inside the tubes and cables exposed.",
+    "Probable Cause": "Long-term vibration leads to loosening of the connecting bolts or sealing aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install tower inspections, tighten loose connections and temporary lockdown",
+    "Medium- and Long-Term Repair Recommendations": "Replacing seals and re-calibration of the coat position",
+    "Follow-Up Inspection Focus": "Connecting bolts, tightness and cable insulation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

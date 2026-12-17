@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally characterized, visible bolts and black markings bands",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle outer shell/ whole flow cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White sheet metal plating, linearly distributed along the edges of the patch",
+    "Key Visual Evidence": "The gaps are significantly wider than normal assembly spacing, and the edge bolts are not seen to break around but the gap is open.",
+    "Probable Cause": "Long-term vibration leads to decreased tensile strength of the fastener",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, tower inspections, tightening loosening connections and sealing inspections were arranged.",
+    "Medium- and Long-Term Repair Recommendations": "If the ageing seal is replaced, check for fatigue-free cracks in the surrounding structure",
+    "Follow-Up Inspection Focus": "The sealing state of the intersection and the integrity of the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

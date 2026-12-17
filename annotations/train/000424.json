@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower flange connecting ring-shaped brown yellow erosion area",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower section connecting flange rings to the area and bolts around",
+    "Key Visual Evidence": "The brownish yellow mark covers the gaps in the flange and the surrounding coating area, contrasting sharply with the white coating.",
+    "Probable Cause": "Anti-corruption coating aging falls off or flange sealing failure causes corrosion of base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection to confirm depth of corrosion and coating",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion coating after removal to check if the seal is not working",
+    "Follow-Up Inspection Focus": "Flange connections extended and bolts state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local printing on the edges of the wind turbine components, with irregular block marks on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade leading edge or edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges of the components are banded",
+    "Key Visual Evidence": "Gray-white block marks with yellow lines, coating, stripping or repairing layer aging",
+    "Probable Cause": "Wind-sand erosion or coating",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection is recommended for close inspection to determine the depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "Clean the surface and re-spray the corrosion-resistant coating or apply the protective belt",
+    "Follow-Up Inspection Focus": "Coating Expansion and whether there are cracks around it"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

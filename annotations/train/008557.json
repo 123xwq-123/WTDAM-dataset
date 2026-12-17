@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structures intersecting black-brick marks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is approximately 1/3 of the width of the image.",
+    "Key Visual Evidence": "Black carbonated or smoked-like material, in stark contrast to white coating",
+    "Probable Cause": "Suspected lightning or electrical failure caused surface erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Near-range inspection to confirm depth and nature of combustion",
+    "Medium- and Long-Term Repair Recommendations": "Cleaning the burning surface, re-sealed and inspecting the inside",
+    "Follow-Up Inspection Focus": "The weld around the tower and other welds around the tower"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

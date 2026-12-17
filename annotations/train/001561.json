@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White linear edge structure on the grassland background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Linear facilities on the ground",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The edges of the components are smooth, white material complete, without cracks, corrosion or deformation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is that the patient is not being treated with special treatment and is observed regularly.",
+    "Medium- and Long-Term Repair Recommendations": "Maintenance of the facilities at regular site stations without repair",
+    "Follow-Up Inspection Focus": "Concern for the integrity of the ground facilities and surrounding vegetation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

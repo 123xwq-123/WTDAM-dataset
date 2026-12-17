@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray-white flat surface with few black spots and fine long-line marks",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is scattered in the lower right and middle corners, with smaller scope.",
+    "Key Visual Evidence": "Black line marks in the lower right corner, black spots in the middle of the fragment, no base material exposed or metal corrosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will confirm the proximity of the aircraft without immediate stop.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs can be made to prevent corrosion",
+    "Follow-Up Inspection Focus": "The surface of the area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

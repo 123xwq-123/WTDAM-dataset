@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved structural area, marked with the nickname NORDTANK nickname, background grassland",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Text to mark the lower left edge, dotted and slashed distribution",
+    "Key Visual Evidence": "White paint, exposed base material, red orange markings visible",
+    "Probable Cause": "coating aging or external impact causing damage, causing corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to be maintained, grind the corrosion parts off and apply corrosion-resistant paint",
+    "Medium- and Long-Term Repair Recommendations": "Incorporating the marginal corrosion zone into the regular anti-corrosion inspection program",
+    "Follow-Up Inspection Focus": "Whether the erosion point is enlarged, surrounding coating attached to the force"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

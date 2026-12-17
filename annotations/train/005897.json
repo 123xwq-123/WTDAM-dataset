@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower white surface, local with letter markings, visible visible cracks and coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Located near the letter mark, the cracks extend slanted, covering the letter area",
+    "Key Visual Evidence": "Clear cracking path, red orange corrosion material exposed at the cracks, and the surrounding paint film cracked",
+    "Probable Cause": "Structural fatigue or welding defects resulting in cracking and stress corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "It is recommended to stop or limit power immediately and arrange for a spotless detection to confirm the depth of the cracks.",
+    "Medium- and Long-Term Repair Recommendations": "The test results are then repaired by cutting or welding and re-proof coating",
+    "Follow-Up Inspection Focus": "direction of the stretch of the cracks and weld or stress concentration of the same type"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

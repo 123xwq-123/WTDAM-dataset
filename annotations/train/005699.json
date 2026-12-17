@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade trailing edge Locally damaged, cracked and cable falling",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip area at the back",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade trailing edge is located at the edge of the blade.",
+    "Key Visual Evidence": "The edges are clearly open, separated, the skin is peeled, the cable is black and hanging.",
+    "Probable Cause": "Fatigue or lightning strikes cause the adhesive to fail",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop and close-up inspection in high-altitude",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace leaf tips, check thunder protection systems",
+    "Follow-Up Inspection Focus": "blade trailing edge full length and thunder receiver connection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

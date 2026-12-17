@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey-white curved component local coating stripped, exposing yellow-white base",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local, irregularly splattered, smaller area of the component surface",
+    "Key Visual Evidence": "Gray white surface paint falling off, exposing yellow underlying and white repairing traces, and unordered edges",
+    "Probable Cause": "Strike or coating aging failure of attachment",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface cleaning and repainting during the next maintenance window period",
+    "Medium- and Long-Term Repair Recommendations": "Grinding, filling the holes and spraying the protective coating again",
+    "Follow-Up Inspection Focus": "whether there are cracks or layered expansion around the damaged area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

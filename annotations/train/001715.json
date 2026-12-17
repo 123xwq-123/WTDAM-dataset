@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white nacelle is red orange on top of the cover.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle lid side is a vertical area",
+    "Key Visual Evidence": "White surface is distinctly reddish-orange irregular striped patches, edges rough, suspected coating",
+    "Probable Cause": "coating ageing or external friction causes corrosion of base material after the protective layer fails",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Install tower inspections, clean surfaces and assess depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "After grinding the coating, spray it again.",
+    "Follow-Up Inspection Focus": "Signs of widening of the edges of the damaged area and waterlogging"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

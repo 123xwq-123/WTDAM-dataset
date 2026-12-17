@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structure with yellow streaked spots on the surface, grid texture on the left, black sealing band in the middle",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles or blade",
+    "Component System": "Nacelle structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White coating on the right side Surface, striped near black sealing band",
+    "Key Visual Evidence": "Yellow material flowing with a trace of drying, with liquid-drop residue at the end, no cracking or erosion of the base material",
+    "Probable Cause": "surface coating damaged or foreign contaminants attached, cannot exclude the resin from hanging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface traces, check for black seals with no leaks or falling",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, wear and re-coating is repaired",
+    "Follow-Up Inspection Focus": "Yellow markings around and on the black seal connections coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

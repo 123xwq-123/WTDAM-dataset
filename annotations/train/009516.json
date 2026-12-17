@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-power structure is locally arched edge, background gray, white sky, surface dark spots",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top edge or nacelle outer edge area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The surface of the component edges, distributed in a splice-point manner",
+    "Key Visual Evidence": "The gray surface is marked by irregular dark stripes, the edges are clear",
+    "Probable Cause": "Long-term outdoor exposure causes coating to age or erode",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection, close-up inspection to determine if there is corrosion",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, repainting and corrosion prevention",
+    "Follow-Up Inspection Focus": "The edge area coating integrity and corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

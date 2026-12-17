@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower tops are locally inscribed and ringed with visible traces of the nacelle.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower tower tops, connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The ringed area of the top of the tower",
+    "Key Visual Evidence": "The deep gray coarse ring band, in contrast to the surrounding white coating, is significantly stained with a cleavage connecting the gaps.",
+    "Probable Cause": "Long-term wind damage from sand or UV ageing causes the coating to fall off",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection close-up inspection of coating adhesion and gap sealing",
+    "Medium- and Long-Term Repair Recommendations": "If the foundation material is exposed, corrosion-proof coating is applied",
+    "Follow-Up Inspection Focus": "Coating: Whether the damaged area is expanding, whether the gaps in the connection are watering"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

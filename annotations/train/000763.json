@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Nacellar metal exterior adhesives abnormally fall or rise",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle external support platform/cover",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tail/top of the nacelle is attached to the cover area",
+    "Key Visual Evidence": "Metal caps with subject forming abnormal angles, abnormal closures or horizontal positions",
+    "Probable Cause": "Heavy wind loads or fatigue causing the chain/lock to fail",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, blockade of the Tade zone, temporary reinforcement or demolition of the tower",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged parts and strengthen all external shutters and connecting devices",
+    "Follow-Up Inspection Focus": "All nacelle exterior seals, repair platforms and connecting chain"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

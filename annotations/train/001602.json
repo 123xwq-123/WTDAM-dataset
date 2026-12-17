@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind farm is a land area with grassland, white pipes, semicircular objects and building roofs",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The project is being implemented in the framework of the European Union's Strategic Partnership for Sustainable Development (ESDP) and the European Union's Strategic Partnership for Sustainable Development (ESDP).",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "White pipeline continuously complete, roof flat without corrosion or damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Keep regular inspections and be careful to clean the surrounding vegetation in case of coverage",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of pipe seals and waterproofing of buildings",
+    "Follow-Up Inspection Focus": "Pipeline connections, roof and wall connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

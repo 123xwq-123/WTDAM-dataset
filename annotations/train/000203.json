@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white composite debris, red stripes, and others were scattered on the grass.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Suspected drone wreckage",
+    "Component System": "Non-wind turbine structures"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The whole structure is completely destroyed, and the rubble is scattered over the grass",
+    "Key Visual Evidence": "White wing root rupture, ruptured tubular structure, internal cable exposed",
+    "Probable Cause": "High-speed ground impact causes demolition",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up the site of debris and check the impact on the surrounding wind power facilities",
+    "Medium- and Long-Term Repair Recommendations": "No need to repair, recommendation to strengthen wind farm airspace security",
+    "Follow-Up Inspection Focus": "The tower and blade around the building showed signs of impact."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

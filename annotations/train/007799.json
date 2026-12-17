@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local characterization of wind power edges, orange spots and white patch marks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange, the edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges are intersected, pointed or small, with smaller ranges",
+    "Key Visual Evidence": "Yellow orange spots with white coating disruption, signs of base material exposure",
+    "Probable Cause": "Sealing failure or stress concentration causes the coating to fall off, and water vapor intrusion causes corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance will be done, remove the zinc and add corrosion coating",
+    "Medium- and Long-Term Repair Recommendations": "Check the surrounding sealing status and re-seal if necessary",
+    "Follow-Up Inspection Focus": "The edge of the coating and erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

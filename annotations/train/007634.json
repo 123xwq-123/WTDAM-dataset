@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the bottom of the wind turbine nacelle, white hull, black hull and downward cable",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Base attachment cables and structural parts of nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom left edge of the nacelle, with a single-root cable hanging",
+    "Key Visual Evidence": "Black cable ends are sloping freely, untied at the expected position",
+    "Probable Cause": "Long-term vibration causes loosening or installation of fixed parts",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent drone or tower inspections recommended to confirm the properties of the suspended objects",
+    "Medium- and Long-Term Repair Recommendations": "If unravel, reinforce or disassemble, clean the exotic and remove the same hazards",
+    "Follow-Up Inspection Focus": "Base attachment cable anchorages and similar facilities at nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

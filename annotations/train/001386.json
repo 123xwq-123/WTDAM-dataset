@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower top metallic attachment structure and blade edge, background green field",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's top is protected by a lightning needle or sensor support",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Upper and lateral connections in the rod",
+    "Key Visual Evidence": "Metal rods are spirally warped and the horizontal angle of the rod is unusual",
+    "Probable Cause": "Heavy wind loads resulting in fatigue deformation or thunderstorm heating effects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The government has also announced that it will be closing the drone towers and making a nearby inspection as soon as possible.",
+    "Medium- and Long-Term Repair Recommendations": "Confirm the severity of deformation, correct or replace parts, check lightning protection system",
+    "Follow-Up Inspection Focus": "The connection point of the mine shaft, horizontal support connection point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

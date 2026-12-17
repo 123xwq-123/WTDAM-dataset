@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The surface is gray with orange markings on top.",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area at the top and top right corner of the image",
+    "Key Visual Evidence": "Orange floating spots at the top, suspected of erosion",
+    "Probable Cause": "Coating Local damage caused by corrosion of the base material",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deployment of near-site inspection to confirm trace nature",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, de-icing and coating is applied",
+    "Follow-Up Inspection Focus": "tower exterior wall coating integrity and similar areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

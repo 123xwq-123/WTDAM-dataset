@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Nearby view of the back of the nacelle and the tower, surface of red orange stains",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle near the top of the exterior and side of the brand mark",
+    "Key Visual Evidence": "White paint with red orange traces hanging, paint integrity damaged",
+    "Probable Cause": "Coating ageing or failure of the sealing to lead to corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent inspection to confirm depth and sealing of damage",
+    "Medium- and Long-Term Repair Recommendations": "Removal of coatings, repainting and inspection of coating quality and sealing",
+    "Follow-Up Inspection Focus": "The area of erosion, sealing and tower connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

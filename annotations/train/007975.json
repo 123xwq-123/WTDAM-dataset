@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-electric blade Local gray curves with yellowish-orange patches and long striped markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Center and upper center, dotted and stripped distribution on the left side of the image, with smaller scope",
+    "Key Visual Evidence": "Yellow orange irregular patches and long striped gray scratches visible, with a distinct contrast to the surrounding gray",
+    "Probable Cause": "Wind ash wear, small strikes or surface aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to confirm the damage, clean the surface and remove stains",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repainting to prevent corrosion of the base material",
+    "Follow-Up Inspection Focus": "The area of the yellow orange patch and its surrounding coating whether it has expanded or stripped"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

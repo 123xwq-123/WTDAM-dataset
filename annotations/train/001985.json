@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The view of the wind turbine tower shows the bottom and the road around it, with white spikes stretching out at the edges",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower base, the local area at the edge",
+    "Key Visual Evidence": "Tower base extends out of white sharp-edged, outline clear, abnormal shape of the structure",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate grounding and lockout, sending professionals for close inspection",
+    "Medium- and Long-Term Repair Recommendations": "Assess the strength of the structure based on the results of field tests, and strengthen or replace it if necessary",
+    "Follow-Up Inspection Focus": "Expansion of the damaged edge, welding around and tower vertical"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

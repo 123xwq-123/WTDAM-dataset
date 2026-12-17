@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The airplane's short-range airframe shuts down, and the inner core of the aircraft is exposed.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Aircraft engine short-range (non-wind power components)",
+    "Component System": "Not in the wind power system"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Short front and full-flow cover area",
+    "Key Visual Evidence": "White fur torn over the inside, the inner bronze core machine exposed, the metal support shattered",
+    "Probable Cause": "Failure of internal rotating components or external impact",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately stop operating and isolate the site to prevent debris from falling",
+    "Medium- and Long-Term Repair Recommendations": "Changing and conducting accident investigations",
+    "Follow-Up Inspection Focus": "Integrity of the connecting points and internal support structures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade root connecting flange Local characterized with yellow orange stains",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade root connecting flange area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "connecting flange gaps and surrounding surface of the body, local",
+    "Key Visual Evidence": "Yellow orange traces hanging, screw spots, sealed lead ageing falling",
+    "Probable Cause": "The failure of the sealing caused rain to leak and caused corrosion of the metal.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning of filters, inspection of seals and screwdriver tightness",
+    "Medium- and Long-Term Repair Recommendations": "Re-sealing, de-corrosion and recycling",
+    "Follow-Up Inspection Focus": "Connection seals and expansion traces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

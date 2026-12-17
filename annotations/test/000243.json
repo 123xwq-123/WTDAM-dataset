@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "High-altitude overhead wind turbine nacelle at the top and hub connections, with two staff working",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle and the hub connections",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The nacelle and hub surface smooth continuous, connecting bolts aligned smoothly, without cracks or erosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The maintenance is possible according to the usual schedule without special arrangements.",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular inspections of the appearance and pay attention to bolts strength torque and coating condition",
+    "Follow-Up Inspection Focus": "Blade root connecting bolts, nacelle, outside connecting rods"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

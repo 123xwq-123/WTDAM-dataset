@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange at the junction, a row of bolts and a curved sloping metal wire",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower flange attachment metal parts",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flanges bolts metal rings/hanging in the bottom",
+    "Key Visual Evidence": "Metal ring/iron thread is heavily bent and falls from a fixed position, with the end suspended",
+    "Probable Cause": "Improper installation or deformation of the pull-out",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Inspection and correction or removal of the deformed metal part during the next inspection",
+    "Medium- and Long-Term Repair Recommendations": "Fix or remove after confirmation of function to avoid high vacuum pets",
+    "Follow-Up Inspection Focus": "Fixed state of similar connectors and metal attachments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

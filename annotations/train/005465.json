@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White composite surface and metal conduit, left-below pointed breakdown",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Isolated point on the left, undirected",
+    "Key Visual Evidence": "White surface irregular grey white patches, coating missing, base material not clearly eroded",
+    "Probable Cause": "Strike or local defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent inspections clean and repair coating to prevent water evaporation",
+    "Medium- and Long-Term Repair Recommendations": "Expansion requires professional composite repair and inspection of the surrounding damage.",
+    "Follow-Up Inspection Focus": "Extended bridging cracks and metal conduction tightness"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

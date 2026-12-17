@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white sheet surface is covered with black stripes and the lower right corner coating falls off.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central and lower right corners of the surface",
+    "Key Visual Evidence": "Multiple black ribbon covers, white coating in the lower right corner, missing base material",
+    "Probable Cause": "Black belt for temporary repairs, coating damage due to ageing or external force",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean up the rubber bands, check the base material, clean up the damaged coating, prevent corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Formal repairs to coating, restoration of sealing properties",
+    "Follow-Up Inspection Focus": "The development of the zone covered by the belt and the coating damage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

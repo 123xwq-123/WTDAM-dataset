@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade Local surface see rectangular patches, background farmhouse",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface: regionally central, rectangular, and smaller in area",
+    "Key Visual Evidence": "The gray-white smooth surface is marked by grey, rough, rectangular patches with a contrasting coating around the surface.",
+    "Probable Cause": "Lightning hits, scars repair, strikes or coating aging out",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection, close-up inspection of whether the base material is involved",
+    "Medium- and Long-Term Repair Recommendations": "After confirmation, grinding repairs coating waterproofing intrusion",
+    "Follow-Up Inspection Focus": "The rectangular fault zone and its surroundings are unbroken expanses"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

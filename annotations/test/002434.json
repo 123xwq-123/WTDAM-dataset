@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The grass slopes with blue sky background, no wind power structures visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "No visible wind power components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The picture is just grass and sky, no towers, no blades, no foundations.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot of effective images of wind power structures",
+    "Medium- and Long-Term Repair Recommendations": "The video is not based on the image, and the process of filming the video is not based on the image.",
+    "Follow-Up Inspection Focus": "Ensure that key locations such as towers, blades and foundations are captured"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

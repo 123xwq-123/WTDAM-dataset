@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind blade trailing edge connecting area with vertical black repair traces and horizontal monitoring markings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge or the blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the vertical axis of the intersection, limited to the black-bar area",
+    "Key Visual Evidence": "Vertical black filler and horizontal man-made marking lines for monitoring cracking expansion",
+    "Probable Cause": "Long-term fatigue load caused by structural cracking, injection or sealed repair",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the status of the marking line, shorten the cycle of inspection, focus on monitoring if the position is incorrect",
+    "Medium- and Long-Term Repair Recommendations": "If the marker line shows the cracks are expanding, drilling and reinforcement repairs are required",
+    "Follow-Up Inspection Focus": "Repaired edges and horizontal markings along the black edge"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

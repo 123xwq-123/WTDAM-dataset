@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine is white with a white outer surface, with a red orange patch on the surface, and a gray shade in the upper left corner.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover or tower exterior wall",
+    "Component System": "Nacelle structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White sheet surface scattered and small fragmented distribution, concentrated in the lower right region",
+    "Key Visual Evidence": "White paint stripped, exposed red orange corrosion products, clear edges",
+    "Probable Cause": "Long-term UV radiation and wind erosion lead to coating failure, ageing, and oxidation of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage and remove the coating when it is regularly maintained",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is expanded, complete corrosion-proof coating renovation",
+    "Follow-Up Inspection Focus": "If the erosion area is expanding, the surrounding coating is not bubbling"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

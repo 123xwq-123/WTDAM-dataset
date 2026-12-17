@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metal coating on the red orange coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover or attached storage shell",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Mainly distributed along the vertical plate intersection, extending bandwise",
+    "Key Visual Evidence": "The edges of the coating are red orange, white coating, skin cracking, and the nail around the coating is eroded.",
+    "Probable Cause": "The failure of the aluminum sealing ageing caused the invasion of water vapor to cause electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Polishing, brushing, and re-sealed seals",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the seal of the weld and select weatherproof sealing materials",
+    "Follow-Up Inspection Focus": "Extended area and solid corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

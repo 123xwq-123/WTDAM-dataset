@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower tops are connected to the nacelle",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower top connecting flange and nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's outer surface and the flange connecting edges",
+    "Key Visual Evidence": "The tower is vertical, dark, hanging on the left side, flange edge coating stripped, with red orange spots",
+    "Probable Cause": "Coating ageing, rain brushing and slight rubbing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface cleaning and local corrosion-resistant coating",
+    "Medium- and Long-Term Repair Recommendations": "The first phase of the project is to remove the corrosion resistant coating and restore it.",
+    "Follow-Up Inspection Focus": "Coating Damage area erosion development and bolts state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower exterior wall rectangular metal roofing and surrounding white coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower repairs roof",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Surface and surrounding fasteners",
+    "Key Visual Evidence": "Black floating traces on the surface of the lid, dark-colored holes on the firm head",
+    "Probable Cause": "Rain brushing causes accumulation of dirt or failure of sealing to cause micro-corrosion",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface and close tightness checks",
+    "Medium- and Long-Term Repair Recommendations": "De-corrosion treatment if corrosivity is confirmed; re-sealed if the seal is defective",
+    "Follow-Up Inspection Focus": "Expansion of sealant and tight corrosion of the edge of the cap board"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

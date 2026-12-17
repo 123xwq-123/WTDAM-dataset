@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The winds are blade-shaped, white with black spots on the surface.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface of the body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade surface central, isolated pointed, very small range",
+    "Key Visual Evidence": "A black dot crater or trace on a white smooth surface, contrasting with the visible",
+    "Probable Cause": "Strike or lightning-burning corrosion, image resolution insufficiency cannot be confirmed",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will be a close inspection of the site to confirm depth.",
+    "Medium- and Long-Term Repair Recommendations": "If the surface is damaged, it needs to be repaired locally and waterproofed if it is penetrated.",
+    "Follow-Up Inspection Focus": "Whether the point and its surroundings are rifted"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

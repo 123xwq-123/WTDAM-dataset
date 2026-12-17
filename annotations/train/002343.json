@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top edge of the nacelle is a black linear object that falls on the tail.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle tail is a cartilage",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the nacelle tail is below the rim",
+    "Key Visual Evidence": "Black linear or convex objects falling, unstable",
+    "Probable Cause": "Installing remnants or vibration loosening",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The following inspection confirms the material properties of the fall, tightening or removal",
+    "Medium- and Long-Term Repair Recommendations": "External attachment fixing process, vibration loosening",
+    "Follow-Up Inspection Focus": "Nacellar tail cable and attachment fixing points"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

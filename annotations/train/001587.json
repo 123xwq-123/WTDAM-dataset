@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle with the top cover unusually open, with a distinct red orange corrosion on the right edge",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle roof cover and attached repair cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle top left cover plate chain area and right edge connecting point",
+    "Key Visual Evidence": "Red orange markings on the right edge, left side cover unclosed, upside down",
+    "Probable Cause": "Coating: Ageing, environmental corrosion and failure of the sealing system",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "On-site inspection of the roof pads fixed and temporarily tightened to prevent high vacuum pets",
+    "Medium- and Long-Term Repair Recommendations": "Repair, replace or reinforce coating board locking devices",
+    "Follow-Up Inspection Focus": "The cover, chain and corrosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine components are turning upside down, and the entire flow cover is falling apart.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the wind turbine, the blade, the hub, the full-flow cover.",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire wind turbine assembly, the entire flow cover connections",
+    "Key Visual Evidence": "Components lying flat on the ground, the entire flow cover falls off independently, the blade surface is in a vacuum",
+    "Probable Cause": "Strong winds or failure of connection lead to collapse, and the root cause cannot be determined",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Block site, check blade root and hub connections",
+    "Medium- and Long-Term Repair Recommendations": "Assess the cost of repairing, replacing connectors, and installing",
+    "Follow-Up Inspection Focus": "The tower base, blade root bolts, hub flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

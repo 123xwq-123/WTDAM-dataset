@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Light is extremely dark metal structure localized, bolts visible on the left side of the connection",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal panel or flange localised",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Only bolts, outlines and a few black spots, uncertainty about damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Full-fledged high-definition images to confirm surface status",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular inspections and check the results of the follow-up",
+    "Follow-Up Inspection Focus": "bolts connecting tightness and surface coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

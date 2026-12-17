@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The hub is connected to three blade root areas with a surface coating that is damaged.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and blade root connectivity",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The outer surface of the hub and the blade root at the bottom of the right",
+    "Key Visual Evidence": "White coating, stripping, scratching and black stains, blade root on the right with grey bands",
+    "Probable Cause": "Wind and sand erosion or mechanical impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint next time it is maintained",
+    "Medium- and Long-Term Repair Recommendations": "Check for corrosion and preventative repair when necessary",
+    "Follow-Up Inspection Focus": "Hub coating and blade root connecting bolts area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

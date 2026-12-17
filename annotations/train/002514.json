@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade tip is locally inscribed, black scratches on the surface and the coating falls off",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Near the front edge of the leaf tip, the range limits are concentrated",
+    "Key Visual Evidence": "There are irregular black scratches and painted scratches on the white surface",
+    "Probable Cause": "Transport, suspension of friction or slight impact of objects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean damaged areas, assess coating depth, and repair corrosion resistance as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "Wrap the damaged area and re-spray the protective coating",
+    "Follow-Up Inspection Focus": "Whether the area has cracks that have widened or subdivided"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

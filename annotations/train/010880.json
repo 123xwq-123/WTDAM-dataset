@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White nacelle with spots and coating on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution of scattered points at the top and near the intersection",
+    "Key Visual Evidence": "Red orange spots penetrate the white coating, exposing the local paint to the base material",
+    "Probable Cause": "Long-term outdoor environment causes coating aging failure, causing base material corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface de-washing and repainting for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Inspect coating system, over-coat locally when necessary to prevent corrosion spread",
+    "Follow-Up Inspection Focus": "Extended corrosion and sealing of the coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

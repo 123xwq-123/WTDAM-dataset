@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine hub is located in the area connected to the blade root, with a coating of damage and black markings on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub and blade root connectivity",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The outer surface of the hub and the blade root flange",
+    "Key Visual Evidence": "The hub surface is irregular, gray patches (coating fall off), the left-hand root flange is black-linear, the nature of the stability",
+    "Probable Cause": "The damage caused by environmental ageing and extraneous forces, black traces unknown",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean hub Surface, coating, temporary preservation of damaged areas, focus on monitoring black trace changes",
+    "Medium- and Long-Term Repair Recommendations": "Determined time of inspection Hub surface overcoat, detailed examination and evaluation of black traces",
+    "Follow-Up Inspection Focus": "Blade root, black mark changes, hub coating, damage scope expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower base flange overlooks the connecting points of the base, and can be seen to erode and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange and base connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange, outer edge, bolts, holes around and near the tower and flange weld",
+    "Key Visual Evidence": "Large area of red orange traces covering the face of the flange and bolts, white coating stripped and with water flowing",
+    "Probable Cause": "Waterproof sealing failure or coating aging causes water vapor buildup to cause electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning traces and close inspection of corrosion depth, assessment of bolts and mother material status",
+    "Medium- and Long-Term Repair Recommendations": "Re-proof coating, inspection and repair of the underlying waterproof seal after sanding removal",
+    "Follow-Up Inspection Focus": "Flange connections, bolts, tightness and sealing of the base ring"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

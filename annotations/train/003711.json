@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower top flange connections locally specified, visible stains and coating changes",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower tower tops, connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The flange connects to the left side of the local area under the structure",
+    "Key Visual Evidence": "White coating, stripping, exposing yellow orange markings, irregular edges",
+    "Probable Cause": "Long-term rain brushing and ultraviolet radiation lead to coating ageing, water vapor causing corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces, remove fillers and paint for next maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Flange inspection, sealing, strengthening waterproofing measures",
+    "Follow-Up Inspection Focus": "Extended corrosion and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

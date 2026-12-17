@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Vertical dark lines on the surface of the wind-electric concrete structure",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall or concrete structure edge",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left side of the image, in a vertical direction, passes through the visible area",
+    "Key Visual Evidence": "The long vertical dark lines, which are distinct in contrast to the base, are marginally flat",
+    "Probable Cause": "Structural stress or prefabricated seal failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Field close inspection to confirm the nature of the lines and measure the width",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks need to be sealed by needle; if the needle is to be sealed again",
+    "Follow-Up Inspection Focus": "The line extends to the region and the surrounding surface changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

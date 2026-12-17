@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle external lids unusually open or semi-falling, exposing the internal structure of the lid",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle outside heat exchanger/ repair of the door cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The sections of the lid and connections at the nacelle's outer opening",
+    "Key Visual Evidence": "The cap is tilted downward unclosed, separated from the hull, suspected to be broken or the lock is broken",
+    "Probable Cause": "Strong wind loads or prolonged vibrations cause the connector to fail",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown to prevent the roof from falling completely and cause a secondary disaster",
+    "Medium- and Long-Term Repair Recommendations": "Replace or repair the cap and sealing mechanism, and check the surrounding hull structure",
+    "Follow-Up Inspection Focus": "nacelle exterior other covers, connectors and heat exchanger systems"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

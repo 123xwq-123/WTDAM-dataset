@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The gray vertical surface is blurred with a gray background",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The suspected tower wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Cannot be determined",
+    "Key Visual Evidence": "The only thing that is clear is that there are no recognizable defects.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shot of the tower's surface with clear, accurate focus",
+    "Medium- and Long-Term Repair Recommendations": "Standards for image acquisition to ensure focus and coverage",
+    "Follow-Up Inspection Focus": "Re-locating the blurred area and focusing on checks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

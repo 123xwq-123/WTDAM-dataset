@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade edge local spelling, background sky, surface fine spots",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade edge (suspicious)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image's right-hand side surface, sparse-distributed",
+    "Key Visual Evidence": "Small black spots visible on the gray surface, without cracks or deformities",
+    "Probable Cause": "Environmental erosion or coating ageing, dirt not excluded",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next close inspection confirms the nature of the spots",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean and repair it regularly",
+    "Follow-Up Inspection Focus": "Spotting and edge integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top white metallic caps of the nacelle are locally characterized by a background of vegetation on the ground",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle covering/coating",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right side panel joining joints, vertical linear distribution",
+    "Key Visual Evidence": "The red orange trail hanging from the side of the bridge, coating fails, holes are visible",
+    "Probable Cause": "Sealing of the aluminum due to ageing or damage caused by the invasion of water vapor causing corrosion of the gap",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Polished, refreshed, and painted corrosion-resistant paints and coatings",
+    "Medium- and Long-Term Repair Recommendations": "Inspect and refill the sealed valves to prevent water and gas from entering",
+    "Follow-Up Inspection Focus": "The extended range of the corrosion and surrounding coating is attached to the"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

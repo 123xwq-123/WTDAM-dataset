@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The view from the airframe shows the remains of a collapsed wind turbine on the grass, including a broken blade and a torn tower, next to the base ring of the naked one.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine blade, tower and base ring",
+    "Component System": "Tower structure and Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower overall and blade all areas, base naked",
+    "Key Visual Evidence": "The tower lies on the ground, separated from the base; the blade is broken into pieces and fragments are scattered; the base ring is complete.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The police are also trying to locate the scene, clear the debris and prevent further injuries.",
+    "Medium- and Long-Term Repair Recommendations": "Conduct accident investigation, assess availability of infrastructure, and develop demolition and reconstruction plans.",
+    "Follow-Up Inspection Focus": "Base ring concrete and ground foot bolts connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

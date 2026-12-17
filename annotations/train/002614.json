@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle is located at the top and the hub connecting the area, with a green background.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle covers the top surface, near the hub connections, and is irregularly patchy.",
+    "Key Visual Evidence": "The white paint surface is stripped, the gray bottom is exposed, the edges are irregular. The third round mentions a black linear mark but no confirmed cracks.",
+    "Probable Cause": "Long-term UV radiation, windy sand wear or icy impact causes the coating to age and fall off.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the next maintenance to prevent damage from spreading.",
+    "Medium- and Long-Term Repair Recommendations": "If the area is expanded, the protective coating needs to be thoroughly grated and sprayed again.",
+    "Follow-Up Inspection Focus": "coating: expansion of the damaged area edges and corrosion of the base material."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

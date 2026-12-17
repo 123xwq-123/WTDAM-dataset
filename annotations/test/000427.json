@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade Local surface, visible rectangular repair marks and rear-end braided textures",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade trailing edge and left rectangular area",
+    "Key Visual Evidence": "Rectangular strip, backed curved texture, flat surface",
+    "Probable Cause": "The following are the most common types of damage to the body:",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Including regular patrols and observing changes in corrective regional edges",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is deteriorating, repainting is done.",
+    "Follow-Up Inspection Focus": "Rectangular area edges and rear edges"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "blade Local surface with dark traces and spots, background bush grassland",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (local)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface Local area",
+    "Key Visual Evidence": "Gray black long-barred markings and scattered in tiny black spots",
+    "Probable Cause": "The impact of a small object or coating causes the ageing to fall off.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection nearby confirmation",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, the next maintenance is to repair the corrosion resistance",
+    "Follow-Up Inspection Focus": "The area and surrounding surface of the trace"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

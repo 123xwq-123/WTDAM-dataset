@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine is completely rolled up in the grass, the blade, hub and nacelle are scattered.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind turbine components and nacelle cover",
+    "Component System": "Blade structure; Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire wind turbine, nacelle and tower connections",
+    "Key Visual Evidence": "blade flat-lying grass, hub and nacelle cover separated from the vertical support structure",
+    "Probable Cause": "The tower tops are disconnected or collapsed due to extreme loads",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closure, investigation of causes of collapse and risk of survival",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged wind turbines, nacelle and tower, reassessing foundations",
+    "Follow-Up Inspection Focus": "The tower, the breaking surface, the base bolt, the blade root, the connection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

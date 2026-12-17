@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structure with gold grid bands on the surface, black bands fixed on both sides, and yellow orange stains on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade surface Repair layer or functional patch",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Grid-shaped area, white coating around and right ribbon edge",
+    "Key Visual Evidence": "The grid surface is deeply submerged with yellow droplets of liquid, and the end of the right-handed ribbon separates from the substrate.",
+    "Probable Cause": "May be attached to internal resin or external contaminants",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface of the stain, inspect and press the edges of the raised ribbon",
+    "Medium- and Long-Term Repair Recommendations": "If a leak or coating is found to be defective, seal repair",
+    "Follow-Up Inspection Focus": "Sealing and contamination of the patch area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

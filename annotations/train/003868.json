@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower surface arched traces and oval holes",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower shell wall central, arched, across most of the view",
+    "Key Visual Evidence": "The curved, dark lines, elliptical holes on the left, and the coating on the right.",
+    "Probable Cause": "Surface cracks that may be caused by fatigue loads or manufacturing stress",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate and harmless testing to confirm the depth of the cracks and the nature of the holes",
+    "Medium- and Long-Term Repair Recommendations": "Grinding or locally strengthening of the coating according to the results of the test",
+    "Follow-Up Inspection Focus": "Expansion of cracks and coating around the hole"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

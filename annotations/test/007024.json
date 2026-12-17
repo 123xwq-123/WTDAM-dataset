@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White components with black spots on the local surface, grassland trees in the background",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Blade leading edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Dispersed spots on the visible surface",
+    "Key Visual Evidence": "White coating: irregular black spots on the surface, suspected to have fallen off",
+    "Probable Cause": "Strike or coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface to confirm stain characteristics, record coating status",
+    "Medium- and Long-Term Repair Recommendations": "Local repairs to prevent corrosion during annual maintenance",
+    "Follow-Up Inspection Focus": "Coating integrity in and around this area."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

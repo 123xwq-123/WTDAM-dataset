@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle overlooking the top and front of the hub, with a large area of damaged flow cover",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub full cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The hub's front end is completely covered with a large area around the circle",
+    "Key Visual Evidence": "The green composite material layer is torn, curved, the edges irregular, internal strengthening muscles visible",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, lock-in of the leaf wheel, and setting up a pet protection zone",
+    "Medium- and Long-Term Repair Recommendations": "Replacing the entire flow cover and assessing the integrity of the hub structure",
+    "Follow-Up Inspection Focus": "The blade root bolts, the turning system, the nacelle, the top attachment"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

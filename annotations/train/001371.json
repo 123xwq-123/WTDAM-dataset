@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long striped wind power components on the grass with vertical linear traces on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind blade trailing edge or blurred area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Visible area along the component longitudinal center",
+    "Key Visual Evidence": "Continuous black markings of the central white surface, suspected of tearing the adhesive",
+    "Probable Cause": "The failure of the adhesive may be due to fatigue load or manufacturing defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended on-site close inspection and penetration to identify depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks require injection repair or local reinforcement",
+    "Follow-Up Inspection Focus": "Extended cracks and surrounding composite layer status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

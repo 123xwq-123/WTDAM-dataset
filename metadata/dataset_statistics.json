@@ -1,0 +1,57 @@
+{
+  "total_pairs": 10853,
+  "splits": {
+    "train": {
+      "pairs": 8683,
+      "difficulty_counts": {
+        "B1": 292,
+        "B2": 1594,
+        "B4": 4773,
+        "B3": 1942,
+        "B5": 82
+      }
+    },
+    "test": {
+      "pairs": 2170,
+      "difficulty_counts": {
+        "B2": 399,
+        "B1": 82,
+        "B4": 1200,
+        "B3": 472,
+        "B5": 17
+      }
+    }
+  },
+  "decoded_images": 10853,
+  "image_decode_errors": [],
+  "missing_images": 0,
+  "cross_split_id_overlap": 0,
+  "exact_image_duplicates": 0,
+  "standardized_key_alias_records": 7,
+  "quality_flags": {
+    "binary_value_outside_declared_space": 59,
+    "historical_ordered_alias": 5
+  },
+  "quality_flagged_images": 61,
+  "quality_flags_by_split": {
+    "train": {
+      "binary_value_outside_declared_space": 48,
+      "historical_ordered_alias": 5
+    },
+    "test": {
+      "binary_value_outside_declared_space": 11
+    }
+  },
+  "labels_reassigned": 0,
+  "samples_removed": 0,
+  "difficulty_labels_recomputed": false,
+  "release_status": "local_staging_not_uploaded",
+  "license": null,
+  "creators": null,
+  "repository_id": null,
+  "dataset_url": null,
+  "annotation_language": "en",
+  "canonical_english_annotation_fields": 24,
+  "published": false,
+  "review_status": "local English edition pending author confirmation"
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Small wind turbines all over the grass, close to the roof of buildings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine is a combination of the blades, the hub, the nacelle.",
+    "Component System": "Blade structure and Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "All major components of the integrated circuit (blade, hub, nacelle) were affected.",
+    "Key Visual Evidence": "The equipment is flat on the ground, the blade and nacelle are at non-operating angles, gesture abnormal",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Block the site, prevent people from approaching, check the nearby facilities damaged",
+    "Medium- and Long-Term Repair Recommendations": "Investigation of accidents, assessment of wrecks and development of reconstruction or repair plans",
+    "Follow-Up Inspection Focus": "Other wind turbine foundations and tower connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A gray-white sky background with a structural edge and a yellow orange patch at the bottom",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base, edge of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom edge of the structure, isolated point shape, range limits",
+    "Key Visual Evidence": "Brown yellow circular erosion spots on the gray base",
+    "Probable Cause": "Local coating failure or damage to the protective layer causing the base material to oxidize",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, review at the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is increased, removal and corrosion prevention are performed",
+    "Follow-Up Inspection Focus": "The state of the erosion site and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

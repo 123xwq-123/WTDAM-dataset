@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Dark linear traces at the top of the white wind turbine arcs",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Top arched junctions, horizontal linear distribution",
+    "Key Visual Evidence": "Continuous or continuous deep fine lines, contrasting sharply with white background",
+    "Probable Cause": "Structural fatigue or coating aging cracking",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Near-Range Check to Determine the Depth of Crack",
+    "Medium- and Long-Term Repair Recommendations": "If the structure cracks, tighten the grinding, if the coating problems, fix the problem",
+    "Follow-Up Inspection Focus": "Changes in the extension of arcuate-connected region cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

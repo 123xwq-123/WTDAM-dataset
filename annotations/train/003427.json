@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White vertical structure with NORD markings, red orange spots on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower identification area",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Identify white surface on the left, scattered distribution",
+    "Key Visual Evidence": "Several irregular red orange patches on a white background, suspected of coating falling off or staining",
+    "Probable Cause": "Local coating aging, peeling or external impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection will clean up the nearby area and confirm the stain.",
+    "Medium- and Long-Term Repair Recommendations": "Local repaints are recommended for coating damage",
+    "Follow-Up Inspection Focus": "Integrity and spotting changes in the area coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

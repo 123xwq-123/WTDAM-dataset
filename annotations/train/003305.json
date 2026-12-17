@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade: Black linear traces visible on the local surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade Location",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Below the image, linear distribution with single lines",
+    "Key Visual Evidence": "The light blue base material has a clear black fine line, edges are sharp, and the material is suspected of cracking.",
+    "Probable Cause": "Fatigue load or impact of foreign objects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Deploy close-sighted or drones to determine the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are present, grinding and filling are required",
+    "Follow-Up Inspection Focus": "The end points of the cracks and the direction of the stretches"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

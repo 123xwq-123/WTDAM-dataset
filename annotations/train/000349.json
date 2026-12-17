@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green grassland background, upper right corner white wind turbine structural components edges and connections",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge or tower localisation",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No visible damage.",
+    "Key Visual Evidence": "Regional coating visible continuous, with no signs of cracking, corrosion or deformation",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution of the resolution",
+    "Medium- and Long-Term Repair Recommendations": "Optimizing the inspection angle to avoid invalid images",
+    "Follow-Up Inspection Focus": "The overall surface and edge connections of the component"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

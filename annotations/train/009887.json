@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle exterior white arched shield surface large area black flowing spotted",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle is a small, circular, or circular, metal-shaped, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, metal-based, and metal-based",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central to lower area of the arched shield covers about 30%-50%",
+    "Key Visual Evidence": "Black fluid-shaped traces appear on the white surface, spreading downward, and are suspected of oil or sludge.",
+    "Probable Cause": "Suspected nacelle hydraulic or lubrication system leakage, oil leakage to the surface of the shielding plate",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install tower inspections, clean up contamination and identify black matter ingredients and sources of leakage",
+    "Medium- and Long-Term Repair Recommendations": "Repair leakage seals, re-coating protective coating after cleaning",
+    "Follow-Up Inspection Focus": "Seals near the leakage source, hydraulic piping and underlying structures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

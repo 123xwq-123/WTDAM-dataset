@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Red orange traces of ground pipes and associated boxes connected to the carriage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Ground pipes and associated cabinets",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Type T connections for metallic cartridges",
+    "Key Visual Evidence": "Red orange oxidation marks on the surface of the cardamom, and the surrounding coating is fine",
+    "Probable Cause": "Long-term humid outdoor environment causes metal oxidation",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection to check for corrosion and to remove corrosion resistance if necessary",
+    "Medium- and Long-Term Repair Recommendations": "Stainless steel cartridges can be replaced if the corrosion is expanded",
+    "Follow-Up Inspection Focus": "Conditions of corrosion and tightness of pipe connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

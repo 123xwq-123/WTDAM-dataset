@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The large gray background borders the bottom green meadows, obscured",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The suspected tower's lower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The gray-white area is continuously flattened, with the bottom green as grassland and features of no cracks corrosion",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The government has also made a number of changes to the rules for the use of the airport.",
+    "Medium- and Long-Term Repair Recommendations": "The film is not repaired and further filming is recommended to include more structural features.",
+    "Follow-Up Inspection Focus": "The whole surface, suggested to improve image clarity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "A row of fasteners and white band marks on the bottom of the wind turbine",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The long striped sealing/coating area below the cap, through the visible part of the image",
+    "Key Visual Evidence": "The surface of the white band is uneven, with ageing cracks and stripping, and is markedly flattened against the surrounding paint.",
+    "Probable Cause": "Long-term UV radiation and windborne vibration cause the sealing or coating to crawl due to ageing.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the extent of seal failure and whether the water is corrosive during the next periodic inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the seal is confirmed to be defective, clean the old seal and reapply the weatherproof seal and corrosion resistant coating",
+    "Follow-Up Inspection Focus": "The development of corrosion in the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

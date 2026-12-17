@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Large area of gray white flat structure with edge-connecting bottom, dark light and noisy",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is that the \"C\" is not a \"C\" and the \"C\" is a \"C\" and the \"C\" is a \"C\" and the \"C\" is a \"C\" and \"C\" are not a \"C\" and \"C\" are not a \"C\" and \"C\" are not \"C\" and \"C\" are not \"C\" and \"C\" are not \"C\" and \"C\" are not \"C\" and \"C\" are not \"C\" and \"C\" are \"C\" and \"C\" are \"C\" and \"C\" are \"C\" and \"C\" are \"C\" and \"C\" are \"C\" and \"C\" are \"C\" respectively \"C\" and \"C\" are \"C\" and \"C\" respectively \"C\" and \"C\" are \"C\" and \"C\" respectively \" and \"C\" and \"C\" are \"C\" respectively \" and \"C\" and \"C\" respectively \" respectively \"",
+    "Component System": "Nacelle structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "Low resolution, unable to identify surface details or minor damage",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The site is recommended to be rethought in high-resolution, bright light.",
+    "Medium- and Long-Term Repair Recommendations": "No need to make a recommendation for repairs based on this chart",
+    "Follow-Up Inspection Focus": "The surface integrity of the area must be confirmed by clear imaging"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

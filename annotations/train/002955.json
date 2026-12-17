@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower Local outer walls, black letters and erosion scars visible above",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical-barred distribution at the top edge of the image and attachments below the letter K",
+    "Key Visual Evidence": "White paint with red orange spots and vertical water splashes",
+    "Probable Cause": "The top edge seal is not working or the coating is aging, causing water vapor to enter the roof.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating when regular maintenance is done next",
+    "Medium- and Long-Term Repair Recommendations": "Check the top flange seal to prevent water from continuing to penetrate",
+    "Follow-Up Inspection Focus": "Where the source of corrosion scarring and metal attachments are connected"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

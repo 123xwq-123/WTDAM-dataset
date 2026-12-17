@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle exhaust pipe connects to the outer shell, with a distinct opening gap on the right side of the cover.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior/ exhaust pipes and overhaul boards",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle top exhaust connections and right side cover edge",
+    "Key Visual Evidence": "The right side of the cap and the nacelle are separated by the outer rim to form black gaps, internal structure exposures, ring-like wear and erosion of the piping connections",
+    "Probable Cause": "Long-term vibration causes the connector to loosen and environmental erosion causes the coating to age.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately check the tower to lock the lids, temporarily fixing to prevent falling",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replace lock/chain locks, re-waterproof sealing and corrosion prevention",
+    "Follow-Up Inspection Focus": "The state of the nacelle exterior sealing board, sealing and corrosion of exhaust pipes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White metal surface surface plating of the brass and black stripes on top",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles or towers",
+    "Component System": "Tower structure or Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Around the horizontal connecting rod",
+    "Key Visual Evidence": "The connection line is visible red orange, coating damaged and the base material has eroded",
+    "Probable Cause": "The sealing of the aluminum causes water vapor to enter the water to cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove traces and local paint, check the top of the hanging",
+    "Medium- and Long-Term Repair Recommendations": "The sealing of the connecting pipe to prevent water vapour from entering",
+    "Follow-Up Inspection Focus": "The intersection is eroded and sealed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The back of the nacelle is severely torn apart by the outer hull and the connecting material, and the surface corrosion coating falls off.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle and the connecting structure",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The back of the nacelle connecting the flange area with the tail component, the ring direction breaking, the range being larger",
+    "Key Visual Evidence": "The white body edges are irregularly torn, completely separated, revealing internal gaps, and red orange spots on the surface.",
+    "Probable Cause": "Overloaded connections caused by extreme wind loads or fatigue failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown to prevent parts from falling off and rain from entering the internal equipment",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged nacelle cover parts, strengthen the connecting structure, and scan the batch assembly",
+    "Follow-Up Inspection Focus": "The nacelle covers the rest of the connecting bolts, the internal waterproofing, the tower, the top bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

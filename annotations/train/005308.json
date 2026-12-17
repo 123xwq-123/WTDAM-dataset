@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine white nacelle cover surface linearly distributed red orange spots with cracks",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution of the intersection of the component surface and the lower right region",
+    "Key Visual Evidence": "White coating surface linearly seamlessly distributed red orange spots, visible cracks across the trail",
+    "Probable Cause": "Failure to seal lead to water vapor intrusion, corrosion of metal parts or corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning traces, inspecting the depth of cracks, temporary waterproof sealing",
+    "Medium- and Long-Term Repair Recommendations": "Thoroughly grinding the welded seal, repairing the coating, inspecting the internal structure",
+    "Follow-Up Inspection Focus": "The extension area of the connecting rod and the metal support"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

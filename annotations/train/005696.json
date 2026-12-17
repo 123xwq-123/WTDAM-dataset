@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle exterior wall locally printed with red logo and a coating of corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior panel",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle side marks the right side of the bolts and bolts",
+    "Key Visual Evidence": "The edges of the cork and below are visible red orange markings and black coating.",
+    "Probable Cause": "The ageing of the seal of the aluminum leads to the release of water vapor, causing corrosion of the base material.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent maintenance of windows for defrosting and corrosion-resistant painting",
+    "Medium- and Long-Term Repair Recommendations": "Inspect and re-seal the connecting pads to prevent water from continuing to leak",
+    "Follow-Up Inspection Focus": "Sealing and expansion of corrosion of nacelle outer welding silicon"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

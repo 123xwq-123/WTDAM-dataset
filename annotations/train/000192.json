@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Staff working on top of the nacelle, background clear",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle near the top of the winds and the operating area",
+    "Key Visual Evidence": "White sheet surface with black spots and spots, no cracks or traps",
+    "Probable Cause": "Long-term outdoor exposure leads to coating aging or accumulation of contamination",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces and close inspection of the nature of black traces",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, local repairs to prevent corrosion",
+    "Follow-Up Inspection Focus": "Nacelles top welding and coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

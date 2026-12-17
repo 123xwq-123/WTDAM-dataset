@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structure surface localization, dark gaps on the left, and corrective marks on the right",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade or nacelle",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linearly extended edges on the left side of the image",
+    "Key Visual Evidence": "The left side of the window is a distinct dark opening, and the right side is a transparent cover.",
+    "Probable Cause": "The resulting damage may be structural fatigue or impact, and cannot be determined.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Prepare a close-up or drone for a detailed screening of the cracks as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "If structural cracks are identified, complex materials are needed to repair or reinforce the structure",
+    "Follow-Up Inspection Focus": "The linear gap area and its surrounding repair sites"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

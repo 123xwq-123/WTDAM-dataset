@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower surface localisation, red sign and black letter NO, intersecting edges of erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower outside wall below",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The black letter NO below the border is directly adjacent to the border, with local bands",
+    "Key Visual Evidence": "The paint on the side of the paint was cracked, exposing metallic base material and red orange spots.",
+    "Probable Cause": "Coating Ageing or failure of sealing to lead to water vapour infiltration causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent maintenance window de-corrosion treatment of paint removal",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting the coating, attaching and sealing the coating, and re-coating it if necessary",
+    "Follow-Up Inspection Focus": "Rust coating and surrounding area integrity, sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

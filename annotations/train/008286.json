@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Linear intersection of the surface of the gray-white structure, exposing triangular structures arranged by internal rules in open state",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is viewed along the angular direction of the image.",
+    "Key Visual Evidence": "The intersection of the three-dimensional intersection is clearly open and visible inside",
+    "Probable Cause": "Long-term air loads or poor initial bonding quality",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate takeoff and close-up inspection of drones or towers",
+    "Medium- and Long-Term Repair Recommendations": "Repair or reattachment of the syringe according to damage assessment",
+    "Follow-Up Inspection Focus": "blade trailing edge Full length and other blade corresponding position"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "High"
+  }
+}

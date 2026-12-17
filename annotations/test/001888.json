@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White windscreens with a long, dark line on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Wind blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface central, thinly stripped",
+    "Key Visual Evidence": "The white surface is visible with deep fine lines, contrasting sharply with the surrounding smooth zone",
+    "Probable Cause": "Transport collision or manufacture release of stress",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to have close-up eye examinations to determine the depth and nature of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "If surface cracks are removed, grinding and repairing",
+    "Follow-Up Inspection Focus": "The linear region and its extension"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

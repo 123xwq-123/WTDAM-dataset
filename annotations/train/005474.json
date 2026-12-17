@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white lining is locally inscribed with black letters to mark OR near the coating with damaged and orange stains.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior panel (with the identification area)",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Between and above the letters O and R, range limits",
+    "Key Visual Evidence": "The white paint surface is irregularly off, exposing orange rust spots, and the contrast with the surrounding fine coating is noticeable.",
+    "Probable Cause": "External friction or coating aging causes the material to peel, causing the material to erode",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean, remove and locally repaint the next time it is maintained",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of corrosion spread and expansion of coating repair scope when necessary",
+    "Follow-Up Inspection Focus": "Identify regional coating adherence and erosion expansion trends"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

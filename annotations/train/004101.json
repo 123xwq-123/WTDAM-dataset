@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white tower has an arc-like linear trail on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central horizontal arc of the tower surface",
+    "Key Visual Evidence": "White coating The surface is a continuous, sharp, arched fine line with a marked contrast with the surrounding surface.",
+    "Probable Cause": "The presence of stress marks for fatigue cracks or transportation may be confirmed on the spot.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close-up eye inspection and penetration detection to confirm the nature of the cracks",
+    "Medium- and Long-Term Repair Recommendations": "If the structure is cracked, the coating is repaired and if the coating is damaged, the corrosion is treated.",
+    "Follow-Up Inspection Focus": "The linear trace extends, changes in width and the surrounding coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

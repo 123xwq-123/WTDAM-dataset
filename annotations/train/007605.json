@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local characteristics of the wind power structure, grey-white background, yellow orange ring area visible",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower connecting flange or cylinder",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The right-hand side of the component is circularly connected to the surface of the region, the range limits",
+    "Key Visual Evidence": "Yellow orange is a contrasting contrast between the uneven colored blocks and the surrounding gray-white coating",
+    "Probable Cause": "Long-term humidity causes coating failure and base material oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection recommended close inspection to confirm extent of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, remove the lead and add corrosion coating",
+    "Follow-Up Inspection Focus": "tower flange connections and coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

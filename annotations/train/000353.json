@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower lower flange connecting area, ringed yellow orange markings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower segment connecting flange rings, ring distribution",
+    "Key Visual Evidence": "Yellow orange traces cover the flange gap, coating interruption",
+    "Probable Cause": "Sealing failure causes water and gas to enter, coating aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close inspection of the clearance of the traces and assessment of the depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Remove the bolts and re-proof seal, check the bolts force torque",
+    "Follow-Up Inspection Focus": "Flange, gaps, bolts, state and coating Expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

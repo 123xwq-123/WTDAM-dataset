@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind power components on a grass background with a tiny black spot on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The Blade Surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The position of the white component on the right side of the image, single point, in the center of the surface.",
+    "Key Visual Evidence": "A pixel-scale black spot on the white surface, characteristics of which are blurred, cannot be confirmed for damage",
+    "Probable Cause": "The first is that the body is not able to detect the presence of a sputum, bird fever or a tiny structural feature.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next inspection will be without special treatment to confirm the stain characteristics.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, repair it during annual maintenance; otherwise no treatment is required",
+    "Follow-Up Inspection Focus": "The surface condition of the area and the integrity of the surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

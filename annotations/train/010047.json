@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of wind turbine tower or nacelle cap board, linear scratches at the bottom right corner, bolts connected",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or repaired cover panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "In the lower right corner of the image, long-barred local area",
+    "Key Visual Evidence": "Linear scratching marks visible in the lower right corner, coating integrity destruction",
+    "Probable Cause": "Mechanical friction in installation or maintenance",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time to clean and evaluate the depth of scratches",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of coating condition to prevent corrosion",
+    "Follow-Up Inspection Focus": "Scratch area and connecting bolts around it"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

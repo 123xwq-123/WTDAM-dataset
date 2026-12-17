@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The surface of the wind turbine tower is locally characterized, with a wide gray-belted area visible against a white coating contrast",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower Surface ring- or inclined-width band distribution, covering a larger area",
+    "Key Visual Evidence": "The white paint is completely missing, the gray bottom is obvious, and the edges have skin traces.",
+    "Probable Cause": "Environmental ageing or temperature differences lead to a decrease in coating adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of the exposures and erosion of the base material",
+    "Medium- and Long-Term Repair Recommendations": "Re-coating the corrosion protection system after de-hydration of damaged areas",
+    "Follow-Up Inspection Focus": "Expansion of the damaged regional edge and emergence of corrosion products"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

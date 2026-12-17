@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Location of the top metal support connecting the nacelle cap to the nacelle",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle attachment",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom flange of the support, the rim of the disc and the bolts around it",
+    "Key Visual Evidence": "The surface of the connecting material is dots of red lead, coating is clearly damaged",
+    "Probable Cause": "Outdoor environmental erosion leads to coating ageing, poor sealing of connections",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection, remove the brake and fill corrosion resistant paint, check bolts and tightening torque",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing gaps at the connection and re-sealed when necessary",
+    "Follow-Up Inspection Focus": "Support flange, corrosion development, coating, integrity and bolts loosening"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

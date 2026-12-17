@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle cover and the blade root area, including the top of the tower",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cover and blade root connecting area",
+    "Component System": "The Nacel-Blade Connection System"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle cover black cracks at the top; blade root ring band edge coating damaged; tower connections yellow orange corrosion ring",
+    "Key Visual Evidence": "White nacelle covering multiple black gaps on the surface; gold ring band edge coating rising and falling; gold brass trace band",
+    "Probable Cause": "Fatigue cracking, coating aging, sealing failure causing water vapour to invade",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Drones are recommended to examine the depth of cracks, clean the tower and assess the coating status",
+    "Medium- and Long-Term Repair Recommendations": "Reinforced sealing of cracks, decomposition and repainting of the coating",
+    "Follow-Up Inspection Focus": "The screw is a type of screw, which is used to make the screw."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical wind turbine tower locally, rings to be connected with metal exposures, erosion and black abnormalities",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower cylinder or flange connector",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Tower ring to the area of the connecting belt, local focus",
+    "Key Visual Evidence": "Metal rings with yellow orange corrosion, lack of white coating around them, black holes or cracked abnormalities",
+    "Probable Cause": "External impact or fatigue caused by corrosion of metal base material after damage to the coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Cleaning corrosion, undamaged detection to confirm hole depth and surrounding cracks",
+    "Medium- and Long-Term Repair Recommendations": "In addition to protective coating, if the structure is damaged, it needs to be repaired",
+    "Follow-Up Inspection Focus": "Connecting ring bands and bolts area coating and erosion development"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

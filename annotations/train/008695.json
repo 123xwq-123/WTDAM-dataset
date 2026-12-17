@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower at the top edge of the tower",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top edge of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge corner, small-scale pointed",
+    "Key Visual Evidence": "Gray coating dropped, exposed dark base material, edge irregular",
+    "Probable Cause": "Installation of a collision or an anomaly that causes the coating to peel",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The damage was confirmed at close range during regular inspections",
+    "Medium- and Long-Term Repair Recommendations": "If the base material is exposed, remove the coating to prevent corrosion",
+    "Follow-Up Inspection Focus": "The edge of the damaged and the surrounding coating is extended"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

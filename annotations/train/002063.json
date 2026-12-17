@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structural components are locally inscribed below for grassland and debris ground",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "White structural components (presumably blade edges or towers)",
+    "Component System": "Blade structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface is continuously complete, without cracks, scratches, erosion or craters.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Routine inspections as scheduled are sufficient.",
+    "Medium- and Long-Term Repair Recommendations": "Keep regular cleaning and inspection, and pay attention to the edge connections",
+    "Follow-Up Inspection Focus": "Complete structure and subtle cracks in the connections to the subject"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

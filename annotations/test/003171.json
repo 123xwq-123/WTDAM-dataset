@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower exterior wall is locally inscribed with two parallel vertical dark markings on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower exterior wall surface perpendicular striped distribution, range limits",
+    "Key Visual Evidence": "The two parallel deep fine linear traces, suspected scratches, surrounding coating undisturbed",
+    "Probable Cause": "Light friction during transport or suspension",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Site cleaning confirms trace quality and checks for floor materials",
+    "Medium- and Long-Term Repair Recommendations": "If rusted or rusted, locally polished paint corrosion prevention treatment",
+    "Follow-Up Inspection Focus": "The trace area and surrounding coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

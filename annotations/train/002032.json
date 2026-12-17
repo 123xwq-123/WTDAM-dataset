@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long-barred objects at the intersection of grassland and soil, suspected of being fragments of wind power components",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown components (suspected blade or attachment)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The components are located on the ground and the original installation location cannot be determined",
+    "Key Visual Evidence": "White long-barred objects independent of the ground, in an abnormal installation state",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate on-site confirmation of the source of the object, lockout the site, check the corresponding wind turbine",
+    "Medium- and Long-Term Repair Recommendations": "If the blade is broken and needs to be replaced or substantially repaired, investigate the cause",
+    "Follow-Up Inspection Focus": "Blade root, leaf tips, tower surroundings and connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

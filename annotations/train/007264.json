@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white component surface is horizontal, with black irregular markings on the left side of the ribbon",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade, the body of the blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Vertical to the left of the lens, irregularly striped, about 1/5 of the field of view width",
+    "Key Visual Evidence": "Black irregular carbonation traces, lack of coating, interruption of continuity of material surfaces",
+    "Probable Cause": "Lightning-hit high-temperature burning or insulation ageing damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently, close inspection was carried out to determine the depth of the burning and whether the structural layer was involved.",
+    "Medium- and Long-Term Repair Recommendations": "If the corrosion is confirmed, the carbonated layer must be removed and the coating repaired, and the conduction line replaced when necessary.",
+    "Follow-Up Inspection Focus": "The direction of the stretch and the position of the coating in the symmetry"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

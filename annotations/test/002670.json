@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White long strip wind power parts falling on the grass, have fallen off",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade fragments or broken parts",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The whole visible component has fallen to the ground",
+    "Key Visual Evidence": "The components are located in an abnormal installation position in the ground grass, indicating a complete disconnect",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, lockout, recycling of debris and subject inspection",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged parts, analyzing the root cause of rupture",
+    "Follow-Up Inspection Focus": "Wind turbine hubs, remaining blade roots and towers"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

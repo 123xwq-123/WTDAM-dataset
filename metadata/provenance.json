@@ -1,0 +1,24 @@
+{
+  "source_sharegpt_sha256": {
+    "dataset_train.json": "01a80ef035091109ce94ed9bc1dde6f73b0e0d2b20fa9df551f8e78e5dc722a1",
+    "dataset_test.json": "3d2ac03bb529a432820f9f99b00d3f905bd44de9051c3bd57322523854c68cfa"
+  },
+  "manuscript_sha256": "7914cf498cbc9d1ea83ea3afead31cf6c8ec155ee635152e7967dabb38ddb9ea",
+  "image_sources": "Byte-identical copies of the images referenced by the canonical train/test JSON. The current canonical split is preserved.",
+  "difficulty_sources": "Existing benchmark annotations joined by image ID; source directory names are not treated as the canonical train/test split. No new grades are assigned.",
+  "per_image_original_web_urls_available": false,
+  "third_party_image_redistribution_license_confirmed": false,
+  "annotation_language": "en",
+  "source_prompt_language": "zh",
+  "manuscript_prompt_language": "en",
+  "source_data_untouched": true,
+  "publication_claims_verified_by_this_package": false,
+  "field_schema_manuscript_sha256": "56cd098a68866dc087467f908ab0a19ce92076d17cab3806946014ddb4661cfc",
+  "source_annotation_language": "zh",
+  "release_prompt_language": "en",
+  "code_review_status": "automatic structural verification plus a small bilingual spot review",
+  "note": "The article scores were computed from the original archive. The English edition translates the archived reports and does not provide a new experimental result.",
+  "translation_engine": "facebook/nllb-200-distilled-600M via a local CTranslate2 int8 conversion",
+  "translation_weights_sha256": "2dd4860e679616ff223f46b7d8262d816996a7f25aea0adc39836131b1ef8558",
+  "o1_release_policy": "English report labels match the scoring values Low, Medium, and High. Four historical aliases use the existing ordinal normalization. The original Chinese inputs and published scores are preserved."
+}

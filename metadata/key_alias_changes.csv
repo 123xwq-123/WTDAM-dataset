@@ -1,0 +1,8 @@
+image_id,split,field_code,english_field_name,action
+000201,train,B08,Impact on Service Life,Matched the documented source key alias to its canonical English field.
+000409,train,B07,Impact on Operational Reliability,Matched the documented source key alias to its canonical English field.
+000763,train,B08,Impact on Service Life,Matched the documented source key alias to its canonical English field.
+007561,train,B08,Impact on Service Life,Matched the documented source key alias to its canonical English field.
+008361,train,D8,Medium- and Long-Term Repair Recommendations,Matched the documented source key alias to its canonical English field.
+008517,test,B07,Impact on Operational Reliability,Matched the documented source key alias to its canonical English field.
+009948,test,B08,Impact on Service Life,Matched the documented source key alias to its canonical English field.

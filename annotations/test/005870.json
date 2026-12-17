@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top blinds ventilation and left side attachment pipes",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle heating blinds and attached pipes",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left-hand tube is fixed to the bottom of the tube and the right-hand edge is under the window frame",
+    "Key Visual Evidence": "left-handed tube with red orange spots; right-handed frame bottom yellow orange spots coating failure",
+    "Probable Cause": "Long-term outdoor exposure, rainfall accumulation, lead to metal oxidation and coating falling",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance will be done by removing the corrosion coating on the tube and frame",
+    "Medium- and Long-Term Repair Recommendations": "Check the sealing bars to prevent rain from entering and increasing corrosion",
+    "Follow-Up Inspection Focus": "The windows connect bolts, the pipes are fixed, the frames are eroded and expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

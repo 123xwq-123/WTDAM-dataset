@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower ring to repair belt, coating wear, edge cracks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower exterior wall ring to belt area, repair belt edge",
+    "Key Visual Evidence": "The repaired band surface is rough, with significant cracks at the lower right edge, and sensors intersecting",
+    "Probable Cause": "Repaired layer aging or stress concentration causing the edges to crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Read sensor data, check depth and extent of cracks",
+    "Medium- and Long-Term Repair Recommendations": "Removing old repairs, reassessing and regulating repairs",
+    "Follow-Up Inspection Focus": "Fixed edge cracks, sensor connections coating state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade root connections overlooking the spelling, background grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root connections",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade root flange on the right side, connecting to adjacent surfaces",
+    "Key Visual Evidence": "Black and yellow oxidation marks on the white coating, near metallic parts corrosion",
+    "Probable Cause": "Lightning strikes cause high-temperature burning and environmental corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, lightning damage inspection and resistance testing",
+    "Medium- and Long-Term Repair Recommendations": "Repair of burning areas, re-proofing, inspection of lightning protection system",
+    "Follow-Up Inspection Focus": "Blade, flash, downline, blade internal structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

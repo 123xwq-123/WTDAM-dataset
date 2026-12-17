@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved structures with local characteristics, metallic tubing with corrosion and black line shapes below",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle metal connector or accessory interface",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "concentrated in the metallic tube roots and surrounding small-scale areas",
+    "Key Visual Evidence": "Red orange spots around the tube, black rods hanging below, abnormal installation status",
+    "Probable Cause": "Failure to seal causes metal base material to erode, loosen or age to fall",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended tower inspection and recovery of black objects, anti-corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Assess the sealing performance and replace the tube or connector components if necessary",
+    "Follow-Up Inspection Focus": "Extended erosion and root connections of sediments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

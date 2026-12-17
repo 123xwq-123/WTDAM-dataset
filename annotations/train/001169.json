@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle is marked on the back, the tailgate is open, the coat has red orange spots",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The back of the nacelle and the repaired valve",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle and the tail area of the coverage",
+    "Key Visual Evidence": "The outside of the window is visible with various red orange spots, the tail cover is in the opening position, supporting the outside of the lever.",
+    "Probable Cause": "coating aging or slight corrosion; not closed after failure or maintenance of the valve lock stop",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately confirm the cause of the opening of the valve, close the lock if abnormal and check the locking facility",
+    "Medium- and Long-Term Repair Recommendations": "Removal of paint and sealing of red orange patches, inspection of the seal chain and seal",
+    "Follow-Up Inspection Focus": "The lock and lock state of the valve, the cover coating, the integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

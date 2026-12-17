@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower exterior wall with NORDTANK markings, right side coating with the letter K, damage, erosion and cracking",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "NORDTANK identifier small area on the right and upper right of the letter K",
+    "Key Visual Evidence": "White coating with a slit-like red orange patch, with fine linear cracks on the upper right.",
+    "Probable Cause": "Coating aging or local stress concentration, possibly due to stress",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The first is the use of a brush to remove the brush, stop the cracking, and finish the local paint.",
+    "Medium- and Long-Term Repair Recommendations": "Assess the depth of cracks, if necessary weld repair and repaint corrosion resistant layers",
+    "Follow-Up Inspection Focus": "Extending cracks, extending corrosion range and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

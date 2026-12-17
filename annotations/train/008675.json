@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local grey-white surface of wind power structure, visible green markings and dark spots on the right edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image has a smaller edge area on the right side",
+    "Key Visual Evidence": "The left edge is irregularly dark patches, with a distinct contrast with the gray-white body, but the image is blurred",
+    "Probable Cause": "Coating due to aging or minor impact, uncertain",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine patrol will be a close-up of the right-hand edge spotting characteristics",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean the coating locally; if it is stained, remove it",
+    "Follow-Up Inspection Focus": "Whether the right edge spots are enlarged or deepened in color"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structure edges a row of rule triangles attached, two dark markings",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Two localised points, located at the base of the attachment or connecting gap",
+    "Key Visual Evidence": "The contrast between the deep orange/red and white coating shows a metal oxide.",
+    "Probable Cause": "Long-term humidity causes corrosion resistance to wear and tear",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection to close up the depth of erosion",
+    "Medium- and Long-Term Repair Recommendations": "Remove and replace corrosion-resistant coating to prevent expansion",
+    "Follow-Up Inspection Focus": "Other base-based coating status of the same row of annexes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

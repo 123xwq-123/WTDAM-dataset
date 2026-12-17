@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Local white surface and edges, background blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface (suspected area of the rear edge)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left edge band distribution of the component",
+    "Key Visual Evidence": "The edges are marked by small dark spots and convex traces, which contrast sharply with the smooth surface.",
+    "Probable Cause": "Long-term storm erosion causes coating wear or abrasions to attach",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next round of inspections will follow the area for high-resolution image confirmation.",
+    "Medium- and Long-Term Repair Recommendations": "If the rain is detected, appropriate coating is applied.",
+    "Follow-Up Inspection Focus": "The edges of the components and areas heavily washed by the wind"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

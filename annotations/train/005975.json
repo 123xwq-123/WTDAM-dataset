@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component local surface, edge with black irregular area, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade is located in the area of the blade (suspected to be the back or edge area)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local edge of the component, smaller range",
+    "Key Visual Evidence": "The right edge is a distinct black irregular striped area, contrasting sharply with the white substrate",
+    "Probable Cause": "Strike or fatigue causes the coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recommended to arrange for a near-by inspection or drone inspection to confirm the nature of the damage",
+    "Medium- and Long-Term Repair Recommendations": "If damage is caused to the coating only, make a corrosion-resistant repair; if damage is found to the base material, make a dent in the repair.",
+    "Follow-Up Inspection Focus": "Focus on the expansion of the marginal damage and the symmetrical position of the sides"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

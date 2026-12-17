@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metal components interconnecting coating stripping and erosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Connecting metal components",
+    "Component System": "Nacelle structure or Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left-hand area and edge of the image, fragmentary distribution",
+    "Key Visual Evidence": "Large area of grey white coating falling off, exposing red orange corrosion base, with pin nails/bolts at the intersection",
+    "Probable Cause": "Long-term outdoor environment causes coating aging failure, water intrusion causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Surface coating after defrosting",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the coating and corrosion depth, and when necessary, reinforce or replace it",
+    "Follow-Up Inspection Focus": "Expansion of erosion zone and tightness of connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

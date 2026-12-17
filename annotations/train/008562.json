@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White structure surface sloped to the intersection, orange or gray stains, image blurred",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or concrete surface structure",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area around and near the dam",
+    "Key Visual Evidence": "Surface orange/gray striped traces, suspected of waterlogging or coating aging",
+    "Probable Cause": "Rain washes leaks or coating aging",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface and close proximity to confirm if the coating is falling off",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is confirmed to be broken, local painting or waterproofing",
+    "Follow-Up Inspection Focus": "The state of the coating in the area of the sewer and signs of leakage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

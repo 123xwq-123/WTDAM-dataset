@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White nacelle, outer rim, with red orange markings along the rim",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top of the nacelle outside the arch is perpendicular to the intersection, with a striped distribution",
+    "Key Visual Evidence": "White paint strips, exposing red orange rust",
+    "Probable Cause": "Coating Ageing or failure of sealing to seal lead to water vapor entering corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent towers check the sealing and water inside",
+    "Medium- and Long-Term Repair Recommendations": "Cleaning the corrosion area, repainting and sealing the seal",
+    "Follow-Up Inspection Focus": "The extent of erosion and internal water footprints at the junction"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

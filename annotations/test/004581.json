@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally covered surface of wind turbine nacelle, highlighting corrosion and scratches at the root of the tubular material",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle is a full-fledged cover.",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Roots and surrounding areas of the tubular structure",
+    "Key Visual Evidence": "The root of the tubular material is red orange, with two parallel streaks above",
+    "Probable Cause": "Sealing failure or coating damage causing water vapor buildup corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion, inspection of seals, repainting corrosion resistance",
+    "Medium- and Long-Term Repair Recommendations": "Strengthened sealing and regular inspection of coating status",
+    "Follow-Up Inspection Focus": "Attention to erosion development and changes in the area's streams"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

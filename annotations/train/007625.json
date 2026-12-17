@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower with metallic attachments on the top edge, background far from the ground",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top edge and attached metal parts",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The inner edges of the structure and near the base of the metal support",
+    "Key Visual Evidence": "The edge corner is irregularly dark in color, contrasting with the surrounding coating, and is suspected of waterlogging or surface stripping.",
+    "Probable Cause": "Long-term outdoor exposure causes rainwater erosion or coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close-up inspection of the area during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface cleaning and preservation repairs are carried out",
+    "Follow-Up Inspection Focus": "Erosion and edge sealing of metal support connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

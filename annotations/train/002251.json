@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The hub is a region that connects to the blade root",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Connecting the hub to the blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left side of the blade root flange and hub surface localization",
+    "Key Visual Evidence": "The left-hand corner of the root is yellowish-orange, the hub is gray and painted off.",
+    "Probable Cause": "Sealing failure or coating aging causes water vapour to enter",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently arranged close inspection to confirm depth of erosion and sealing status",
+    "Medium- and Long-Term Repair Recommendations": "The Commission has also approved the use of the new technology in the field of anti-corrosion treatment and the evaluation of seal replacement.",
+    "Follow-Up Inspection Focus": "The area of the rotary bearing seals and root bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

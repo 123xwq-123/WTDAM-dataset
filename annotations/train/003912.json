@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface black long-barred traces, suspected of burning",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade external surface, linear extension distribution",
+    "Key Visual Evidence": "Evident black carbonation traces and debris",
+    "Probable Cause": "High suspicion of lightning or alien impact",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate stop, drone or tower to examine the depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If the damage to the main beam requires structural repair, check the lightning protection system",
+    "Follow-Up Inspection Focus": "The area around the damage site and the blade lightning receptor"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

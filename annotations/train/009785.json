@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine tower locally, with rings towards weld and a golden circular area at the upper left corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is a circular area of about a few centimeters in diameter at the top left corner.",
+    "Key Visual Evidence": "The upper left corner of the circle is golden yellow, distinctly different from the white coating around it, and is suspected of being a metallic strip or bare metal.",
+    "Probable Cause": "Designed reservoir holes not closed or coating locally stripped",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, close-up inspections have been conducted to confirm the circular regional nature",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be defective, clean and repaint it",
+    "Follow-Up Inspection Focus": "Coating around the circular area and whether there are signs of erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

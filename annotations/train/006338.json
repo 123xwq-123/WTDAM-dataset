@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white blade surface is marked with a black dot.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local units",
+    "Key Visual Evidence": "The shape of black objects is irregular and has long shadows, highly suspected of insects or impurities",
+    "Probable Cause": "Insects are stuck or small impurities are attached",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special treatment, clean the surface at the next inspection",
+    "Medium- and Long-Term Repair Recommendations": "The regular inspection schedule is maintained without repairs",
+    "Follow-Up Inspection Focus": "No specific areas of concern"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

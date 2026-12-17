@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Tower base flange overlooking the connecting point, ring-shaped erosion marks",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange disc surface, bolts, around and tower roots, transition zone, ring distribution",
+    "Key Visual Evidence": "Flange disc edges and welds are red orange, white corrosion resistant coating are clearly missing",
+    "Probable Cause": "Coating: aging or failure of sealing causes water vapour to enter and cause metal oxidation",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "As soon as possible, arrange close-up inspections, clean up corrosion and check bolts force torque.",
+    "Medium- and Long-Term Repair Recommendations": "Completely remove and re-brush corrosion resistant coating, establish regular coating inspection mechanism",
+    "Follow-Up Inspection Focus": "Flange bolts, welds and base ring sealing areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

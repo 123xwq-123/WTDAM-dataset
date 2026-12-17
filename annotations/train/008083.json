@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Yellow stains and black oil on the white surface below the circumference of the navigation circle",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The lower connecting area of the fairing bearing",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The white metallic plate underneath the housing is irregularly sliced",
+    "Key Visual Evidence": "Yellow-flowing, muddy edges with traces of mud, black oil spills accumulating",
+    "Probable Cause": "Sealing failure leads to lubricant leakage or coating corrosion after damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface stains, confirming the nature of corrosion or oil",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion requires de-corrosion, or if leakage requires replacement of seals",
+    "Follow-Up Inspection Focus": "Expansion of the contaminated area and closed interface status"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

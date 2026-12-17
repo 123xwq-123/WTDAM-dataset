@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower locally inscribed, lower right corner surface coating",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Image: lower right corner tower surface, localized slice distribution",
+    "Key Visual Evidence": "White coating irregularly falls off, exposing yellowish-orange corrosion layer, and blurring the boundaries with the surrounding fine coating",
+    "Probable Cause": "coating aging or local extraneous forces that cause corrosion of the base material after exposure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recently, the inspection of the damage depth was carried out in close proximity and the paint was removed.",
+    "Medium- and Long-Term Repair Recommendations": "Assess the overall condition of the tower's corrosion resistance coating, develop a periodic maintenance plan",
+    "Follow-Up Inspection Focus": "The damage area and surrounding coating integrity, the gaps connecting the flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved components are locally characterized, with a perpendicularly deeply subtle line on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the component along the image's visual area",
+    "Key Visual Evidence": "A slightly dark color, irregularly linear markings on the edges",
+    "Probable Cause": "Stroke or surface defects",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection of the nature of the traces is to be done in close-up sight",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, repaint the paint; if cracks are found, repair them.",
+    "Follow-Up Inspection Focus": "The endpoints and surrounding areas of the linear trace"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

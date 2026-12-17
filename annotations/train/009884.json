@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle exterior connects the local specification, coating, falling off and erosion",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior connecting flange or attachment seating",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right upper corner coating strip area and left cylinder connecting flange gap",
+    "Key Visual Evidence": "The upper right corner irregular dark patches, the connecting gaps are continuously yellow orange.",
+    "Probable Cause": "Long-term outdoor exposure to coating aging, failure of connection gap sealing, causing gap corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection of the milling and corrosion-resistant coatings",
+    "Medium- and Long-Term Repair Recommendations": "Check the connection and seal it and re-lock the waterproof if necessary",
+    "Follow-Up Inspection Focus": "Connecting gap corrosion expansion and coating damage area changes"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

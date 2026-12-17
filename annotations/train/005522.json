@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle platform, with a hanging ring, blinds and a white flip-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-flop-fl",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top platform and attached poles",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Connecting the hanging rings and the base of the stick",
+    "Key Visual Evidence": "The white pole was lying on the platform, and the red hanging rings were visible.",
+    "Probable Cause": "Strong winds cause connections to fail or bolts to loosen",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Clean up the overturned bearings, check the connection points",
+    "Medium- and Long-Term Repair Recommendations": "Repair or replacement of rods, corrosion prevention treatment",
+    "Follow-Up Inspection Focus": "Connections to similar attachments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

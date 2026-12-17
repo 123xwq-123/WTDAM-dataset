@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top blinds, top cover and metal support on the left",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle top windshield and roof cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top cover surface, left vertical flange and the bottom right edge of the 100s-frame",
+    "Key Visual Evidence": "The top cover has white stains, left vertical flange, orange markings, and the painting is dropped along the window frame.",
+    "Probable Cause": "Long-term outdoor exposure, rainwater erosion and coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Combined with regular maintenance of clean surfaces, check for stiffness of the sticks",
+    "Medium- and Long-Term Repair Recommendations": "Local de-allowing coatings to prevent corrosion from spreading",
+    "Follow-Up Inspection Focus": "The degree of corrosion of blinds blade and metal connectors"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle with a hole in the surface, the background is agricultural land",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Impact damage; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle side letter is a close-up of the NK, with two pointed lesions, ranging in the range of about a dozen centimetres",
+    "Key Visual Evidence": "The white coating surface has two irregularly rounded edges, exposing the internal red orange matter, and the surrounding coating falls off.",
+    "Probable Cause": "The impact of external objects (such as birds and frost) causes the coating to break and fall off.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "As soon as possible, arrange for a tower inspection to determine the depth of damage and whether the nacelle is in water.",
+    "Medium- and Long-Term Repair Recommendations": "Waterproof sealing and repainting of damaged areas, inspection of lightning protection system",
+    "Follow-Up Inspection Focus": "Whether the damaged edge has cracks expanded and whether there are traces of water within"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

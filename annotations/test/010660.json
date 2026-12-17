@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower top is locally inscribed with nacelle connections, with flange, loop and connecting parts visible.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The navigation circuit and connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linking the left-hand bar and the upper right-hand edge",
+    "Key Visual Evidence": "The left-hand pressure strip separates the subject from the surface to form a gap, and the upper right-hand paint surface is exposed to the bottom color.",
+    "Probable Cause": "Long-term windborne vibration causes the connection to loosen, environmental ageing to cause coating to fall off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Inspect tight connecting bolts, clean and repair damaged coating",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the connection status and change the seals if necessary",
+    "Follow-Up Inspection Focus": "Connecting bolts, coating, damaged areas and sealing conditions"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

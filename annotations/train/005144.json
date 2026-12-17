@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind-powered blade trailing edge Locally specially written, the blade is long-barred and is trapped or missing",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The back edge of the intersection, with a linear distribution of about 15% of the visible edge",
+    "Key Visual Evidence": "The long stripes are visible at the ends of the ribs, and the ribs are broken.",
+    "Probable Cause": "Adhesive defects or fatigue loads that cause a crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "High-resolution close-up inspection confirms depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If the fire is not stopped, the fire is repaired and the patrol is strengthened",
+    "Follow-Up Inspection Focus": "blade trailing edge full length and similar adhesive sections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

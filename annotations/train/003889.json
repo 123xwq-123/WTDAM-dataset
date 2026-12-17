@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white tower has a distinctly fine black linear trace on the surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower surface is thinly linear, with longer observed lengths",
+    "Key Visual Evidence": "White coating A clear black gap, wider at the middle and thinner at the ends, without material missing or disconnected",
+    "Probable Cause": "Fractures caused by residual stress or fatigue loads",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The team of deployments examined the depth and length of the cracks from close range",
+    "Medium- and Long-Term Repair Recommendations": "The test results are based on the use of a stop-cracking repair or welding reinforcement.",
+    "Follow-Up Inspection Focus": "The state of the area and surrounding weld of the cracks extending"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

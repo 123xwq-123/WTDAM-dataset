@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower external attachment connections link specification",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower connections to the attached facilities",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The gaps between the surface of the joint membrane and the left-hand tube-shaped component",
+    "Key Visual Evidence": "White paint, grey, yellow orange markings on the left side of the link",
+    "Probable Cause": "Long-term UV and wind erosion, connecting gaps to water buildup causing erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean corrosion areas, brush-coated corrosion-resistant paint and paint",
+    "Medium- and Long-Term Repair Recommendations": "Strengthen the area's corrosion resistance coating regular inspection and maintenance",
+    "Follow-Up Inspection Focus": "Joint connecting gaps, bolts, connecting points and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

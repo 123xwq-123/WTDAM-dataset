@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tail of the nacelle and part of the blade, the cover is open",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle tail body, heat exchanger and cap board",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No significant damage was found",
+    "Key Visual Evidence": "The nacelle is smooth, without cracks, the grille is straight, the cover is connected normally",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Confirm the operating status of the unit and check the locking device on the board if it is in operation",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of the padlock and lock lock for lubrication and tightening",
+    "Follow-Up Inspection Focus": "Nacelles tail cap locking mechanism and chain link"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The location of the white structure and the background of the sky",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The location of the blade or tower is unknown.",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "Unable to identify",
+    "Key Visual Evidence": "The image lacks the necessary resolution and no visible damage.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shot high-resolution images with clear, accurate focus",
+    "Medium- and Long-Term Repair Recommendations": "Optimize the parameters of the inspection equipment to ensure that the image quality meets the analytical requirements",
+    "Follow-Up Inspection Focus": "Complete surface inspection after the location of the components is clear"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

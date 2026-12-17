@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's lower part is marked with a yellowish-orange area near the tower.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower segmentation, distributed in bands near the intersection or connecting point",
+    "Key Visual Evidence": "Gray white coating Irregular yellowish-orange patches on the surface corresponding to corrosion or undercoat exposure characteristics",
+    "Probable Cause": "Bad sealing or coating defects that cause local corrosion resistance failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Placement of near-spot inspection, cleaning of surface to confirm corrosion and inspection of coating",
+    "Medium- and Long-Term Repair Recommendations": "If corrosion is confirmed, de-icing and coating of preservative coating",
+    "Follow-Up Inspection Focus": "The condition of the colour change zone and surrounding sealing of the seals"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

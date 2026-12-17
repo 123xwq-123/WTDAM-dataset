@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White component surface coating, damage, red orange corrosion and horizontal line scars",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal area above the image, the distribution of pointed erosion and linear scars",
+    "Key Visual Evidence": "Exposure to gray blue underneath, red orange markings attached, fine longitudinal line marks",
+    "Probable Cause": "Environmental corrosion causes coating to fail or slight external forces cause corrosion after scratching",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surface confirming the trace properties, polishing and corrosion resistance",
+    "Medium- and Long-Term Repair Recommendations": "Regular monitoring of the area and structural evaluation of the need for widening of the linear traces",
+    "Follow-Up Inspection Focus": "Coating integrity and expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

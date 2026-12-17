@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind farm white-tube attachment facility connectivity nodes",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Flat-bottomed and attached",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metallic cartridge and flange area connecting vertical poles to vertical poles",
+    "Key Visual Evidence": "Yellow orange markings on the surface of the connector showing local corrosion resistance failure",
+    "Probable Cause": "Connecting gaps accumulation of water or coating aging leads to electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Removal of coatings without urgent treatment and included in the regular maintenance plan",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of similar connections and increased waterproofing",
+    "Follow-Up Inspection Focus": "Corrosion of metal connecting nodes such as fencing, staircases and other structures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

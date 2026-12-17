@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Supplemental facilities at the top and outside of the tower, with solar panels, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top and associated facilities",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's top, outside, and bottom of the platform",
+    "Key Visual Evidence": "Red and black irregular suspended objects at the bottom of the attached platform, suspected of loosening parts",
+    "Probable Cause": "Installing remnants or external objects surrounding them",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended drone or tower inspection to confirm suspended material",
+    "Medium- and Long-Term Repair Recommendations": "If the parts need to be tightened, the foreign material is cleaned.",
+    "Follow-Up Inspection Focus": "Connection of accessories and platform bottom fixation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Dark background left-below corner visible white wind turbine edge orange patches",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade or tower locations",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Small local range of the lower left corner edge of the component",
+    "Key Visual Evidence": "The white surface is distinctly orange irregular patches, contrasting with the fine coating.",
+    "Probable Cause": "The coating is removed by external impact or environmental erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next routine inspection to close the plaque",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, surface cleaning and repainting",
+    "Follow-Up Inspection Focus": "The completeness of the orange patch area and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

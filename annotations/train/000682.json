@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower's top is a ringed orange area, contrasting with the white coating.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's upper ring to the belt area, near the connecting point of the flange",
+    "Key Visual Evidence": "Wide yellow orange stripes, with a clear, eroded border with white coating around them",
+    "Probable Cause": "coating aging or failure of sealing causes exposure to base material, electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Install drones or towers to confirm depth of corrosion and the state of the mother material",
+    "Medium- and Long-Term Repair Recommendations": "In addition to corrosion-resistant repair, wall thickness measurements and seal treatment are carried out when necessary",
+    "Follow-Up Inspection Focus": "Ring damage expansion, flange, connecting bolts and nearby coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

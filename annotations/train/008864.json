@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White curved components locally interlocked, yellow filling exposed in the upper right corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Curved structural parts",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The upper right corner connects the corners and the edge segment area",
+    "Key Visual Evidence": "Yellow filling exposed, white coating around incomplete, black sealing edge stripe",
+    "Probable Cause": "Sealing materials age or poor installation processes lead to coating damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces, check sealing integrity, cover protective layer",
+    "Medium- and Long-Term Repair Recommendations": "If the seal fails, re-paint and repaint",
+    "Follow-Up Inspection Focus": "The sealing strip of the seals shows signs of ageing and watering"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

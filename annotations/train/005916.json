@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top left of the nacelle is the yellow orange ring band that connects the neck",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cloak and weather monitoring racks",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left-handed ring is about 10 cm wide.",
+    "Key Visual Evidence": "Yellow orange ring band, surface reflection, and contrasting white paint surrounding the surface",
+    "Probable Cause": "Sealing of ageing or local coating",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Near-Range Inspection of Material and Base Material Status during Recent Patrol",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be defective, clean the surface and re-process it",
+    "Follow-Up Inspection Focus": "nacelle cover and weather forecast support coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

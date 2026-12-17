@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The bottom flange connects the tower, where the white coating intersects with the yellow orange irregular region.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left side of the flange connector, distributed in an arc-shaped band",
+    "Key Visual Evidence": "The yellow-orange region boundaries are clear, the texture is rough, and the border with the white coating is clear",
+    "Probable Cause": "Sealing failure or mechanical wear causes the coating to fall off, causing corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent site confirmation of the use of de-corrosion and de-corrosion paints for base materials",
+    "Medium- and Long-Term Repair Recommendations": "Strengthened flange sealing inspection, regular anti-corruption monitoring",
+    "Follow-Up Inspection Focus": "Flanges at connection location coating status and extent of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

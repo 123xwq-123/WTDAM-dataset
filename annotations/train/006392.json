@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle's outer lid is unfolded, and the inner cable is exposed.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle covers the outer covering",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle cover top/back connecting area",
+    "Key Visual Evidence": "The white sheet edge ruptures and rises upwards, the sheet is unusually open, and the inner black cable is exposed.",
+    "Probable Cause": "Strong wind loads or prolonged vibrations cause fatigue to rupture",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Place on-site inspections, insulation protection and temporary fixing of bare cables",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged sealing boards, strengthen the seal and tighten the connection",
+    "Follow-Up Inspection Focus": "nacelle covers other connecting rods, cable attachments and surrounding structures"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

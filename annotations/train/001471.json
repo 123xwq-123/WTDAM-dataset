@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine hub connects to the blade root area, with a background of ground vegetation",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub cover and blade root",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Hub covers the left surface, irregularly splattered distribution",
+    "Key Visual Evidence": "White protective coating dropped, exposed to dark base material and red markings, coating area of damage visible slight corrosion",
+    "Probable Cause": "Long-term UV radiation and wind-sand erosion cause coating ageing to fail, resulting in base material oxidation of chromium",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage and include the following periodic maintenance plan for surface cleaning and de-corrosion coating",
+    "Medium- and Long-Term Repair Recommendations": "High-performance corrosion-resistant coating to prevent further corrosion and thorough removal of the corrosion zone",
+    "Follow-Up Inspection Focus": "Hub cover coating condition and blade root connecting flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

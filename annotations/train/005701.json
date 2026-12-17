@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine is connected to the ground by a horizontal link, which causes gaps, erosion and coating.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower flange connects",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The horizontal connecting corners are distributed along the linear gaps by about a dozen centimeters.",
+    "Key Visual Evidence": "The red orange markings are hanging in the casing, and the gray painted surface on the right is exposed.",
+    "Probable Cause": "The failure of sealed aluminum aging causes water vapor to enter the gap and cause corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning the erosion area, polishing and re-sealed the coating after grinding",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the corrosion inside the welded pipe and strengthen the structure if necessary",
+    "Follow-Up Inspection Focus": "Expansion of corrosion, surrounding bolts and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

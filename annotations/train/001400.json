@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White blade Localized, with rectangular gray-white markings on the surface, background green field",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade (local)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade surface center, spots of the local area",
+    "Key Visual Evidence": "White coating The surface is a grey white rectangular patch, with a contrasting pattern around it",
+    "Probable Cause": "Strike or coating aging out",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection, close-up examination of the depth of damage",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, polish the paint and restore protection",
+    "Follow-Up Inspection Focus": "Coating status and whether there is an expansion in the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

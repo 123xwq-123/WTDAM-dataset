@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle top rectangular repair of the cover plate, surface coating stripped",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle exterior repair of the cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Plate-shaped distribution of the center and left edges of the rectangular cover",
+    "Key Visual Evidence": "The central white coating of the cap is large, falling off, exposing the orange erosion underneath, with upper and lower edges on the left.",
+    "Probable Cause": "UV rays and wind ageing lead to coating failure, followed by corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint next time it is maintained to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the seal of the cover and repair the corrosion resistant coating.",
+    "Follow-Up Inspection Focus": "Whether the erosion zone has expanded, whether the seal bars are aging"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

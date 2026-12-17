@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey column structure locally, background meadows, upper left corner with transmission lines",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (local)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local side-by-side distribution of the components",
+    "Key Visual Evidence": "Deep floating traces and rough textures on the surface, images blurred",
+    "Probable Cause": "Long-term rain brushing or coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection recommended close-up checks confirmation without immediate stop.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean and repair locally",
+    "Follow-Up Inspection Focus": "Surface coating integrity and corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

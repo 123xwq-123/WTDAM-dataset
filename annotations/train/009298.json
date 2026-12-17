@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The image was heavily exposed, with a dim gray edge structure visible at the bottom",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Image blur, severe over-exposure, missing key areas",
+    "Damage Location and Extent": "Unable to identify",
+    "Key Visual Evidence": "The image has no valid texture characteristics and no evidence of damage can be extracted.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The film must be re-shot with clarity, focusing accurately and exposing the image normally.",
+    "Medium- and Long-Term Repair Recommendations": "After obtaining a valid image, evaluate whether it needs to be repaired",
+    "Follow-Up Inspection Focus": "Re-confirm component parts and get effective detection data"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

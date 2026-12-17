@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower is located at the bottom of the tower, with a white surface with red orange corrosion hanging from the edge",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower shell panel (local)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower left edge of surface, vertical striped distribution",
+    "Key Visual Evidence": "White coating edges are clearly red orange traces hanging, coating locally stripped",
+    "Probable Cause": "Coating Ageing or mechanical damage caused by water vapor intrusion causing corrosion of the base material",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of corrosion depth and coating adhesives, cleaning and repaints",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of the area and overall preservation of the area when necessary",
+    "Follow-Up Inspection Focus": "Completeness of the corrosion region coating and whether there are cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

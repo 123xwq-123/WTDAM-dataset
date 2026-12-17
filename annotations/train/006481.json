@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind power component edge white coating strip with red orange corrosion band",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel edge or flange connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Located at the intersection of the component edges, with a longitudinal continuous distribution",
+    "Key Visual Evidence": "White coating: irregularly sloping edges, exposing deep red orange oxide corrosion layer below",
+    "Probable Cause": "The brim seal is not working or the stresses cause the coating to crack and cause corrosion.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The coating of the corrosion area is to be applied as soon as possible, and the coating of the corrosion resistant substrate and surface is to be applied.",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the same-size margin seals and optimize corrosion prevention processes",
+    "Follow-Up Inspection Focus": "The extent of the erosion area and the surrounding coating are enhanced."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

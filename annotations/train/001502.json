@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The entire area of the blade root connecting the hub is severely damaged.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub Full Stream Cover and Blade root Connection Zone",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The hub connects to the blade root on the left side of the blade.",
+    "Key Visual Evidence": "The white coat rises and breaks, creating a huge gap, exposing the inner black components.",
+    "Probable Cause": "Extreme wind, strikes or failure of connection",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown to prevent damaged parts from falling off",
+    "Medium- and Long-Term Repair Recommendations": "Replace the entire flow cover, inspect the internal turning system and bolts",
+    "Follow-Up Inspection Focus": "Blade root bolts, connections, and seal-shifting bearings"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

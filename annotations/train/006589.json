@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metal plates for welding and fastening, with red orange corrosion on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal plate connecting castings and fasteners",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distribution along the connecting cable and around the fastener head",
+    "Key Visual Evidence": "The red orange oxide of the head of the bolts and the edges of the coating are removed locally",
+    "Probable Cause": "Coating Ageing or failure of sealing causes water vapor to enter and induce electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next inspection close-up examination of depth of erosion and sealing condition",
+    "Medium- and Long-Term Repair Recommendations": "Remove the anti-corrosion coating and replace the seal bars if necessary",
+    "Follow-Up Inspection Focus": "Sealing, tightness and expansion of corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

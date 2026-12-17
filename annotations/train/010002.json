@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "wind turbine metal structure locally written, with perforated arc boards and support, light extremely dark",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Metal connecting support or flange components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "No significant damage",
+    "Key Visual Evidence": "The image is dark, only recognizable in macroscopic shapes, and no cracks, corrosion, and other abnormalities are visible.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-shoot or on-site inspection after improved lighting",
+    "Medium- and Long-Term Repair Recommendations": "The routine inspection is carried out without special repairs",
+    "Follow-Up Inspection Focus": "The connection nodes and weld bolts are located in the"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

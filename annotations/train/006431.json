@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower flange connecting section along the cracks and yellow orange erosion area",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower cylinder (flange connecting section)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The vertical edge of the cylinder, with large area of corrosion covering the right side of the cylinder",
+    "Key Visual Evidence": "The gray ribbon covers the vertical cracks, the right side of the yellow orange corrosion hanging, the coating stripping",
+    "Probable Cause": "Structural stress or welding defects lead to cracking, coating failure leads to corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, check depth of cracks and expansion trend, temporary reinforcement",
+    "Medium- and Long-Term Repair Recommendations": "After NDT testing, extract the welding or replace the cylinder section and re-coat the corrosion resistance",
+    "Follow-Up Inspection Focus": "The end of the crack extends, the edge of the belt is fixed, the adjacent ring welded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

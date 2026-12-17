@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine hubs, full-fledged cover and blade root",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Full-flow cap and blade root",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Surface and lateral areas of the entire flow cover",
+    "Key Visual Evidence": "White surface with irregular grey patches and painted markings",
+    "Probable Cause": "Wind and sand erosion, ultraviolet radiation ageing or strikes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection of the coating at close range",
+    "Medium- and Long-Term Repair Recommendations": "Clean and repaint during annual maintenance",
+    "Follow-Up Inspection Focus": "The surface coating of the blade and the connecting root of the blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

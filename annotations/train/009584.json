@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower base is locally inscribed with the connecting flange, visible corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower base edge and bottom flange connections, ring distribution",
+    "Key Visual Evidence": "White coating The edges are irregularly fallen off, and the metallic surface below is red orange corrosion",
+    "Probable Cause": "Long-term humidity accumulation or rainwater brushing causes corrosion failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Local defrosting and coating of corrosion resistant coating, checking depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "The entire corrosion protection layer was renovated and the underground waterproofing was strengthened",
+    "Follow-Up Inspection Focus": "Flange connections, welds and corrosion spreading areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

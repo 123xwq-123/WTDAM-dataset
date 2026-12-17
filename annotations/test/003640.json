@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine tower has a large area of white objects shaded beneath the outer walls, attached support and surrounding grassland.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower exterior wall and associated facilities",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower below the outer wall around the prominent objects; the area of the bottom slope attached to the casing",
+    "Key Visual Evidence": "Black corrosion hanging underneath the outer outer outer components; the bottom white case is clearly sloping",
+    "Probable Cause": "Failure of sealing causes rain to erode; extraneous force or a loose base causes the casing to slope",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the collapsed casing, check the seal of the corrosion points, support the sloping components",
+    "Medium- and Long-Term Repair Recommendations": "Repair of sealing and erosion areas, strengthening the infrastructure of the attached facilities",
+    "Follow-Up Inspection Focus": "tower exterior wall highlighting the sealing of the components and the fixed condition of the underlying attachments"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

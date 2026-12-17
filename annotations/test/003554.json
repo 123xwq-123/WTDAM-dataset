@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blue surface parallel to dark stripes, background grassland",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blue surface at the bottom right of the image, distributed in parallel stripes",
+    "Key Visual Evidence": "The edges of the deep stripes are clear, the colour difference with the coating is obvious, the base material is not visible naked",
+    "Probable Cause": "Environmental erosion or coating aging causes local decay",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended to clean the surface to remove stains and confirm the coating status during the next inspection.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local repairs are made to the maintenance window",
+    "Follow-Up Inspection Focus": "The coating of the strip area is further detached or corrosive"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

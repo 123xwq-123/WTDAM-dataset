@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle top blinded ventilation door and metal support on the right",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The area of the naselle outside the vent",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle top right edge of the outer shell and above the vent",
+    "Key Visual Evidence": "White coating: irregular black stripes on the surface, and the surface appears to have fallen off",
+    "Probable Cause": "The UV radiation ageing or slight excess force causes the coating to fall off",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next regular inspection nearby confirmation",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is damaged, clean and polish the base material",
+    "Follow-Up Inspection Focus": "nacelle exterior coating integrity and ventilation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

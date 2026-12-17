@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tube structures lying on the grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "White pipe components",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The whole component is disconnected from its original position",
+    "Key Visual Evidence": "White tube body lying on the lawn, uninstalled",
+    "Probable Cause": "Fixed failure leads to failure",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Use and cause of failure of components verified on site",
+    "Medium- and Long-Term Repair Recommendations": "Reinstall or replace, reinforce the connection",
+    "Follow-Up Inspection Focus": "Location of the original installation and surrounding area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Metal component edges are marked with a tightly arranged solid, with a grass-like background",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The following is a list of the most common types of metal structure (see below).",
+    "Component System": "Tower structure or Nacelle structure or Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The surface is smooth, corrosion-free, the connecting parts are in perfect alignment, the edges are straight",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No special action is needed. Continue routine inspections as scheduled.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping regular corrosion and solids inspections",
+    "Follow-Up Inspection Focus": "Focus on the state of the connecting coating and fasteners"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind-electric structure has a gray surface, grassland background, and a distinct long-barred dark-colored surface.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade surface or outer panel",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges of the components are longitudinal stretched areas, with bands",
+    "Key Visual Evidence": "The gray surface has irregular dark banded traces, in contrast to the smooth surface around it.",
+    "Probable Cause": "Environmental erosion or coating aging and decay, possibly for repair of residues",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, nearness confirmed during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is confirmed to be damaged, grinding and repainting",
+    "Follow-Up Inspection Focus": "The damage area and surrounding coating attached condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

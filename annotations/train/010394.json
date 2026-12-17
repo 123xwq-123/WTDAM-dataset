@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower flange connecting point and cylinder wall inscription, visible corrosion and coating damage",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower flange connecting points and cylinder walls",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange fitting and right side cylinder wall surface, local banding and dot distribution",
+    "Key Visual Evidence": "The yellow orange traces hanging from the side of the wall, the white coating on the right side of the cylinder fell off the floor.",
+    "Probable Cause": "Flange seal failure causes rain to leak, coating aging or external damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recently recommended surface defrosting and preservation coating repair, flange sealing inspection",
+    "Medium- and Long-Term Repair Recommendations": "Except for the anti-corrosion, replacement of sealing material, regular inspection of corrosion expansion",
+    "Follow-Up Inspection Focus": "Flange, gaps, bolts, corrosion and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

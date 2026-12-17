@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blue metallic components have red orange corrosion and black letter markings on the top edge",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower or nacelle area of outdoor signage",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the component, continuous horizontal distribution",
+    "Key Visual Evidence": "Blue coating edge see red orange oxide buildup, coating rupture",
+    "Probable Cause": "The water or coating at the edges of the base causes oxidation.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating when next maintained",
+    "Medium- and Long-Term Repair Recommendations": "Examine the edge coating process and consider strengthening corrosion resistance",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

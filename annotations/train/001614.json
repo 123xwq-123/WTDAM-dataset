@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind power facilities overlooking the white hemisphere, with the entire flowing cover falling to the ground, the top structure exposed",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub integrated flow cover and connectivity structure",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The hub/nacelle front cover completely fell off the ground next to the tower.",
+    "Key Visual Evidence": "The complete white cover on the grass separates from the upper main structure",
+    "Probable Cause": "Connecting bolts Loose or ruptured causing fixed failure",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, site lockdown, check off parts and interfaces",
+    "Medium- and Long-Term Repair Recommendations": "Reinstall or replace the lids and strengthen all attachments",
+    "Follow-Up Inspection Focus": "The blade root connector and the nacelle's outer coverage fixed point"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

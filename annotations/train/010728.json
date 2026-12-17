@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Image showing the back of the wind turbine nacelle and the area of the diversion system connected to the tower, with the outer shell and diversion lattice.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle rear cover/deviation system cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Mainly located in the upper left corner of the nacelle, outside the bolts and connecting points",
+    "Key Visual Evidence": "Large area of paint on the left corner, red orange rusting spots on the metallic surface",
+    "Probable Cause": "Long-term UV radiation and rainwater erosion cause the coating to age, causing corrosion of the base material.",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time the corrosion zone is checked, remove the coating and fill it to prevent expansion.",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the sealant and complete corrosion resistance renovation when necessary",
+    "Follow-Up Inspection Focus": "Attention to the corrosion status of the coating, damage expansion and bolts connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

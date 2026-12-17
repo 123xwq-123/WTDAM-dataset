@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Gray-white structural surfaces, blurred, visible band traces and edge-circular features",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Structural panels (presumably blade or nacelle)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Blurred image",
+    "Damage Location and Extent": "The central and right-hand areas of the image",
+    "Key Visual Evidence": "The tape is visible or remains trace but it is not possible to determine if there is a coating damage below.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended on-site close-up inspection, removal of belt to confirm bottom status",
+    "Medium- and Long-Term Repair Recommendations": "The results of the field inspection determine whether the coating is repaired",
+    "Follow-Up Inspection Focus": "The area is covered with cracks or damage to the coating under the belt."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

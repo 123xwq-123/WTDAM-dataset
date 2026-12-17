@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle Locally inscribed at the bottom of the diversion system, visible coating",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The first is the \"Foreign Navigation System\" (Foreign Navigation System)",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "White metallic cover edges, connecting gaps and the bottom rounded cover surface",
+    "Key Visual Evidence": "White paint surface large area scraped, exposing base material and accompanied by yellow orange spots, seams and bolts.",
+    "Probable Cause": "Long-term exposure to high humidity, anti-aging coating failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next maintenance window for defrosting and corrosion-proofing",
+    "Medium- and Long-Term Repair Recommendations": "Check the status of the sealing bar and change it if necessary to prevent water evaporation",
+    "Follow-Up Inspection Focus": "Expansion of the erosion zone and connection bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local outer wall coating scratching and erosion traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower exterior wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Image: tower on the right, surface, fragmented distribution",
+    "Key Visual Evidence": "White coating large area falling off, exposing a gray corrosion layer, irregular edges",
+    "Probable Cause": "Long-term UV and wind erosion lead to coating aging",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time we maintain the coating, we remove the coating and add the coating.",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of the overall tower, preservation and local renovation when necessary",
+    "Follow-Up Inspection Focus": "Whether the extent of erosion is increased and the state of the flange connection"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

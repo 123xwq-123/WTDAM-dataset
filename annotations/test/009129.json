@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The area of the gray-white plane is intersected, lacking structural details",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Surface boundary area (construction of the surface area)",
+    "Component System": "Wind turbine shell"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The images show only gray-white boundaries, no cracks, corrosion or structural deformation.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended re-shooting clear multi-angle images confirming the components",
+    "Medium- and Long-Term Repair Recommendations": "Confirmation of the components and the establishment of a regular inspection plan",
+    "Follow-Up Inspection Focus": "Confirmation of surface status and identity of the area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

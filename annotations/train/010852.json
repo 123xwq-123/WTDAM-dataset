@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower underneath the tower was torn and the interior exposed.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower repair door/cover",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower's lower part, the roof area, and the entire roof are damaged",
+    "Key Visual Evidence": "The edges of the roof are irregularly torn, rising outwards, and separating from the tower surface.",
+    "Probable Cause": "Strong wind loads or failure of lock locks cause the lid to crack",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "On-site inspection and temporary fixing of the lids to prevent falling into the water",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged cover plates, repair lock locks and chain parts",
+    "Follow-Up Inspection Focus": "Other repair seals and connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

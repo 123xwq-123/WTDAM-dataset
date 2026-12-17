@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine nacelle hood is labeled NORDTANK, and the connecting pipes are fixed with silver ribbon.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle cap and connecting piping system",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The left side of the NORDTANK underneath the spots, the right side of the pipe connecting the belt repaired",
+    "Key Visual Evidence": "White paint with spots on the surface, silver bands around the connections",
+    "Probable Cause": "Long-term exposure to coating aging and corrosion, and repair of the ribbon suggests damage",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion and repainting corrosion resistant paints, checking the effectiveness of the seal of the ribbon",
+    "Medium- and Long-Term Repair Recommendations": "Removal of temporary straps, formal repair or replacement of damaged pipe sections",
+    "Follow-Up Inspection Focus": "Whether the belt repair site ruptured and the erosion area expanded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

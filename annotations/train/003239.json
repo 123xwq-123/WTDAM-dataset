@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tubes and domes scattered on the grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "White dome and tube components",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The area of grassland",
+    "Key Visual Evidence": "White dome with tubular parts unconnected to subject, located on grassland",
+    "Probable Cause": "The connecting bolts loosen or break causing",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Low"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Stop and block areas, check top attachment connections",
+    "Medium- and Long-Term Repair Recommendations": "Replace the off-component and strengthen all connections",
+    "Follow-Up Inspection Focus": "nacelle top attachment connecting bolts and bolt hollow valve fixed state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

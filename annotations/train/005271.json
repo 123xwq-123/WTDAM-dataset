@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Linear traces of white structure surfaces and red orange erosion patches",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel (weld area)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Linear distribution and blockage area in the upper left of the image",
+    "Key Visual Evidence": "Red orange corrosion patches and coating visible, stripping, linear traces suspected of sealing or cracking",
+    "Probable Cause": "Coating failure leads to corrosion of base materials, linear traces need to be confirmed on site",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Removal of paint and coating",
+    "Medium- and Long-Term Repair Recommendations": "Strengthened corrosion resistant coatings, regular inspection of coatings",
+    "Follow-Up Inspection Focus": "Expansion of erosion zones and changes in linear traces"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

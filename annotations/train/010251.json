@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower base flange connecting zones and bolts erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base flange and connecting bolts",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "flange exterior, bottom and connecting bolts, circular distribution",
+    "Key Visual Evidence": "Flange, large plate, layered footprints, water flowing, coating, stripping",
+    "Probable Cause": "Anti-corruption coating failure of ageing, accumulation of moisture to cause electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Remove the rubber as soon as possible and apply corrosion-resistant paint and paint",
+    "Medium- and Long-Term Repair Recommendations": "Inspect bolts Corrosion depth, replace and repair seals when necessary",
+    "Follow-Up Inspection Focus": "Flange corrosion expansion bolts root corrosion weld state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The ground grass is white long-barred, with vertical white structures with a slender edge on the left",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "blade trailing edge",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade trailing edge area, parts of which have fallen off the ground",
+    "Key Visual Evidence": "The long-barred parts of the earth are separated from the vertical structure of the left side by a strip of lead, with black spots visible on the surface.",
+    "Probable Cause": "Lightning strikes or fatigue loads cause the fracture to break off",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately shut down, lockout the site, collect the fallen parts and check the remaining structure of the blade",
+    "Medium- and Long-Term Repair Recommendations": "Assessment of blade repair or replacement, check lightning protection system",
+    "Follow-Up Inspection Focus": "blade trailing edge, lightning receptor and downline"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

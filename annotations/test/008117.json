@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade surface Metal rods are bent and eroded",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade surface is a metal rod attachment (flasher)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Metal rods are curved and the root connections are eroded",
+    "Key Visual Evidence": "The metal rod is clearly curved and the surface is clear with red orange rusting marks.",
+    "Probable Cause": "Deformation from lightning strikes, collisions or long-term airborne loads may result in corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Provide a close inspection of the function of the components and the connectivity of the connector as soon as possible",
+    "Medium- and Long-Term Repair Recommendations": "If the defect is seriously defective, it needs to be corrected or replaced and treated for corrosion",
+    "Follow-Up Inspection Focus": "The root seal and the surrounding blade are not cracked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

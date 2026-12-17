@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Grey wind turbine surface, vertical and left dim spots",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The center of the image on the left, the local area directly adjacent to the image",
+    "Key Visual Evidence": "A dark, blurred border spots, contrasting with the surrounding gray surface",
+    "Probable Cause": "The image is blurred, and there is no distinction between stains or physical damage.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "It is recommended that the next inspection will be carried out with close eye examination to confirm the dark spots.",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, clean and repaint locally",
+    "Follow-Up Inspection Focus": "The dark spot area and nearby vertical cliffs"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

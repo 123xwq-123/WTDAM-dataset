@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine collapsed in the fields, the tower broke, the nacelle shattered, the blade scattered.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine is a tower, a nacelle, a blade.",
+    "Component System": "The tower structure/ nacelle structure/ blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower, nacelle, connecting point, blade root and the entire scattered area",
+    "Key Visual Evidence": "The tower collapsed horizontally, the nacelle outside broke, the blade broke off the hub, debris scattered across the fields.",
+    "Probable Cause": "The result of the collapse is not known for certain.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, prevention of secondary disasters, accident investigation",
+    "Medium- and Long-Term Repair Recommendations": "Demolishing the wreckage, assessing the integrity of the foundation, analysing the reasons for the decision to rebuild",
+    "Follow-Up Inspection Focus": "The state of the accident site and the surrounding base and crew"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

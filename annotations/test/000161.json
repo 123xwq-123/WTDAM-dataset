@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Vestas nacelle unit at the top and hub connecting manned operations, with red orange corrosion on the side",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle outer shell and hub connections",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle side is near the hub connections, and is suspended downward in a band.",
+    "Key Visual Evidence": "The white coating surface is marked by red orange spots and floating traces, contrasting sharply with the coating",
+    "Probable Cause": "coating aging or internal leakage leading to corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning corrosion areas, assessing depth of corrosion and checking leakage sources",
+    "Medium- and Long-Term Repair Recommendations": "Removal of corrosion resistant materials, repair of coatings and seals",
+    "Follow-Up Inspection Focus": "The hub and nacelle connections, main axis sealing area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The three-dimensional blade on the gray shell is missing one of the three-dimensional blade on the shell.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle outside windshield",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The blade is missing in the middle of the window array.",
+    "Key Visual Evidence": "The triangular blade sequence shows a non-consecutive black gap, and the blade completely falls off.",
+    "Probable Cause": "Fatigue breakdown or strikes",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round-up close-up of the site and surrounding fixtures",
+    "Medium- and Long-Term Repair Recommendations": "If loose or cracked blade is found to be expanding, replace the damaged blade in a timely manner",
+    "Follow-Up Inspection Focus": "Integrity and connectivity of the adjacent blind blade"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

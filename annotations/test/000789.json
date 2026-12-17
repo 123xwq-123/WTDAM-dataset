@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local view on the right, background green fields",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower (local)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "tower lower right section connecting flange area",
+    "Key Visual Evidence": "White coating intersects with dark rough regions, and orange patches appear to erode",
+    "Probable Cause": "Coating ageing failure, water intrusion causing corrosion of base materials",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Place on-site close-up inspections, clean up of the exotic and confirm depth of corrosion",
+    "Medium- and Long-Term Repair Recommendations": "Re-proof coating after removal, check the sealing status",
+    "Follow-Up Inspection Focus": "tower flange, connecting surface, bolts and surrounding coating integrity"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White surface locally inscribed, metallic cover on the left, long striped transparent ribbon on the right",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The outside panel",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Area covered by the belt",
+    "Key Visual Evidence": "The transparent ribbon covers part of the surface and the bottom is invisible",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the ribbon and check the condition of the base material below",
+    "Medium- and Long-Term Repair Recommendations": "The results of the inspection were standardized and repaired",
+    "Follow-Up Inspection Focus": "The integrity of the coating area and surrounding area of the belt"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

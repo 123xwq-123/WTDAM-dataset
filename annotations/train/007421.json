@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine, wind turbine, wind turbine and tower top flange",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The navigation circle and flange",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Distorted rotation of the root and flange connecting gaps, local spots",
+    "Key Visual Evidence": "Yellow orange spots and dark spots, coating Continuous local damage",
+    "Probable Cause": "Long-term outdoor exposure causes coating to age, causing local erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended to clean and repaint the tower with anti-corrosion paint recently",
+    "Medium- and Long-Term Repair Recommendations": "Regular inspection of erosion development, undamaged when necessary",
+    "Follow-Up Inspection Focus": "The front of the navigation circuit, connecting bolts and flanges, sealed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White cylindrical objects on the grass, marked with red and broken tails, suspected of non-wind-powered debris",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown cylindrical object (non-wind)",
+    "Component System": "The first is the \"Foreign Objects\"."
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "The image contains no wind power components, critical area absences",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "The image shows non-wind-electric objects, characteristics of non-wind-electric structures",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Block sites, contact professional departments to handle foreign hazards",
+    "Medium- and Long-Term Repair Recommendations": "The wind farm was uninhabited and the surrounding wind farm was uninhabited.",
+    "Follow-Up Inspection Focus": "The wind turbine tower and blade around the site show no signs of alien impact."
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Three blade wind turbine rotor components lying flat on the grassed ground",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The wind turbine turns (blade and hub)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire rotor component and connecting support structure",
+    "Key Visual Evidence": "Three blade turns lying flat on the ground, unseen tower connection, gesture abnormal",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate site closure, assessment of the cause of the collapse and surrounding facilities",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged rotors, check towers and infrastructure integrity",
+    "Follow-Up Inspection Focus": "The tower, the top flange, the base connections, the blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

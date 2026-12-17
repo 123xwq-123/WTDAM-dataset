@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade surface is black-grained.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade and body",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade linear distribution of the intersection",
+    "Key Visual Evidence": "The image's left side runs through the deep cracks of the coating, the edges irregular, exposing the internal structure",
+    "Probable Cause": "Fatigue load or manufacturing defects that cause adhesive failure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, use of harmless testing to assess the depth of cracks",
+    "Medium- and Long-Term Repair Recommendations": "Structural repair or blade replacement based on assessment",
+    "Follow-Up Inspection Focus": "Crack extending area and blade root"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

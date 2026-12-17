@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle bottom and tower are connected by local specification, surface coating defects",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The base of the nacelle and the defence structure of the navigation system",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The bottom gray surface of the nacelle and the edge of the white cover",
+    "Key Visual Evidence": "The gray paint surface is irregularly dropped, and the white component edges are orange in color",
+    "Probable Cause": "Long-term outdoor environmental coating failure of ageing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Remove the coating when next maintained",
+    "Medium- and Long-Term Repair Recommendations": "Check coating compatibility, strengthen the corrosion cycle",
+    "Follow-Up Inspection Focus": "The bottom of the nacelle coating and connecting flange corrosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

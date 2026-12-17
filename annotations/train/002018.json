@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white cylindrical wind structure, connecting the flange at the bending and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower section",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "connecting flange and adjacent cylinder walls, corrosion along the adjacent cylinder distribution",
+    "Key Visual Evidence": "The walls near the connecting part are marked with a clear curve and a curve, and large red orange markings.",
+    "Probable Cause": "Collapse, impact or overload causing structural instability, long-term exposure to coating failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout and unharmed search and detection",
+    "Medium- and Long-Term Repair Recommendations": "Recommended direct replacement of damaged components, not cold correction",
+    "Follow-Up Inspection Focus": "connecting flange bolts, weld heat impact zones and around deformation"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

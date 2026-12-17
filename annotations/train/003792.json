@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine blade on the local surface, a linear trace is visible in the lower left corner, and the right side is exposed",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (blade) (b) (b) (b) (b) (b) (b) (b) (b) (b) (b) (c) (c)) (b) (c) (b)) (d) (d)) (d) (d)) (c)) (d) by the right to the left) and left) (d) (b) (b)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower left corner of the image, stretching linearly along the opposite corner",
+    "Key Visual Evidence": "A clear, thin white line, surface coating, continuous interruption",
+    "Probable Cause": "The surface coating is cracked by concentrated fatigue stress or slight stress impact",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The next regular inspection will focus on the area to confirm the nature and depth of the trail.",
+    "Medium- and Long-Term Repair Recommendations": "If the cracks are found, they are grated, filled and preserved.",
+    "Follow-Up Inspection Focus": "Linear trace stretching area and surrounding coating condition"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

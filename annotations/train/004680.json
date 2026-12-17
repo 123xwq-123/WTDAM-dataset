@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local coating large area of strip coating",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower down.",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Right-handed ring to the junction and left-handed circular area",
+    "Key Visual Evidence": "White coating Large area missing, exposed yellow orange corrosion layer, edge irregular",
+    "Probable Cause": "Coating: Ageing, wind erosion and the failure of the protective layer",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Close inspection of corrosion depth, surface cleaning and preservation repairs",
+    "Medium- and Long-Term Repair Recommendations": "The first is the removal of the coating and the re-painting of the corrosion resistant coating.",
+    "Follow-Up Inspection Focus": "The development of erosion, whether there are cracks"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine white component top intersecting corridor corrosion, row black cylinder components",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top edge or connecting point of the nacelle exterior",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the connecting rod and the black sealing band near the band distribution",
+    "Key Visual Evidence": "White coating: The surface of the edge is marked by a clear trace of metallic base that has been oxidized.",
+    "Probable Cause": "Long-term storm erosion causes coating to age and tear, and water vapor infiltration causes erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time you check, grind the brush and fill the paint to prevent corrosion.",
+    "Medium- and Long-Term Repair Recommendations": "Check the ageing of the top seal bars and replace them if necessary",
+    "Follow-Up Inspection Focus": "Expansion of corrosion and integrity of the sealing structure"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

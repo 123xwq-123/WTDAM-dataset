@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle exterior red mark local visible dot coating damaged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The surface of the nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Red-marked central arcade area, pointed",
+    "Key Visual Evidence": "The red paint surface is irregular, dark spots, the edges are not even, the paint surface is falling off",
+    "Probable Cause": "The birds hit or the debris hit",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "No immediate stop, recording the location of the damage",
+    "Medium- and Long-Term Repair Recommendations": "Clean and repaint the next time you check",
+    "Follow-Up Inspection Focus": "Whether the damage point has widened or eroded"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

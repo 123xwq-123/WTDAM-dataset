@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle external cylinder locations, rectangular repair boards and cylindrical structures with a grid",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle exterior (with the repaired cover)",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Rectangular repair of the surface of the cover plate and the edges connected to the grid, plaque distribution",
+    "Key Visual Evidence": "The white paint surface is irregularly removed, exposing gray white/light orange underlay, with no trace.",
+    "Probable Cause": "Long-term UV rays, windsand or temperature differences cause coating ageing to decrease adhesion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean and repaint the next time regular maintenance is done to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspecting coating Adhesive, re-painting weatherproof coating when necessary",
+    "Follow-Up Inspection Focus": "Coating whether the edges of the damaged material are eroded or cracked"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

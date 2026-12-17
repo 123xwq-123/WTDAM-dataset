@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The wind turbine hub is severely damaged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub cover",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The hub covers the top and front edge areas, with about 60% of the area missing.",
+    "Key Visual Evidence": "The hull is irregularly fragmented, the centre is completely hollow, and the internal support structure is visible.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediately stop and lock the wheels, setting ground alert zones for falling",
+    "Medium- and Long-Term Repair Recommendations": "Replace the hub cap, check the hub flange and the rotary valve system for damage",
+    "Follow-Up Inspection Focus": "The blade root connections, nacelle front end, the internal equipment, lightning protection system"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

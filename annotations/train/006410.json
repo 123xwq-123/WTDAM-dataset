@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind turbine structure locally, with a distinctly eroded, coating, falling and snow-clogging edge on the upper left corner",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The tower's exterior wall (or nacelle)",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The upper left corner edge and the local area below the letter O",
+    "Key Visual Evidence": "The upper left edge exposes red orange corrosion material, white coating, flakes of stripped, and locally covered with snow",
+    "Probable Cause": "Failure of the edge seal, water vapor infiltration and melting cycle leading to coating falling off and corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Cleaning of snow accumulation and sedimentation traces, de-washing and anti-washing paint treatment",
+    "Medium- and Long-Term Repair Recommendations": "Repaint damaged areas, inspect and strengthen the waterproofing of the edges",
+    "Follow-Up Inspection Focus": "Expansion of the edges of corrosion and flange connections coating attachment"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

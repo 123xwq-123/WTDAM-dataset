@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White blade surface, where the area is intersected with grassland, with fine traces",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade surface Location",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The lower right-hand area of the image, linearly distributed",
+    "Key Visual Evidence": "In the lower right corner, distinctly fine black linear traces, shaped like surface cracks or deep scratches",
+    "Probable Cause": "Strike or fatigue of materials causes surface cracks",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended to arrange for near-response re-exams or high-resolution image confirmation in the near future",
+    "Medium- and Long-Term Repair Recommendations": "If a crack is found, the coating must be grated and repaired.",
+    "Follow-Up Inspection Focus": "Whether the linear signals are expanding or new damage"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Low"
+  }
+}

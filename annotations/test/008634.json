@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Blade tip: a black dot on the surface",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade tip",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Blade tip surface, pointed distribution",
+    "Key Visual Evidence": "White blade surface, a black irregular spot, deep black at the center, with clear edges",
+    "Probable Cause": "Local high-temperature burning caused by lightning strikes or high-speed alien impact",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The UAVs are being tested in close proximity or the tower is being stopped to confirm the depth of damage.",
+    "Medium- and Long-Term Repair Recommendations": "Resin filling repair based on the results of the inspection, lightning protection system connectivity check",
+    "Follow-Up Inspection Focus": "The area near the blade tip and the lightning receptor"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White tower with fine vertical linear markings on the surface",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is in the upper vertical direction, with very small range",
+    "Key Visual Evidence": "A very thin vertical dark line, suspected of being a fine crack or coating of rubber",
+    "Probable Cause": "Stress fractures or surface stains, not known",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next round of inspection is recommended for close-up eye inspection or after-cleaning inspection.",
+    "Medium- and Long-Term Repair Recommendations": "If the surface is closed if the cracks are found and not extended; otherwise, the grinding repair",
+    "Follow-Up Inspection Focus": "The vertical line traces and surrounding coating have changed"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

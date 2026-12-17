@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blade root is connected to the hub, with a background grass",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Where to connect blade root to hub",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "blade root flange interface and hub connectivity and variable bearing area",
+    "Key Visual Evidence": "Flange and hub gaps, connection angles abnormal, and exposures to the rotating bearings of the cylinder",
+    "Probable Cause": "Extreme wind loads lead to connection bolts breakage or overload failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, site lockdown to prevent parts from falling",
+    "Medium- and Long-Term Repair Recommendations": "Replacing damaged blade, hub and rotating bearings for root analysis",
+    "Follow-Up Inspection Focus": "bolts to be connected to the batch of the rotary bolts and the side of the flange"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

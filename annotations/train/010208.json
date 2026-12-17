@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Light dim tower wall surface, bolts in the lower left corner, visible spotlights and dark markings on the top edge",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell panel",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The central and upper edges of the surface, smaller and more scattered",
+    "Key Visual Evidence": "The surface features black spots, with irregular dark lines on the top edge, and a suspected coating falling off.",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean surfaces and close-up photos confirmed during the next inspection",
+    "Medium- and Long-Term Repair Recommendations": "If the coating is found to be damaged, local anti-corruption repair is performed",
+    "Follow-Up Inspection Focus": "Top edge traces and surface areas"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Low",
+    "Inspection Priority": "Medium"
+  }
+}

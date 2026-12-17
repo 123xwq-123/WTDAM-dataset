@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine tower bottom flange connecting point of erosion scratch localized",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower base flange connections and transition points",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange connecting gaps and the lower tower walls, spreading downwards",
+    "Key Visual Evidence": "White coating, stripping, metallic base, red orange traces and hanging marks",
+    "Probable Cause": "Coating: ageing seal fails, water vapor enters and causes gap corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "The first is to investigate the site as soon as possible, clean the remains and assess the depth of corrosion and do temporary preservation.",
+    "Medium- and Long-Term Repair Recommendations": "The system of corrosion prevention after removal of the filler completely re-coated, repaired the connection and sealed the water",
+    "Follow-Up Inspection Focus": "flange connecting gaps, erosion scratch areas and bottom bolts"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

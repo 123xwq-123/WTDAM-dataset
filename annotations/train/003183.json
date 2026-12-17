@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Wind turbine nacelle overlooking the top, with collapsed metal structure support and erosion foundations on the ground",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Ground-based facilities",
+    "Component System": "Ancillary facilities"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Ground structure tower shelves collapsed, base erosion, nacelle surface coating damaged",
+    "Key Visual Evidence": "Metal trellis is tilted, the cross base is red orange, the nacelle is painted off",
+    "Probable Cause": "Extreme wind shear or long-term corrosion caused structural failure",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown, site lockdown, tower and cable inspection",
+    "Medium- and Long-Term Repair Recommendations": "Demolition of collapsed structures, redesign of reinforcements and corrosion resistance",
+    "Follow-Up Inspection Focus": "tower base impact traces and ground systems"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

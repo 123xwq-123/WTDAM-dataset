@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The blue structure has a black hanging on the edge, with a ground background.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower or nacelle outside the tower",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area of the lower edge of the structure",
+    "Key Visual Evidence": "The edges of the blue structure are black stripes hanging vertically, with another black protruding on the right side.",
+    "Probable Cause": "Vibrations that cause the attachment connection to loosen or seal off",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Recent inspections confirm the nature of the object, if it is loose, it is firm or cleaned",
+    "Medium- and Long-Term Repair Recommendations": "Vetting for similar connecting components to prevent vibration from loosening",
+    "Follow-Up Inspection Focus": "Roots and connections of suspended objects"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

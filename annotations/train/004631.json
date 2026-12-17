@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Green fields or vegetation areas, left lower corner white object edge visible, wind power structure not visible",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unable to identify",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The target object, like the tower, blade or nacelle, is completely missing from the image.",
+    "Probable Cause": "The wind turbine was not shot due to an angle error or equipment failure.",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-collected effective images containing wind power components",
+    "Medium- and Long-Term Repair Recommendations": "Check drone camera angles and automatic mission planning",
+    "Follow-Up Inspection Focus": "Make sure the target is targeted to the wind turbine"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

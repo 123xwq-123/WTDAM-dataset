@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Natural landscape intersects with background, no wind power structures",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "None",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "No damage",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "Not applicable",
+    "Key Visual Evidence": "No wind power components such as towers, blades, nacelle or foundations have been found",
+    "Probable Cause": "The camera is not in the right angle.",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Re-collecting effective images containing wind power components",
+    "Medium- and Long-Term Repair Recommendations": "Check-in route planning and flight control logic",
+    "Follow-Up Inspection Focus": "Ensure towers, blades, nacelle and foundations are covered"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

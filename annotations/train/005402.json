@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White components with red orange erosion patches and a fine longitudinal trace",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower shell panel or surface of metallic components",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Plaques in the upper left and lower right corners, central linear traces",
+    "Key Visual Evidence": "Red orange spots in the upper left corner, with a thin, long, dark linear trail running through the center",
+    "Probable Cause": "coating Failure to corrode, linear traces may be cracks or scratches",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recommended on-site inspection of the nature and depth of linear traces",
+    "Medium- and Long-Term Repair Recommendations": "Grinding and re-proofing, deep cracks are reinforced",
+    "Follow-Up Inspection Focus": "Extending and extending cracks and erosion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

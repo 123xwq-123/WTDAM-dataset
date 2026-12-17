@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Image showing the white cylinder surface at the bottom of the wind turbine tower, with round holes and welded rings",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Local area on the right side of the round hole, very small in scope",
+    "Key Visual Evidence": "Several tiny black spots appear on the right side of the round hole, which are suspected to have fallen off the paint surface.",
+    "Probable Cause": "Minor collisions or collisions with foreign objects during transport or installation",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The paint is not immediately stopped, and the next time it is regularly maintained, it is repaired.",
+    "Medium- and Long-Term Repair Recommendations": "Keeping the regular preservation cycle, focusing on erosion expansion",
+    "Follow-Up Inspection Focus": "Small breakdowns and surrounding coating"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "tower local large area yellow orange cover and vertical sealing repair traces",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower shell wall",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Crack",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower shell wall is centered, about half a week round, and extends longer in a vertical direction",
+    "Key Visual Evidence": "Yellow orange coarse coating layer (presumably ribbon/sealing layer) below which traces of perforation or cracking are visible",
+    "Probable Cause": "Temporary emergency repairs for cracks or corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Close inspection and removal of coverings to confirm underlying damage",
+    "Medium- and Long-Term Repair Recommendations": "Removal of temporary repairs, maintenance and standard preservation",
+    "Follow-Up Inspection Focus": "Repair of the area edges, rings, welds and flange connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

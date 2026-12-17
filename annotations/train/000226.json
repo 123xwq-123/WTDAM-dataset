@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Two staff members are working at the wind turbine hub and nacelle top, and the tower and nacelle connections are showing abnormal coloration.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top with nacelle connecting flange",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The tower ends with the bottom of the nacelle connecting flange, with a local circular distribution",
+    "Key Visual Evidence": "There are obvious yellowish or yellowish traces of spores or debris in the connecting gaps",
+    "Probable Cause": "Long-term outdoor exposure causes corrosion coating failure or improper sealing",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site verification of trace properties, removal of corrosion and corrosion prevention",
+    "Medium- and Long-Term Repair Recommendations": "Regularly check the flange for sealing status, re-coating the sealing pad or replacing the coating if necessary",
+    "Follow-Up Inspection Focus": "tower top flange connecting surface, bolts and sealing area"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}

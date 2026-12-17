@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top surface coating of the nacelle is stripped, exposing red orange corrosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle covers the top, central and upper edges of the side, long-barred distribution",
+    "Key Visual Evidence": "White paint flakes fall off, exposing red orange corrosion underneath, edge-shaped",
+    "Probable Cause": "Long-term UV ageing or ice hitting the coating, cracking into the water, causing erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Deployment of high-resolution paint removal to prevent corrosion from spreading",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the overall coating of the nacelle cover and assess the need for re-spraying",
+    "Follow-Up Inspection Focus": "Expansion of the damaged area edges and internal water traces of the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

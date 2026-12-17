@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top of the nacelle lid connects to the gaps, exposing the inner cable",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top of the nacelle lid/outer lid connections",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Connection abnormality; Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The top edge of the nacelle covering is intersected with the subject",
+    "Key Visual Evidence": "The white cap board edge rises to form larger gaps, with the inner black cable clearly visible.",
+    "Probable Cause": "Long-term vibration causes the bolts to loosen or deform under pressure",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Exposure cable inspection, temporary fixed caps to prevent falling",
+    "Medium- and Long-Term Repair Recommendations": "Restore or replace the connector, restore sealing and check the internal lines",
+    "Follow-Up Inspection Focus": "nacelle outer cover all connecting bolts and sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

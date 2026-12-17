@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Images showing roads, vehicles and vegetation, without wind power",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "No visible components",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "No",
+    "Damage Present": "No",
+    "Damage Type": "Insufficient visual evidence",
+    "Reason Not Assessable": "Missing critical region",
+    "Damage Location and Extent": "None",
+    "Key Visual Evidence": "The picture shows only roads, vehicles and natural landscapes, no wind turbine towers / blade / nacelle",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "The wind turbine is being re-assembled",
+    "Medium- and Long-Term Repair Recommendations": "The current images cannot support decisions without suggestions",
+    "Follow-Up Inspection Focus": "Confirm if the subject is a wind turbine"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

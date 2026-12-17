@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White composite surface with a local inscription, metallic stripes on the edges, red orange spots on the upper left corner",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The blade edge (with metallic flares)",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The image is at the top left corner metal edge, small in scope",
+    "Key Visual Evidence": "Red orange spots in the upper left corner, characterized by metal oxide corrosion, surface coating Local damage",
+    "Probable Cause": "coating Damage or failure of sealing causes water infiltration to cause metal corrosion",
+    "Damage Trend": "Insufficient visual evidence"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record location, close-up inspection of the depth of erosion during the next regular inspection",
+    "Medium- and Long-Term Repair Recommendations": "Remove the protective coating, corrosion-resistant treatment and spraying",
+    "Follow-Up Inspection Focus": "Coating around the erosion point Completeness and edge sealing state"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

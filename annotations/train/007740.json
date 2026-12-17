@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "White wind-electric structure edge locally highlighted, background sky, an abnormal plaque visible",
+    "Image Quality": "Low"
+  },
+  "1. Component Identification": {
+    "Component Name": "tower top edge or nacelle",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The component edge line, small dot-scale distribution",
+    "Key Visual Evidence": "Yellow orange patches on the edges, contrasting with white coating, show the base material exposed and eroded",
+    "Probable Cause": "coating aging or slight excess force causes peeling, which causes local corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Next time regular maintenance, close-up inspection and removal of the coating",
+    "Medium- and Long-Term Repair Recommendations": "Inspect the surrounding coating with adhesive, local overcoating when necessary",
+    "Follow-Up Inspection Focus": "The coating around the erosion point shows signs of expansion of the stripping"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

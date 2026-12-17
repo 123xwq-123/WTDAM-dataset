@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle tail platform with the local inscription of the shell, with deformation and erosion",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles tail repair platform and shell",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Structural deformation; Connection abnormality",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The edges and connections of the tail platform of the nacelle, the deformed area of the metal plate",
+    "Key Visual Evidence": "Metal plates are bent, disconnected from the subject, surface red orange spots, slender objects falling",
+    "Probable Cause": "Long-term corrosion and external loads lead to structural deformation, failure of connections",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Denture inspection confirms deformities and suspended objects, setting ground alert zones",
+    "Medium- and Long-Term Repair Recommendations": "Remove corrosion, correction or replacement of deformed parts and tighten all connections",
+    "Follow-Up Inspection Focus": "Platform connection points, grid anchorages, cable status and erosion expansion"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "High"
+  }
+}

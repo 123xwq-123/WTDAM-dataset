@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The left side of the blade root is completely torn, and the structure is severely torn.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade root area",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Left-hand blade root, near the hub connections, breaks through the entire intersection",
+    "Key Visual Evidence": "Root composite materials are layered, torn, broken, fibrous, and structural continuity completely disrupted.",
+    "Probable Cause": "Unable to assess; This may be due to fatigue, overload or manufacturing defects.",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Emergency stop immediately, lockout the scene and prevent injuries from falling",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged blade, and test the hub and adjacent components intact",
+    "Follow-Up Inspection Focus": "The hub connects bolts, the remaining blade root, the tower top"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "Yes"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

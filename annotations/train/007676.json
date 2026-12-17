@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "nacelle exterior wall locally inscribed, white panel, black frame and welding, with stained glass",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "The nacelle",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Mainly distributed at the intersection of the nacelle and the upper right corner edges of the outer panel",
+    "Key Visual Evidence": "The upper right corner of the edge shows yellow orange markings (coating dropped or stained), with a vertical flow towards the surface of the stain.",
+    "Probable Cause": "Long-term outdoor wind erosion and UV radiation lead to coating aging",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Clean the surface and check the sealant of the welding for the next periodic maintenance",
+    "Medium- and Long-Term Repair Recommendations": "Polishing of the damaged areas of the coating",
+    "Follow-Up Inspection Focus": "The state of the exterior welding coating and the surrounding coating of the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Low"
+  }
+}

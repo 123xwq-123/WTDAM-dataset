@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The white windblade, the remains of which lie at the intersection of grass and soil.",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "Blade remains",
+    "Component System": "Blade structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation; Impact damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The entire visible component segment is in a recessed state with local surface scratches",
+    "Key Visual Evidence": "White long-barred structure lying on the grass, black scratch marks on the surface, and a severe impact",
+    "Probable Cause": "Unable to assess",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate lockout, confirmation of aircraft shutdown, preventing secondary disasters",
+    "Medium- and Long-Term Repair Recommendations": "Replacement of damaged components and special screening of the same model",
+    "Follow-Up Inspection Focus": "The intersection of the blade root, the connecting point, the top of the tower"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

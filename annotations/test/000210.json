@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The police have been investigating the alleged drone-white debris on the grass, and armed people are on the ground.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Unknown aircraft debris (non-wind power components)",
+    "Component System": "Unknown"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Fracture; Structural deformation; Impact damage; Ablation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The whole structure is completely broken, covering several square meters of grassland",
+    "Key Visual Evidence": "The wings are broken, the tail beams are broken, the black burned remains, the fragments are scattered.",
+    "Probable Cause": "High-speed ground or air attack resulting in demolition",
+    "Damage Trend": "Stable"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "None",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "No"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "On-site alert, excluding the risk of unexploded",
+    "Medium- and Long-Term Repair Recommendations": "No applicable, removal of wreckage by relevant authorities",
+    "Follow-Up Inspection Focus": "None"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

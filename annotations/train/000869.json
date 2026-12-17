@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "Locally printed on the nacelle tail hollow cover cover and vertical tail connections",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Nacelles with a full-fledged tail cover",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Coating damage; Corrosion",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Near the surface and edge of the body, pointed and small blocked on the left side",
+    "Key Visual Evidence": "White paint is dropped, orange spots, above and on the left edge of the letter K",
+    "Probable Cause": "Long-term wind damage, UV ageing and rain erosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Record the location of the damage and include it in the next regular maintenance plan",
+    "Medium- and Long-Term Repair Recommendations": "Polishing and spraying of corrosion resistant paints",
+    "Follow-Up Inspection Focus": "Whether the erosion point is enlarged and the seal of the seal is in place"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "No",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Low"
+  }
+}

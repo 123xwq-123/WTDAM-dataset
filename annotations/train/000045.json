@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The hub covers the top of the building with irregular cracks, suspended hanging equipment, and the background is mountainous.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Hub cover and blade root connectivity area",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Hub covers the top and front edge areas, involving the blade root connecting the outer covering",
+    "Key Visual Evidence": "The hub cover surface shows huge irregular cracks, uneven edges, and metal hangers hanging from the damaged area.",
+    "Probable Cause": "Extreme wind loads that cause fatigue cracks or external impact, need to be confirmed on the spot",
+    "Damage Trend": "Rapid deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "High",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "Yes",
+    "Short-Term Actions": "Immediate shutdown and lockout, preventing parts from falling, evaluating recovery plans",
+    "Medium- and Long-Term Repair Recommendations": "Replace damaged hub caps, check blade root bolts and main axle connections, and analyze the root causes",
+    "Follow-Up Inspection Focus": "Blade root bolts, hubs, inner bearings, main axis connections"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "High"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The tower base flange overlooks the base connecting to the tower, and the tower base flange is visible as an erosion.",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "Tower base flange and base connections",
+    "Component System": "Tower structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "Flange, outer edges, bolts, connecting points and base ring surface circular distribution",
+    "Key Visual Evidence": "Large area of red orange traces and water flowing, corrosion resistant coating fails to fall",
+    "Probable Cause": "Coating: ageing failure, exposing metal base materials to humid environment, electrochemical corrosion",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Check the corrosion depth and bolts state as soon as possible, remove corrosion resistance",
+    "Medium- and Long-Term Repair Recommendations": "High-performance preservative coating, reinforcing sealing after the removal of the coating",
+    "Follow-Up Inspection Focus": "Flange bolts, weld and basic waterproof sealing"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

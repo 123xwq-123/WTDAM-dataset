@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The top edge of the nacelle is corrosive and the coating is damaged",
+    "Image Quality": "High"
+  },
+  "1. Component Identification": {
+    "Component Name": "The top edge of the nacelle exterior",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Corrosion; Coating damage",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "nacelle top edge lever base and side mark above, striped",
+    "Key Visual Evidence": "White paint, red orange traces hanging, foundation exposures",
+    "Probable Cause": "Sealing aging or coating defects that cause rainfall to accumulate",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Low",
+    "Impact on Operational Reliability": "No",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Recent tower inspection, grinding, removal and painting",
+    "Medium- and Long-Term Repair Recommendations": "Inspect and replace the ageing seal, develop a pre-corruption renovation plan",
+    "Follow-Up Inspection Focus": "Expanded corrosion, nacelle, and water inside the nacelle"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "High",
+    "Inspection Priority": "Medium"
+  }
+}

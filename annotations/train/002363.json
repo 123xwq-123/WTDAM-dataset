@@ -1,0 +1,40 @@
+{
+  "Image Caption": {
+    "Brief Description": "The nacelle has a distinct gap in the top cylindrical ventilation component and the connecting surface of the panel",
+    "Image Quality": "Medium"
+  },
+  "1. Component Identification": {
+    "Component Name": "nacelle connections for external panel and ventilation components",
+    "Component System": "Nacelle structure"
+  },
+  "2. Damage Assessment": {
+    "Assessable": "Yes",
+    "Damage Present": "Yes",
+    "Damage Type": "Structural deformation",
+    "Reason Not Assessable": "None",
+    "Damage Location and Extent": "The nacelle top cylindrical component connects the knob to the flat outer panel",
+    "Key Visual Evidence": "There is an irregular black gap between the cylinder and the cylinder, showing that the plates are not tightly bonded.",
+    "Probable Cause": "Long-term vibration or installation stresses that cause deformation of the connection",
+    "Damage Trend": "Gradual deterioration"
+  },
+  "3. Potential Risk Impact Analysis": {
+    "Impact on Structural Safety": "Medium",
+    "Impact on Operational Reliability": "Yes",
+    "Impact on Service Life": "Yes"
+  },
+  "4. O&M and Response Recommendations": {
+    "Shutdown / Derating / Enhanced Monitoring Recommended": "No",
+    "Short-Term Actions": "Installment of towers to check for gaps and temporary waterproof sealing",
+    "Medium- and Long-Term Repair Recommendations": "Correcting deformed plates or replacing sealing bars, tightly connecting bolts",
+    "Follow-Up Inspection Focus": "nacelle exterior seals all the entrances and vent around the entrance"
+  },
+  "5. Uncertainty Notes and Investigation Recommendations": {
+    "Additional Imaging Recommended": "Yes",
+    "On-Site or Historical Data Verification Recommended": "Yes",
+    "Image-Only Maintenance or Shutdown Decision Recommended": "No"
+  },
+  "6. Conclusions and Recommendations": {
+    "Confidence": "Medium",
+    "Inspection Priority": "Medium"
+  }
+}
